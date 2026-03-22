@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+	<html class="sl-root decks export offline loaded">
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, minimal-ui">
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+		<link rel="manifest" href='data:application/manifest+json,{"display": "standalone", "name": "Stuff Everybody Knows @ Hack Reactor"}' />
+		<title>Stuff Everybody Knows @ Hack Reactor</title>
+
+
+		<link rel="stylesheet" type="text/css" href="lib/offline-v2.css">
+
+
+
+	</head>
+	<body class="reveal-viewport theme-font-montserrat theme-color-white-blue">
+		<div class="reveal">
+			<div class="slides">
+				<section data-id="d5bc45198728a36743f906db8ca855eb">
+<div class="sl-block" data-block-type="text" data-block-id="c580f79610d871bb3acd8ec5c0f54014" style="min-width: 30px; min-height: 30px; width: 825px; left: 68px; top: 513px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 10; font-size: 74%;">
+<h3>A guide to the rest of your web development career</h3>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="6a11dfc1d2cf3c08bddcc4d081d2bc0e" style="min-width: 30px; min-height: 30px; width: 825px; left: 68px; top: 551px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 54%;">
+<p>Hack Reactor, 2021-02-25</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 193px; top: 418px; height: auto;" data-block-id="c24750f701770d4f9eebbf18e80f0568"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 75%;">
+<h1>(Except you)</h1>
+</div></div>
+
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 193px; height: auto; top: 593px;" data-block-id="7a23699340173fe85417fb285d7c3862"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p><span style="font-size:0.5em">You can read these slides directly at</span></p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 670px; left: 158px; top: 11px; height: auto;" data-block-id="696f800b3384a08cb4ac6c7d8ad46e98" data-name="text-0a04f5"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 14; font-size: 153%; line-height: 1.183;" data-has-line-height="">
+<h1>Stuff Everybody Knows</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 898px; left: 44px; height: auto; top: 632px;" data-name="text-8d9482" data-block-id="dba422f750654da9a43261eb9326b1b8"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 15;">
+<p><a href="https://slides.com/seldo/stuff-everybody-knows-february-2021/" target="_blank">slides.com/seldo/stuff-everybody-knows-february-2021</a></p>
+</div></div></section><section data-id="9079c82356e97dce696b73ff94a5ae8a"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 69px; height: auto;" data-block-id="3822b60c9ffd897055b5b5391d208948"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Who is this jerk?</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 204px; height: auto;" data-block-id="c3107130d870541430192b93b295e84a"><div class="sl-block-content" data-placeholder-tag="h2" data-placeholder-text="Subtitle" style="z-index: 12;">
+<p><span style="font-size:1.4em">Laurie Voss</span></p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 305px; height: auto;" data-block-id="179c6e55971d535ed0fc57895145c20f"><div class="sl-block-content" data-placeholder-tag="h2" data-placeholder-text="Subtitle" style="z-index: 13;">
+<ul>
+	<li>Web developer since 1996</li>
+	<li>Founded some companies
+	<ul>
+		<li><span style="font-size:1.0em">awe.sm, acquired 2014</span></li>
+		<li><span style="font-size:1.0em">npm, Inc., acquired 2020</span></li>
+	</ul>
+	</li>
+	<li>Currently at Netlify</li>
+</ul>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 595px; height: auto;" data-block-id="f7db33b59491485db3037e8a57ffa2af"><div class="sl-block-content" data-placeholder-tag="h2" data-placeholder-text="Subtitle" style="z-index: 14;">
+<p><span style="font-size:1.4em">@seldo</span></p>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="3791030563d479c674b5b96610883688" style="width: 59.04px; height: 48px; left: 349.48px; top: 602px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 15;"><img data-natural-width="1107" data-natural-height="900" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/22cf1562875d34a4d3afd64658e2743a.png"></div></div>
+</section><section data-id="fd434c67006bc9672e09e06a43cfb78e"><div class="sl-block" data-block-type="text" style="width: 897px; left: 32px; top: 18px; height: auto;" data-block-id="8bf14726478441e2136efaf933881ed5"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11; font-size: 86%;">
+<h1>What are we talking about?</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="2abf42ee0a2ccfba63808658de454f58" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 658px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 73%;">
+<p>I may also include sarcastic remarks down here.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="e270274e53eed500df051821d11f3b0c" style="min-width: 30px; min-height: 30px; width: 600px; left: 181px; top: 170px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 93%;">
+<ul>
+	<li>Dunning-Kruger</li>
+	<li>Automate everything</li>
+	<li>JavaScript</li>
+	<li>UX</li>
+	<li>Databases</li>
+	<li>Security</li>
+	<li>Performance</li>
+	<li>Testing</li>
+	<li>Debugging</li>
+	<li>Architecture</li>
+	<li>Soft skills</li>
+</ul>
+</div></div></section><section data-id="6fcf5466e8c405ebfbff430d63195e51"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 0px; height: auto;" data-block-id="a53aed3c3c3f43f39f48ce14464d4444"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11; font-size: 70%;">
+<h1>Q: Who died and made you god of web development?</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 960px; left: 0px; top: 624px; height: auto;" data-block-id="9b759d5376bf82140b00280f8284d6db"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 84%;">
+<p>A: Twitter, America's most trusted source for real facts.</p>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="ae8864cc8785177b1e28475b26684677" style="width: 910.193px; height: 413px; left: 25px; top: 186px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 13;"><img data-natural-width="1600" data-natural-height="726" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/0624e88d7f5d960704be526028271547.png"></div></div></section><section data-id="ea35046043daa706c102fca9edf4b648"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 0px; height: auto;" data-block-id="954836f177b0fee650e7583ee2e80bd0"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Dunning Kruger</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="b0c96728e0bcd54346625d0a0cf4d339" style="min-width: 30px; min-height: 30px; width: 935px; left: 13px; top: 652px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 87%;">
+<p><span style="color:rgb(51, 51, 51)">More on Wikipedia: </span><a href="https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect" target="_blank">en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect</a></p>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="d5f198692dcc2acea3c8d113cbf74d44" style="width: 790.102px; height: 531px; left: 84.9488px; top: 108px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 13;"><img data-natural-width="1235" data-natural-height="830" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/196671a90f345468de77a2098ffb3a7d.png"></div></div></section><section data-id="66f58e50c2ddf78da420ccf2816f97b7"><div class="sl-block" data-block-type="text" style="width: 800px; left: 81px; top: 220px; height: auto;" data-block-id="c502f3bf040e1f04f81afc1d629be53a"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Dunning Kruger Study</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="f5b628f1e7f4c3a0bdd87799454bd99c" style="min-width: 30px; min-height: 30px; width: 745px; left: 108px; top: 597px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Dunning &amp; Kruger won the Ig Nobel prize for psychology in 2000, but this is really useful stuff.</p>
+</div></div></section><section data-id="d93f4be2f943a95ef141c995eb1f5fc4"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 190px; height: auto;" data-block-id="12e9d940d363da019940fd48da86f0ad"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Top quartile</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 287px; height: auto;" data-block-id="7a686b92c8ea103bfe7e6bad82c07c78"><div class="sl-block-content" data-placeholder-tag="h2" data-placeholder-text="Subtitle" style="z-index: 11;">
+<h2>Impostor syndrome</h2>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 862px; left: 49px; top: 645px;" data-block-id="8b8c16858edf643f68d913556c7ff14c"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>"You're probably awesome" is my motivational poster.</p>
+</div></div></section><section data-id="04c61d471f3592a045e0771822313872"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 190px; height: auto;" data-block-id="18d2ae25bff44842740b3ef3fef65053"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text">
+<h1>Bottom quartile</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 287px; height: auto;" data-block-id="207f5ed2d79b5a2975e65cb5e6fabc9e"><div class="sl-block-content" data-placeholder-tag="h2" data-placeholder-text="Subtitle">
+<h2>Disaster area</h2>
+</div></div></section><section data-id="5f789930104a268e686dc43059dea1df"><div class="sl-block" data-block-type="image" data-block-id="a15556151ee85e890fd9aa70358004fb" style="width: 832.219px; height: 631px; left: 64px; top: 35px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 11;"><img data-natural-width="1187" data-natural-height="900" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/facd812952b180b24a6047bf2c8e1e95.png"></div></div></section><section data-id="ad8df364b4d034e7014edd6a9005c770"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 15px; height: auto;" data-block-id="912a68ba281e820f85253346cd97a09d"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Automate everything</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="ca46f0412850b7d22d4fdb7277deb533" style="width: 542.696px; height: 441px; left: 216px; top: 224px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 12;"><img data-natural-width="571" data-natural-height="464" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/eb824963b136bd3ff00f7c6058617b46.png"></div></div></section><section data-id="6eb3a3bf52d9d41d49c191cff71a1307"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 40px; height: auto;" data-block-id="e9728b400916fd28dce648c932ab59aa"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Time saved by automation</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="26c10cbc58e0fc07ed7ccc6b28442579" style="width: 943.209px; height: 323px; left: 9px; top: 268px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 12;"><img data-natural-width="768" data-natural-height="263" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/180cb03e1c465c56514f2a4b74b3ece0.png"></div></div></section><section data-id="aab86723acb2aaf041c1977ac74ea12b"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 253px; height: auto;" data-block-id="51d2259b12dddb4f5f8a0afa889886ce"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Touch typing</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 350px;" data-block-id="86717c6e8aaa1feb933acc540fa30b58"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 73%;">
+<p>Four-finger typing is not enough.</p>
+</div></div></section><section data-id="47b459992a21b051e1cb66ef96656e88"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 6px; height: auto;" data-block-id="c6ae8e75b3d684bdd55b7fc348abe72a"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>The command line</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="3d44748d8e79bf286ce2fb5f19ec150b" style="width: 939.331px; height: 509px; left: 0px; top: 112px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 12;"><img data-natural-width="1600" data-natural-height="867" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/96ff397cec703be699f673073c942822.png"></div></div>
+<div class="sl-block" data-block-type="text" data-block-id="af9d0a0c332b313e02211ffc71e61cb0" style="min-width: 30px; min-height: 30px; width: 712px; top: 648px; left: 124px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 78%;">
+<p>Real fact: this girl is 40 now.</p>
+</div></div></section><section data-id="17df4427402d02fb0d5e23f7d02c0cfa"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 274px; height: auto;" data-block-id="a3a6334c4fab405d4441c332eb9b0290"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Text editors</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 653px;" data-block-id="8e1de560b72442153fe8e87c42ebeaa1"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 67%;">
+<p>Vim is overrated. Don't @ me.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 365px;" data-block-id="218415132f6700a82c39cfaa1501343e"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>Learn one and stick to it.</p>
+</div></div></section><section data-id="b1bb8efc56dc1ad09eb74b1e921e3960"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 259px; height: auto;" data-block-id="cc2b74a30a33ff26895465246710d3ce"><div class="sl-block-style" style="z-index: 10; transform: rotate(360deg);"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Version control</h1>
+</div></div></div>
+<div class="sl-block" data-block-type="text" data-block-id="fa69eee240d199364f2caa554dec66b9" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 350px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 72%;">
+<p>git or GTFO</p>
+</div></div></section><section data-id="f8a0d54854f20167c453cea9536da866"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 152px; height: auto;" data-block-id="9b5835cb863ee289e454085868a67f2b"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>What is your job?</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="324fde5d9ea2eb19acfe8659cdf00456" style="min-width: 30px; min-height: 30px; width: 773px; left: 93.5px; top: 265px; height: auto;"><div class="sl-block-style" style="z-index: 11; transform: rotate(360deg);"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 79%;">
+<ul>
+	<li>
+	<h2 style="text-align:left">50% understanding the problem</h2>
+	</li>
+	<li>
+	<h2 style="text-align:left">50% building the solution</h2>
+	</li>
+</ul>
+</div></div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 828.5px; left: 65.75px; top: 647.5px;" data-name="text-a4e3b9" data-block-id="3f46458d911f858e58a6e6a629b9417b"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>"How soon do you need it?" is always part of the problem.</p>
+</div></div></section><section data-id="84997e9fd1404f414ca7cae1a0323c6e"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 80px; height: auto;" data-block-id="d747a7d5fce8b996c5e3f14dac8fb05d"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>HTML</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" style="width: 296px; height: 404px; left: 331px; top: 178px; min-width: 1px; min-height: 1px;" data-block-id="4e0cd27ae0864d398fcb87b2bc7eb303"><div class="sl-block-content" style="z-index: 12;"><img style="" data-natural-width="659" data-natural-height="900" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/80b56281d97fbf90e91df303b8fd977a.jpg"></div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 179px; top: 593px; height: auto;" data-block-id="88bb5449ec36d0a52fd039a63dc675f2"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 63%;">
+<p>All hail Sir Tim, the least problematic founder ever.</p>
+</div></div></section><section data-id="e430d20bc61b72870a5b32211684f59c"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 221px; height: auto;" data-block-id="3ec5d412df3b0a6542e5c734f8668195"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>JavaScript</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 336px; height: auto;" data-block-id="e437456b0fa11c26b13458177900cde0"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<ol>
+	<li>You don't always need an app</li>
+	<li>Consider progressive enhancement</li>
+</ol>
+</div></div></section><section data-id="4b96d0d3743de26e01b5a863242b5df4"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 204px; height: auto;" data-block-id="2d9ec86766c39be73bc39d092fa70bb1"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>You don't always need an app</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 657px;" data-block-id="cdfb809c119c4a3c0b33a64f7a56143c"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 72%;">
+<p>Rich apps are fun to build, and that's the problem.</p>
+</div></div></section><section data-id="a6969b0ecce002bc1372922d96e7de95"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 266px; height: auto;" data-block-id="643b694ddf0aa245d6b7fd65e181e21b"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Jamstack</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 600px; left: 180px; top: 647.5px;" data-name="text-193776" data-block-id="6c0aa8bc008482953e3a3d4ddaf1988e"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 88%;">
+<p>Netlify invented this word so I have to use it</p>
+</div></div></section><section data-id="5c3a2b4f874cbf01eb008f5b4e66ceb2"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 6px; height: auto;" data-block-id="d1ab571a8840694fcea974a187bf662e"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Progressive enhancement</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="e36c3d7f30405244bb6083955646ea24" style="width: 434.062px; height: 436px; left: 262.97px; top: 200px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 11;"><img data-natural-width="896" data-natural-height="900" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/cbd7b293bcda4bdeb556a45462a5c1cf.jpg"></div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 600px; left: 180.001px; top: 648.5px;" data-name="text-16592e" data-block-id="188d46b057de9768709d2190711ebb92"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>aka Just Give Them Some HTML ASAP</p>
+</div></div></section><section data-id="c786fd1f0c008b70f00a78baa5cec025"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 253px; height: auto;" data-block-id="cc7a96c57485f1fa972f8c6f7560520c"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>UX</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="45941d743ae887277e1dcc8345ef2fd0" style="min-width: 30px; min-height: 30px; width: 700px; left: 130px; top: 350px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>is what a web app feels like, not what it looks like</p>
+</div></div></section><section data-id="59fbda0a243a8a7528f1090c088a5ce3"><div class="sl-block" data-block-type="text" style="width: 806px; left: 78px; top: 259px; height: auto;" data-block-id="84d58c798aa783a47709f7e76d0c4f8e"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>URLs are part of UX</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 909px; left: 26px; top: 648px;" data-block-id="179c1cf5c10ed9a732cb830ad05083d4"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 69%;">
+<p>Most UX problems can be solved by modeling humans as monkeys of average intelligence.</p>
+</div></div></section><section data-id="b3878d734bde0027bd5db1c3f88a4cbe"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 149px; height: auto;" data-block-id="283f0c51e606126a7b9de4fa5741f0c6"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Support deep links</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 737px; left: 112px; top: 350px; height: auto;" data-block-id="7e2beb8f8f3e2915e6d431f2d9f7df2c"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>http://twitter.com/#!/ded/status/18308450276</p>
+
+<p>is the same as</p>
+
+<p>http://twitter.com/</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 304px; height: auto;" data-block-id="d7c135ab0babb0e93a6ee736b2f3510d"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>Beware the hashbang!</p>
+</div></div></section><section data-id="1ba50dd80723086e38bc5a7e5a4a503b"><div class="sl-block" data-block-type="text" style="width: 800px; left: 89px; top: 126px; height: auto;" data-block-id="3e439b6786092996e18ae067f65c0480"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Solve the user's problems, not yours</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="f1159a6a457aa47a5345fa89b79c36cf" style="min-width: 30px; min-height: 30px; width: 909px; left: 26px; top: 475px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p><a href="http://www.nngroup.com/articles/designing-effective-carousels/" target="_blank"><span style="color:#0000FF">http://www.nngroup.com/articles/designing-effective-carousels/</span></a></p>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="f369c95c290efd74b99cfdfbad46b65f" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 436px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>Nobody uses carousels:</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180.5px; top: 664px;" data-block-id="9852347151a8a5d56c69e07f11a3f966"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 14; font-size: 67%;">
+<p>"Apple does it" is not a good enough reason.</p>
+</div></div></section><section data-id="4056b6f71e2ca95eb52aa80df18843a6"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 15px; height: auto;" data-block-id="1217f898aa036f9cd83072e486915ff1"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Be predictable</h1>
+</div></div>
+
+<div class="sl-block" data-block-type="text" data-block-id="09869301075fc34d40f5f4c45000f927" style="min-width: 30px; min-height: 30px; width: 735px; left: 113px; top: 147px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<ul>
+	<li>Links go places, buttons do things</li>
+	<li>Nobody scrolls horizontally
+	<ul>
+		<li>
+		<p><span style="font-size:0.7em"><a href="http://www.nngroup.com/articles/horizontal-scrolling/" target="_blank">http://www.nngroup.com/articles/horizontal-scrolling/</a></span></p>
+		</li>
+	</ul>
+	</li>
+	<li>
+	<p>Preserve spatial memory</p>
+
+	<ul>
+		<li>
+		<p><span style="font-size:0.7em">Never make the monkeys angry</span></p>
+		</li>
+	</ul>
+	</li>
+</ul>
+</div></div>
+<div class="sl-block" data-block-type="image" style="width: 569.658px; height: 271.904px; left: 195.171px; top: 406.548px; min-width: 1px; min-height: 1px;" data-name="image-12ddaf" data-block-id="b47d4bf4a387d05185a1c9deab1ccf3c"><div class="sl-block-content" style="z-index: 13;"><img style="" data-natural-width="1190" data-natural-height="568" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/e863a10c877709c070acff9acb07c425.png"></div></div></section><section data-id="39138cc986931467a74f76f224d5614c"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 220px; height: auto;" data-block-id="3871e880fbb632019b17b9755e98fdf7"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Be fast</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="3cd03078b2cbb7c15894bc2bae44fa71" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 318px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Performance is invisible UX.</p>
+</div></div></section><section data-id="5f41cfc66357e69aced0c820995564b9"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 25px; height: auto;" data-block-id="d86a6a0ea00a9b9c6b8af99893796acb"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Mobile first</h1>
+</div></div>
+
+
+<div class="sl-block" data-block-type="text" data-block-id="da0f7c94c9f7b54019bd56c03736786d" style="min-width: 30px; min-height: 30px; width: 916px; height: auto; top: 648px; left: 22px;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="font-size: 78%; z-index: 11;">
+<p><a href="https://www.bondcap.com/report/itr19/#view/1" target="_blank"> </a>Source: <a href="https://www.bondcap.com/report/itr19/#view/1" target="_blank">https://www.bondcap.com/report/itr19</a></p>
+</div></div>
+
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 172.5px; height: auto; left: 765.5px; top: 388.5px;" data-block-id="f11471c1cae9ff4f055d02a995812755"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 84%;">
+<p style="text-align:left"><span style="color:#FF0000">Mobile + other Devices = 70%</span></p>
+</div></div>
+<div class="sl-block" data-block-type="image" style="width: 761.865px; height: 509.801px; left: 59.268px; top: 123px; min-width: 1px; min-height: 1px;" data-name="image-692042" data-block-id="575a4a3712e833e6e0d861207ea45fac"><div class="sl-block-content" style="z-index: 12;"><img style="" data-natural-width="1880" data-natural-height="1258" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/8c1649540c4989e868f5f9161c7bcf51.png"></div></div></section><section data-id="be022a0582dc00bf6ff27830a593de59"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 38px; height: auto;" data-block-id="b245b2ff3ab08e2dc7f790220f766afe"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Accessibility</h1>
+
+<p>is not optional</p>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="480020f86bc2580bbf39e33963ffdb91" style="min-width: 30px; min-height: 30px; width: 873px; left: 51px; top: 232px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>3.4% of web users have limited vision:</p>
+
+<p><a href="http://www.practicalecommerce.com/articles/2114-Screen-Readers-Eight-Frequently-Asked-Questions" target="_blank">http://www.practicalecommerce.com/articles/2114-Screen-Readers-Eight-Frequently-Asked-Questions</a></p>
+
+<p> </p>
+
+<p>Guide to accessibility:</p>
+
+<p><a href="http://www.nngroup.com/reports/usability-guidelines-accessible-web-design/" target="_blank">http://www.nngroup.com/reports/usability-guidelines-accessible-web-design/</a></p>
+</div></div></section><section data-id="1306bfda9e2c884ee2e9c3320db6f188"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 189px; height: auto;" data-block-id="9d7c6649378a854d0c80106756679361" data-name="text-ffb97a"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Databases</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 294px; height: auto;" data-block-id="f5b8dc0813c488a4055bcb65bd292831" data-name="text-45ea6f"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<p>There is no one true database.</p>
+</div></div></section><section data-id="38dcdf2045d73f24ef5583dea74dbfc6"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 189px; height: auto;" data-block-id="2375a5df786915ae81d1149d4caefd61" data-name="text-8203fc"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>CAP Theorem</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 724px; left: 118px; top: 287px; height: auto;" data-block-id="5201cc1b1b122d92ccc05bf9bc5ca522" data-name="text-828073"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<p style="text-align: left;"><strong>C</strong>onsistency = always <strong>the same</strong> answer</p>
+
+<p style="text-align: left;"><strong>A</strong>vailability = always <strong>an</strong> answer</p>
+
+<p style="text-align: left;"><strong>P</strong>artition tolerance = can it run on lots of machines</p>
+</div></div></section><section class="stack" data-id="1b3c22e4927c620530d30044667b0a25"><section data-id="845aff9cf1a0a64486fa395a4cd91066"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 189px; height: auto;" data-block-id="8d8194246d5549caf87757fe53d18aab"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Structure vs. Speed</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 724px; left: 118px; top: 287px; height: auto;" data-block-id="ad89f9928e9b34a3eacec1b9ea491568"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>aka Relational vs. Object stores</p>
+</div></div></section><section data-id="b24741aa6b0739a4459fd850adefe3e2"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 266px; height: auto;" data-block-id="046c7e71a7a03317721765e78477a9bb"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Memory</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 370px; height: auto;" data-block-id="446b7bbb4aaeee8e0f668d988e798f6c"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Best database ever.</p>
+</div></div></section><section data-id="5b31a9cdd6e43f119539a21a38c6896c"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 202px; height: auto;" data-block-id="d1d11088a76fe55080006428a480e8e1"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>IndexedDB</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="6a3daffc24f30e7221e63cefb1422e96"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>It's a database, but in your browser!</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 189px; top: 476px; height: auto;" data-block-id="d791355002436a23d17ecbb3d3486d72"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>npm install pouchdb</p>
+</div></div></section><section data-id="dca614924d095f8c9de42d533aca1fb6"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 195px; height: auto;" data-block-id="e5c44e5b02cb49b14ee941f17f93e70d"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Redis</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="e416def5603e9d280122ec4a44daced8"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Memory shared between machines</p>
+</div></div></section><section data-id="f1da4b6ca55ca2459b3d045b47059413"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 266px; height: auto;" data-block-id="1e9ab5301ab17d3c7e148606deea2f7f"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>MongOhNoDB</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 364px; height: auto;" data-block-id="d8c2e87de6635081420b7d8aabf8d16b"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>I have to stop making fun of Mongo.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 403px;" data-block-id="48e91153bac774b87478cc77c76d43a3"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 60%;">
+<p>...or do I?</p>
+</div></div></section><section data-id="c2205efceeecfe641f34b828322b5b85"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 233px; height: auto;" data-block-id="1acc2daf0b9d0a88d8070a6cfc9b83ad"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>MySQL</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="ea78cf15c18e7cbad750b5f3c0d563c9"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>(by which we mean MariaDB)</p>
+</div></div></section><section data-id="26de0cda7c05d23b55f4f86425914779"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 233px; height: auto;" data-block-id="6369d001a5ee6a282cc9e7a96c78a466"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Postgres</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="3314c2295cc38b62cd0315321d9f37c4"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Get somebody else to run it for you.</p>
+</div></div></section><section data-id="54466f421eb43ffa594d33bd0c6d9b32"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 227px; height: auto;" data-block-id="a042094fa01168ad4de19aa9ff779bd0"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Oracle</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="d89d32676cc4a37209864f153fd83e09"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Mo' money, less problems.</p>
+</div></div></section><section data-id="0dd704f2d4ac99b5e1f13424737fb822"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 223px; height: auto;" data-block-id="a926ec618ddcd7c50cfdb4f6fec13cf5"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>ElasticSearch</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="8222f24aae6c397e63b136398df389ad"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Great for search. Not a database.</p>
+</div></div></section><section data-id="da3b86702ab3c2c48088a76630a498bd"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 226px; height: auto;" data-block-id="2c5b9f4f09fe25aa8b84c1d9be1966ce"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>The file system</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="e6a1ccf7b5c157e8adbad4e2f09923b1"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Slow as hell, scalable as hell</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; top: 650px; left: 180px; height: auto;" data-block-id="55d40274249d0142f0fc2f02f1f55a57"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>S3: get Jeff Bezos to do it for you.</p>
+</div></div></section></section><section data-id="9765e78b32d17109585e86eccf620093"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 54px; height: auto;" data-block-id="6765d2f0443ca332479e5dd81cd639e4"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Replication</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" style="width: 409px; height: 401px; left: 276px; top: 231px; min-width: 1px; min-height: 1px;" data-block-id="13983a529a401740aa6d30da49c1cfc0"><div class="sl-block-content" style="z-index: 12;"><img style="" data-natural-width="354" data-natural-height="347" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/f40401c49b25631812c41684d57f5588.png"></div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 152px; height: auto;" data-block-id="65b73de98263567700ac7cc8c0f819d9"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>A scaling strategy, not a backup strategy.</p>
+</div></div></section><section data-id="716d9941574cea40277f092b9e1fa656"><div class="sl-block" data-block-type="text" style="width: 806px; left: 77px; top: 233px; height: auto;" data-block-id="d8974fad52ecf0b20b623fe9260504d3"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Backups</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;" data-block-id="f49276d0081172a20f8f014ea8030edc"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Are not real unless you test them.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 703px; left: 128.5px; top: 635px;" data-block-id="5972bf122757ae824d5ca0846ce3ab4f"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 86%;">
+<p>You WILL accidentally delete your database at some point.</p>
+</div></div></section><section data-id="330fd44bd8b4f7696994d800dfc4d646"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 233px; height: auto;" data-block-id="a60201288ddf8fc0f26a5fa22f6b7d0d"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Security</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="6bb1442730fdfb3b5dee21f21fef2394" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<p>Because people are terrible sometimes.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 600px; left: 180px; top: 648.5px;" data-name="text-75f051" data-block-id="9826ae99280ed69b3413b801ba1a36f4"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>...nearly all the time, really.</p>
+</div></div></section><section data-id="120089bde92e16cb82891b9cdc2acc05"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 111px; height: auto;" data-block-id="2e25d70271a949b5ca945c5e613fd69e"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>3 principles of software security</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="c24542fbbc0c7b802755f36b83c46ce0" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 329px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<ol>
+	<li>You can't add it later</li>
+	<li>Never trust the user</li>
+	<li>Defense in depth</li>
+</ol>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 767px; left: 96.5px; top: 645.5px;" data-name="text-455ff7" data-block-id="be9f0f5ac188418872617214cdc35323"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 79%;">
+<p>An evil user and a destructively stupid user are indistinguishable.</p>
+</div></div></section><section data-id="6db6ec337e0a0488548cdab71fed99ff"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 220px; height: auto;" data-block-id="5ad4a57aacfb01abe061095a6b06b20f"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Input validation</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="87b7631329d5d2d4f7ddef33ba890573" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Regular expressions are really hard and really worthwhile.</p>
+</div></div></section><section data-id="0b8c1da19d597028b3415b88be54fd97"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 193px; height: auto;" data-block-id="59261f285c935a240c210e995afa8219"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Speed</h1>
+
+<p>vs</p>
+
+<p>Efficiency</p>
+
+<p>vs</p>
+
+<p>Throughput</p>
+
+<p>vs</p>
+
+<p>Latency</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 49px; height: auto;" data-block-id="eacde66f0d1ea543251c4b68e21f1c47"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 12;">
+<h1>Performance</h1>
+
+<p>is</p>
+</div></div></section><section data-id="bbfd6dcd46ffeaf39684ba329acad984"><div class="sl-block" data-block-type="text" style="width: 876px; left: 45px; top: 0px; height: auto;" data-block-id="1cc548af0efbcf8e780aacf93dda246f"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11; font-size: 63%;">
+<h1>Speed is the only thing that matters</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="acb6b38f353e21f2409cd7ffc6d7c001" style="width: 822.878px; height: 500px; left: 59px; top: 79px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 12;"><img data-natural-width="446" data-natural-height="271" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/70a127055d56c5eb2a9136993bf34cf6.png"></div></div>
+<div class="sl-block" data-block-type="text" data-block-id="1969d76fbb58a81a0dc397eb48e52841" style="min-width: 30px; min-height: 30px; width: 903px; left: 19px; top: 611px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 74%;">
+<p><a href="https://blog.kissmetrics.com/loading-time/" target="_blank">https://blog.kissmetrics.com/loading-time/</a></p>
+
+<p><a href="https://www.soasta.com/blog/google-mobile-web-performance-study/" target="_blank">https://www.soasta.com/blog/google-mobile-web-performance-study/</a></p>
+</div></div></section><section data-id="9fd68e0eaf03173ca008386f9bf2553d"><div class="sl-block" data-block-type="text" style="width: 800px; left: 87px; top: 239px; height: auto;" data-block-id="6aea89a06cb81d76795fcc9a5fc6227e"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Efficiency</h1>
+
+<p>is about cost, not performance</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 600px; left: 187px; top: 644.5px;" data-name="text-7522f5" data-block-id="23e6536343eb812acbf1af5b15ccb5f5"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<p>People are more expensive than hardware.</p>
+</div></div></section><section data-id="7970bca6b18efea6ae7a62fdfdc19615"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 245px; height: auto;" data-block-id="aee8e1da3d8e0859eba5a99d8e8c6f0d"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Latency</h1>
+
+<p>is another type of speed</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 646px;" data-block-id="182c55d797ce09b544ac7197d03f6982"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>This is where I make fun of Australia.</p>
+</div></div></section><section data-id="cd4dce1b8e946c6b2bbfaf1123d6fde3"><div class="sl-block" data-block-type="text" style="width: 592px; left: 184px; top: 223px; height: auto;" data-block-id="76f1bf6616c78a3fc7977339d0558dde"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Moving closer in space</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 659px;" data-block-id="5f9c753e7a135fa6f838289b0609fc05"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 68%;">
+<p>CDNs are magic, and now they are free!</p>
+</div></div></section><section data-id="2c567a22363a01989fda7c5cc7b4b9da"><div class="sl-block" data-block-type="text" style="width: 559px; left: 200.5px; top: 216px; height: auto;" data-block-id="c340ee88a08e48ba2953f65554085c5b"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Moving closer in time</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 411px; height: auto;" data-block-id="71703ea7d537070582baf209e8069b9d"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 69%;">
+<p>Cram every damn thing into memory</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 600px; left: 180px; top: 650.5px;" data-name="text-aa6e69" data-block-id="f80d1d1b4e3a8b4a34b52c86b7135eb0"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Or just do less stuff. Also good.</p>
+</div></div></section><section data-id="6456a5ae3d3dd3ad9982bef226063eff"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 233px; height: auto;" data-block-id="121b9ae9655a16f14c0cbcc314fa9c67"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" dir="ui" style="z-index: 11;">
+<h1>Testing</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="8a9172196e654024a10afebb1d1eec2c" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 658px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 75%;">
+<p>TDD is a bad idea. Go on, @ me.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px;" data-block-id="8b52cc3702ff742721f02d72f29cdb08"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>is a thing you do for your future self</p>
+</div></div></section><section data-id="91ae47f9cc2b74aee70da9f68ba781c1"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 177px; height: auto;" data-block-id="3587823046d1eac14778b962b478e1cd"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Automate, automate, automate</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 659px;" data-block-id="2cccab0256a653e1e75aa320b47424db"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 73%;">
+<p>Make the intern do it</p>
+</div></div></section><section data-id="5ea24c153995ced364e8861dfff392a9"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 233px; height: auto;" data-block-id="239b8ab526314c252789a08bf5a148f7"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Write evil tests</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="15b48997b6b0cca3d9a8b9f2abe19f88" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 655px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 72%;">
+<p>"What happens if I put emoji in here?"</p>
+</div></div></section><section data-id="6352f137cf3dbaaaa6ac3ce4a4ebe199"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 221px; height: auto;" data-block-id="bd65eb40eab540fdc6478ec720c0ff19"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Debugging</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="1a16f060eabd6878960986ff15fed506" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 319px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 70%;">
+<p>Changing stuff at random is not debugging.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 824px; left: 68px; top: 647.5px;" data-name="text-056a96" data-block-id="8183ee6a3b14cfc4982d8584b0c815b5"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12; font-size: 81%;">
+<p>"This could never have worked" is a thing you will end up saying a lot.</p>
+</div></div></section><section data-id="bdacf08b4367cce86ae84121124f5bce"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 233px; height: auto;" data-block-id="657970b8e53444b6ce0270961e5abaec"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Be explorative</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="53930166a0b065e586b8546e82c6f098" style="min-width: 30px; min-height: 30px; width: 600px; left: 164px; top: 657px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 78%;">
+<p>"What does this button do?"</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 600px; left: 180px; top: 330.5px;" data-name="text-422f87" data-block-id="4bf77aaabcc215d78c8b98a838af2e7d"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Use the REPL</p>
+</div></div></section><section data-id="0194b36214840fbb3da2aa94dadd1e0c"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 233px; height: auto;" data-block-id="a6c482b86faf85edbe2526adc7f480db"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Binary search</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="eaf818be3d9ed6ed962b1137878b7a43" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 72%;">
+<p>The dumbest way to debug is also the best.</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; width: 712px; left: 124px; top: 639.5px;" data-name="text-d7cc2a" data-block-id="6155c52707f1fec2906a9cdd906a86c1"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Deleting huge chunks of code is why you need git.</p>
+</div></div></section><section data-id="3ef0a082f8a92853b66c75223ca84ee9"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 223px; height: auto;" data-block-id="5be5a9fed521373af07bb926c4db215c"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Architecture</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="8be0affabd2b3984a3f4913d51080395" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 331px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 88%;">
+<p>Bad code everyone uses</p>
+
+<p>is better than beautiful code nobody uses.</p>
+</div></div></section><section data-id="1fb6ad87a90d3c241310f2441c0b570c"><div class="sl-block" data-block-type="text" style="width: 697px; left: 132px; top: 144px; height: auto;" data-block-id="d3b87ae764c68614f558f8c34eb91c1f"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Frameworks are about people, not technology</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="f79f9c3bc6304f6eb8b6c175e15af295" style="min-width: 30px; min-height: 30px; width: 503px; left: 229px; top: 505px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>A pretty good framework is better than an amazing snowflake</p>
+</div></div></section><section data-id="a73dfe7d260202196bcf5da7d6549aae"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 42px; height: auto;" data-block-id="a95da022b9d415a1f7c1521da6744863"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Modularity is a scaling tactic</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 246px;" data-block-id="a3eb4584109e170ad07a7ac3cc96f2ac"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;">
+<p>Modules allow software to scale past the limit of our monkey brains.</p>
+</div></div>
+<div class="sl-block" data-block-type="image" style="min-width: 1px; min-height: 1px; width: 284px; height: 270px; left: 106px; top: 386px;" data-block-id="348413d97f97f793c9cbaaed4c044902"><div class="sl-block-content" style="z-index: 12;"><img style="" data-natural-width="1036" data-natural-height="986" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/705d13869a859c85866991eaddd1ebcf.png"></div></div>
+<div class="sl-block" data-block-type="image" style="min-width: 1px; min-height: 1px; width: 287px; height: 240px; left: 536px; top: 410px;" data-block-id="60d510f7c33fc4196d0489a66ceae693"><div class="sl-block-content" style="z-index: 13;"><img style="" data-natural-width="1061" data-natural-height="886" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/a876d4f5c06d7780eca0493b3b3aa13b.png"></div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 353px; left: 71px; top: 657px;" data-block-id="f30e7708fb3b3bd9fba04d11a0478423"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 14; font-size: 72%;">
+<p>13 functions, 78 interactions</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 353px; left: 503px; top: 657px;" data-block-id="8bb69413c23907f4c1eaaa729e60e198"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 15; font-size: 72%;">
+<p>13 functions, 16 interactions</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 353px; left: 71px; top: 356px;" data-block-id="fd4564e8c2bd5b47b95e857e76e76370"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 16; font-size: 72%;">
+<p>Monolithic</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 353px; left: 503px; top: 356px;" data-block-id="17bbf16c2184dbef6841add57bfbcfa0"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 18; font-size: 72%;">
+<p>Modular</p>
+</div></div></section><section data-id="6694824da9f973c4468d3f77ce193968"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 221px; height: auto;" data-block-id="c8a07574364424b1138cd80693e191c8"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text">
+<h1>Soft skills</h1>
+
+<p>is a bullshit term.</p>
+
+<p>These are the hardest skills.</p>
+</div></div></section><section data-id="1a80bee510ba7696b658692283f123ba"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 90px; height: auto;" data-block-id="235ac2702192acd58d77965729f63457"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Don't be an asshole</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="a2c508edaa9022b744cb67fb36959b39" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 267px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>"people will forget what you said, </p>
+
+<p>people will forget what you did, </p>
+
+<p>but people will never forget</p>
+
+<p> how you made them feel." </p>
+
+<p> </p>
+
+<p>Maya Angelou</p>
+</div></div></section><section data-id="9f5f057f55d4421951083c1618f71614"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 23px; height: auto;" data-block-id="cb813d0f714140a99eb80f63da3c8d22"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Value yourself</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="dfbc778cd4b3d76737e3be6a2cb0e40d" style="min-width: 30px; min-height: 30px; width: 881px; left: 40px; top: 629px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p><a href="http://lunar.lostgarden.com/Rules%20of%20Productivity.pdf" target="_blank">http://lunar.lostgarden.com/Rules%20of%20Productivity.pdf</a></p>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="a1b47c618fb222d28ebc1087b3eee568" style="width: 663.16px; height: 496px; left: 148.42px; top: 126px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 13;"><img data-natural-width="726" data-natural-height="543" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/655596e8537980c8bbc849209744a414.png"></div></div></section><section data-id="d87361ea81155a0153b59aa59a9f024b"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 23px; height: auto;" data-block-id="3f24f836f1e80f6eabd314ad2b155137"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Never work alone</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="0d4b365f160c50fb0d471bccb0d9ecd8" style="width: 620px; height: 465px; left: 170px; top: 145px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 12;"><img style="" data-natural-width="600" data-natural-height="450" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/1bb95990463dc91c685acac00f07a961.jpg"></div></div>
+<div class="sl-block" data-block-type="text" data-block-id="f4f238c51604cf38066bfc5e3d1ffc6c" style="min-width: 30px; min-height: 30px; width: 629px; left: 166px; top: 620px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<p>"Hey, you guys need any Cold Fusion done?"</p>
+</div></div></section><section data-id="993687d0778079691d2747ed7cf007da"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 41px; height: auto;" data-block-id="451027b14738606d751084b0a288e7d9"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Keep learning</h1>
+</div></div>
+<div class="sl-block" data-block-type="image" style="width: 811px; height: 413px; left: 75px; top: 198px; min-width: 1px; min-height: 1px;" data-block-id="c373a27971dd9001bca2e19a2f986d2a"><div class="sl-block-content" style="z-index: 12;"><img style="" data-natural-width="593" data-natural-height="302" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/425a46e50168a09393f7d14a642da509.png"></div></div></section><section data-id="3eb15cfb7eb0f0503ea4b3d33063608e"><div class="sl-block" data-block-type="text" style="width: 569px; left: 196px; top: 213px; height: auto;" data-block-id="c6bd02dcae4a06aef03acbd9505302a7"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>Share what you know</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 440px;" data-block-id="96e401cbc32208936cac30e446b829b4"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<p>Pay it forward.</p>
+</div></div></section><section data-id="e29e90db0d5936d3c5ac693d73621aef"><div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 136px; height: auto;" data-block-id="d48edb60c569a58d98acf6b022af37a4"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 10;">
+<h1>Interviewing</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 302px; height: auto;" data-block-id="6b75b083b7e721dc5b29b44c69022283"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11;" dir="ui">
+<p>How to find and get a job (by @jewelia)</p>
+<p><a href="http://bit.ly/finding_jobs" target="_blank">http://bit.ly/finding_jobs</a><br></p>
+<p><br></p>
+<p>How to interview other people:</p>
+<p><a href="http://bit.ly/you_suck_at_interviews" target="_blank">http://bit.ly/you_suck_at_interviews</a></p>
+</div></div></section><section data-id="9913330f85ab24861b1b57f0d5d30ab5"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 10px; height: auto;" data-block-id="d1bcfd70f87cc09dc371144b82646378"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Fight Impostor Syndrome</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="18edc1f7d6b38eb020c98fdfc82ee053" style="min-width: 30px; min-height: 30px; width: 888px; left: 27px; top: 293px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<ul>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://lgbtq.technology" target="_blank">lgbtq.technology</a> - LGBTQ in Tech Slack</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://witchat.github.io" target="_blank">witchat.github.io</a> - Women in Tech Slack</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://hiretechladies.com" target="_blank">hiretechladies.com</a> - Jobs for women in Tech</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://womenwhocode.com" target="_blank">womenwhocode.com</a> - Career services for women in Tech</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://peopleofcolorintech.com" target="_blank">peopleofcolorintech.com</a> - People of Color in Tech</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://devcolor.org" target="_blank">devcolor.org</a> - Community for black software engineers</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://techqueria.org" target="_blank">techqueria.org</a> - Latin@s in Tech</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://deafpros.com" target="_blank">deafpros.com</a> - Community for Deaf professionals</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="http://projectalloy.org" target="_blank">projectalloy.org</a> - will pay for you to go to a conference!</li>
+	<li style="color:rgb(51, 51, 51)">
+<a href="https://bit.ly/disabled-in-tech" target="_blank">bit.ly/disabled-in-tech</a> - Disabled in Tech Slack</li>
+</ul>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 171px; top: 205px;" data-block-id="3b7fe07448afca4638d2e55331f6aa80"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 87%;">
+<p>by ganging up</p>
+</div></div></section><section data-id="f0b3493b84e0e27945ba5cd63a8cd5ca"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 28px; height: auto;" data-block-id="7e790c389f61127f0825c85911126419"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 11;">
+<h1>Stuff I totally skipped</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="7e5cedca865995f95777683b29d3b386" style="min-width: 30px; min-height: 30px; width: 355px; left: 59px; top: 245px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 12;">
+<ul>
+	<li style="color:rgb(51, 51, 51)">HTML &amp; CSS</li>
+	<li style="color:rgb(51, 51, 51)">Even more databases</li>
+	<li style="color:rgb(51, 51, 51)"><span>SQL</span></li>
+	<li style="color:rgb(51, 51, 51)"><span>Authentication</span></li>
+	<li style="color:rgb(51, 51, 51)"><span>Security exploits</span></li>
+	<li style="color:rgb(51, 51, 51)">Deployment</li>
+	<li style="color:rgb(51, 51, 51)">Source Control</li>
+	<li style="color:rgb(51, 51, 51)">Caching</li>
+	<li style="color:rgb(51, 51, 51)">Monitoring</li>
+</ul>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 484px; left: 439px; top: 245px; height: auto;" data-block-id="fce648d5e7e0bf71e7ddc82a8d084fa4"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13;">
+<ul>
+	<li style="color:rgb(51, 51, 51)">Service-oriented architecture</li>
+	<li style="color:rgb(51, 51, 51)">Time zones</li>
+	<li style="color:rgb(51, 51, 51)">Distributed systems</li>
+	<li style="color:rgb(51, 51, 51)">Internationalization</li>
+	<li style="color:rgb(51, 51, 51)">Mobile</li>
+	<li style="color:rgb(51, 51, 51)">Offline-first</li>
+	<li style="color:rgb(51, 51, 51)">Visual testing</li>
+	<li style="color:rgb(51, 51, 51)">So. Much. Stuff.</li>
+	<li style="color:rgb(51, 51, 51)">Go explore!</li>
+</ul>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 912px; left: 11px; top: 602px; height: auto;" data-block-id="9a4ef7198e66e7617a57cdc173e819ec"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 14;">
+<p>The long(er) version:</p>
+
+<p><a href="https://www.youtube.com/watch?v=JIJZnF_L5KI" target="_blank">https://www.youtube.com/watch?v=JIJZnF_L5KI</a></p>
+</div></div></section><section data-id="fe8cb39969ddef4373689a4b7c99d8ba"><div class="sl-block" data-block-type="text" style="width: 800px; left: 80px; top: 97px; height: auto;" data-block-id="9a52bb061a95ce622e9c2bb4479990ae"><div class="sl-block-content" data-placeholder-tag="h1" data-placeholder-text="Title Text" style="z-index: 10;">
+<h1>It's finally over</h1>
+</div></div>
+<div class="sl-block" data-block-type="text" data-block-id="415ca9d8cf70db030b9dd7c43d13444b" style="min-width: 30px; min-height: 30px; width: 708px; left: 126px; top: 432px; height: auto;"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 11; font-size: 64%;">
+<p>Now would be good time to follow me on Twitter!</p>
+</div></div>
+<div class="sl-block" data-block-type="image" data-block-id="10ea3cbe3a022e8e58004ee723490819" style="width: 70px; height: 57px; left: 340px; top: 476px; min-width: 1px; min-height: 1px;"><div class="sl-block-content" style="z-index: 12;"><img data-natural-width="1107" data-natural-height="900" style="" data-lazy-loaded="" data-src="stuff-everybody-knows-february-2021/22cf1562875d34a4d3afd64658e2743a.png"></div></div>
+
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 195px;" data-block-id="d5f0c2abfdf006070eb6984aa7327665"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 13; font-size: 61%;">
+<p><span style="font-size:1.0em">It seemed like he would never shut up</span></p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 283px;" data-block-id="25ac8116b802133763898d5f3b5787b5"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 14; font-size: 61%;">
+<p>These slides are at:</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 600px; left: 180px; top: 591px;" data-block-id="fe3be1f1121d9b16dd6b5e9d1da3ede7"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 15;">
+<p>If you ask good questions I swear I will mail you stickers</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="height: auto; min-width: 30px; min-height: 30px; width: 205px; left: 416px; top: 476px;" data-block-id="cea1a1ecf345b1dfaa7c0f31f011f4a0"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 16; font-size: 145%;">
+<p style="text-align:left">@seldo</p>
+</div></div>
+<div class="sl-block" data-block-type="text" style="min-width: 30px; min-height: 30px; width: 898px; left: 31px; height: auto; top: 311px;" data-block-id="f2277fc75d6de34f7bdedee10570d684" data-name="text-8d9482"><div class="sl-block-content" data-placeholder-tag="p" data-placeholder-text="Text" style="z-index: 17;">
+<p><a href="https://slides.com/seldo/stuff-everybody-knows-february-2021/" target="_blank">slides.com/seldo/stuff-everybody-knows-february-2021</a></p>
+</div></div></section>
+			</div>
+		</div>
+
+		<script>
+			var SLConfig = {"deck": {"id":2055732,"slug":"stuff-everybody-knows-february-2021","title":"Stuff Everybody Knows @ Hack Reactor","description":"","width":960,"height":700,"margin":0.05,"visibility":"all","published_at":"2021-02-26T00:08:11.909Z","sanitize_messages":null,"thumbnail_url":"https://s3.amazonaws.com/media-p.slid.es/thumbnails/5b5ac1eb978973b5b4c2eaa2858992cc/thumb.jpg?1614298403","view_count":4459,"user":{"id":136956,"username":"seldo","name":"Laurie Voss","description":"","thumbnail_url":"https://media.slid.es/avatars/136956/laurie_2023_square.jpg","account_type":"pro","team_id":null,"settings":{"id":9647,"present_controls":false,"present_upsizing":true,"present_pointer":false,"present_notes":false,"default_deck_tag_id":null}},"background_transition":"slide","transition":"slide","theme_id":null,"theme_font":"montserrat","theme_color":"white-blue","auto_slide_interval":0,"comments_enabled":false,"forking_enabled":false,"rolling_links":false,"center":false,"shuffle":false,"should_loop":false,"share_notes":false,"slide_number":false,"slide_count":72,"rtl":false,"version":2,"collaborative":false,"deck_user_editor_limit":3,"data_updated_at":1614299014871,"font_typekit":null,"font_google":null,"time_limit":null,"navigation_mode":"default","upsizing_enabled":true,"language":"en","source_deck_id":null,"notes":{"d5bc45198728a36743f906db8ca855eb":"Hi! I'm Laurie\n21st time back at Hack Reactor\nSo happy you keep inviting me back\n37th version of this talk\nAlways love this talk\nYou are the perfect audience\nThis talk is close to 2 hours long\nIt is so long there is an intermission\nWhen you can escape\nThere are usually great questions at the end\nBut first: screenshot selfie!","9079c82356e97dce696b73ff94a5ae8a":"First: who am I?\nI am a web developer.\nBuilding websites for 25 years\nStarted webdev company at 16\nTook break for college\nFront-end, back-end, DBA, ops-guy\nThen CTO at npm\nThen COO at npm\nThen Chief Data Officer at npm\nThen I took some time off\nNow I'm Data Analyst at Netlify\nBut not what I am\nI build websites.","fd434c67006bc9672e09e06a43cfb78e":"What are we talking about?\nThere are lots of talks about new stuff\ncrazy hacks, new frameworks\nthere aren't talks about old stuff\nstuff we agreed was true 10 years ago.\nCompanies hire junior devs\nexpecting them to know these things\nbut you don't know them\nbecause everybody assumed you already knew them\nbecause EVERYBODY knows those things\nso nobody ever mentions them.\nThat's a stupid problem!\nThis is an attempt to fix.\nAn index, not a tutorial\nMostly a list of concepts\nwith a LOT of details thrown out","6fcf5466e8c405ebfbff430d63195e51":"But now a disclaimer\nThis is an arrogant idea for a talk\nIt's a ton of opinions\nI have reasons for holding these opinions\nBut unless you ask\nI'm just gonna state this stuff as fact\nI also asked people on Twitter\nAnd their answers helped me rank stuff\nStuff frequently mentioned gets more time\nBut I could be wrong!\nWhich brings us to the first thing","ea35046043daa706c102fca9edf4b648":"Which is that I know nothing\nAnd you know nothing\nHumans are bad at knowing stuff\nA problem summarized as\nThe Dunning Kruger effect\nDunning \u0026 Kruger were psychologists\nWho in 2000 studied\nHow good people are at stuff\nMeasured objectively\nVersus how good they think they are\nAnd how good they think other people are","66f58e50c2ddf78da420ccf2816f97b7":"How they did it was\nThey gave people basic, measurable tasks\nGrammar, logic, memory, math\nAnd graded them\nAnd asked them to grade their co-workers\nThen they divided everybody into quartiles\nBased on how good they really were\nTop quartile people are the best\nBottom quartile people are the worst\nThey discovered really interesting shit","d93f4be2f943a95ef141c995eb1f5fc4":"Top quartile people are GREAT\nBut: they think they are about average\nThey also overestimate how good everyone else is\nBecause it's easy, right?\nThis is also called Impostor Syndrome\nBeware impostor syndrome!\nThe industry is full\nof arrogant jerks who *think* they're great\nor for reasons of unconscious bias\nwill think you aren't as good.\nImpostor syndrome will make you agree with them\nand they are almost certainly wrong\nyou're probably awesome.","04c61d471f3592a045e0771822313872":"But the bottom quartile is the real danger\nBottom quartile are TERRIBLE\nBut they don't know that\nThey *also* think they're about average\nHave no idea how good other people are\nDon't over or under estimate\nJust random number generators\nThey have no idea what \"good\" looks like\nSo they *never get better*\nNeed mentoring to improve","5f789930104a268e686dc43059dea1df":"And the real danger here\nIs that both groups felt the same\nAs shown in this graph\nIf you know absolutely nothing\nOr know absolutely everything\nYou feel EXACTLY AS CONFIDENT\nThe only way to know is objective measurement\nAnd that's a problem\nBecause you can't always trust people to be objective\nThey might be racist, or sexist, or also DK\nSo be careful\nYou might be awesome\nBut you MIGHT be awful\nSo stay humble\nBut don't take any shit","f0e083abe5403aaa48dba1066778d512":"The final thing about DK is v. important\nWhich is that quartiles are independent\nBeing good at logic doesn't make you good at grammar\nBeing good at JavaScript doesn't make you good at Economics\nBe wary of startups run by people who know nothing about the domain\nAnd think they can figure it out\nBecause they are being fooled by DK\nAnd will be bottom-quartile for that domain\nIf you remember nothing else\nRemember about D-K","ad8df364b4d034e7014edd6a9005c770":"After D-K\nThe next most important thing to know\nTo be great at your job\nIs to automate everything\nBecause tasks that take a small amount of time\nBut happen all the time\nUse up surprisingly gigantic amounts of time\nfirst came to my attention via this XKCD","6eb3a3bf52d9d41d49c191cff71a1307":"But the XKCD one is weird\nThis is my version\nAssumes 8 hour working day\nGoes over 1 year\nCan you think of a task\nThat you do every day\nThat takes you an hour every day?","aab86723acb2aaf041c1977ac74ea12b":"The answer is typing\nIf you currently type at 30 wpm\nAnd you can speed up to 40 wpm\nYou'll save an hour a day\nOver a year\nYou'll save 1.5 *months*\nSo: who can touch type?\nIf you're at a startup with 12 months of runway\nAnd you go from 30 to 40wpm\nAnd it takes you a month to do that\nYou're *still better off*.","47b459992a21b051e1cb66ef96656e88":"Another is UNIX\nBetter or worse, UNIX is where we deploy\nSo be great on the command line\nLearn the shortcuts\nLearn bash\nLearn grep, and find and awk and sed\nTiny bash scripts compress a minute into a second\nThis is where 10x programmers come from\nThey're not faster at programming\nThey're faster at everything else\n(also 10x programmers are bullshit)","17df4427402d02fb0d5e23f7d02c0cfa":"Another thing to be great at is your editor\nI don't care which one\nvim or emacs or holy shit\nsomething written in THIS century\nThere's nothing wrong with IDEs\nBut pick one and get FAST at it\nThis seems obvious!\nBut I see 20-year veterans\nWho type with 4 fingers\nAnd can't remember editor shortcuts\nHow much better would they be?\nDon't switch editors.\nPick one and stick with it forever.","c0097f11edcbe887992566a710dc7f20":"But let's start with the code\nStarting with HTML\nHTML is the basis of the web\nAnd as such you should be great at it\nThis guy is TBL. He invented the web. \nWhat he was trying to invent was, well, something like Wikipedia.\nA database of linked knowledge that anybody could edit.\n","bb2cab9c4ed2e10eeda9b5c2f5181536":"Turns out HTML is a lot more flexible\nThe basic feature of that origin is still there\nSemantic markup\nHTML is supposed to *mean* something.\nNot just say what it looks like\nArticle, Section, Nav, Aside, h1\nYou should use them","e25b24934e50eacc60262039dbe0f463":"SM makes your data meaningful\nin ways you can't predict\nthe anchor tag has one simple meaning\nit says these words in here\ndescribe the content of this page\nbut it defines the web\nthat's why it's a web\nbecause of the links\nsearch engines, web apps\nthe whole 20-year revolution in our economy, all our jobs\nfall out of one tag\nthe other tags aren't quite that cool\nbut they're still great\nunpredictable uses of semi-structured data\nis what made the web successful","3bd4b7f91a0617bee4124cb45273cc37":"After HTML comes CSS\nNot a CSS wizard, you're probably better at it\nBut a few high-level principles\nFirst\nUnderstand the box model\nLearn the rules you're working with\nToo much CSS is heuristic, trial and error\nChange one thing, refresh, repeat\nTakes 3 minutes to place a box\nCould have been 15 seconds\nA small task, endlessly repeated\nSound familiar?\nTurn your CSS into science, not art","f95c5ce036850606541f306bbf585022":"Master the selectors\nCSS is incredibly powerful\nDescendant selectors\nChild + sibling selectors\nAttribute selectors\nPseudo-classes and elements\n@Media\nCSS can do animation!\nWay better than JS","265d0161b1703183bcd58dceef094f7b":"Finally: create your CSS semantically\nAt the moment your button is big and red\nBut actually it's the purchase button\nWant to make it green without changing your HTML\nOne convention: BEM\nA new possibility: CSS Modules. ","e430d20bc61b72870a5b32211684f59c":"So now let's talk about JavaScript\nThis talk is called Stuff Everybody Knows\nBut how to write JavaScript\nIs not a thing \"everybody knows\"\nThere's no consensus\nThere's no \"right way\" to build javascript\nThere are LOTS of wrong ways\nYou might not even learn JavaScript!\nHow many of you have heard of TypeScript?\nTwo things:\n1. You don't always need an app\n2. You should consider progressive enhancement","b1bb8efc56dc1ad09eb74b1e921e3960":"One more thing you should get great at\nis version control\nAnd by that I mean git\nthere are others, but use git\nit's how software is made\nit's essential to working in teams\nto effective debugging\nget effortless at git\nand your life will be faster and easier\nAnd once you're good at all of those\nYou can start actual web dev","4dae3cbeba2a42962defbceee2147c92":"A rant on this was the genesis of this talk\nRich apps are single pages, tons of JavaScript: Gmail\nContent sites are just flat pages: the New York Times\nThis is not \"new hotness\" vs. \"old and busted\"\n","4ccd4f6ed9e6c27d74ab4c4caa172ec5":"This is a spectrum\nSome sites should be apps\nsome should be content sites\nYour job as an engineer\nis working out which your app is\nYou need some metrics\nNot \"I am used to this kind\"","d9326f15f84d19af41ef6ccf30402096":"One metric is load time vs latency\nGMail has hundreds of actions per minute.\nEach little action takes milliseconds.\nThe time saved by not refreshing is enormous.\nNew York times has almost no actions per minute\nNo benefit to the machinery of a rich app\nGMail has a loading bar\nNYTimes does not\n","a583a3b7fa5489fe278829ab63a5d454":"Another metric is indexability. \nCan robots read your site?\nThis is getting less important.\nGoogle is getting smarter at reading rich sites.\nBut most search engines are not as good as Google.\nPeople navigate by search\nRich interactions make stuff more complicated\nMake it harder for robots\nMake it harder to search\nEmail? No search, no problem.\nEcommerce? No search, no company.","5c3a2b4f874cbf01eb008f5b4e66ceb2":"The 2nd thing is using javascript optionally\nA concept called progressive enhancement\nAn old idea that has lost popularity\nIf JavaScript is turned off, what happens?\n\"But nobody runs with JavaScript turned off!\"\n100% of people run with JavaScript turned off\nBecause it takes time to load\nAnd until it does nothing else happens\nIt also fails to load sometimes\nEspecially on mobile phones\nCan your app do something useful\nEven if the JavaScript doesn't load?\nIt can if you try\nAnd you should try\nServer-side rendering is progressive enhancement\nNOT the same as \"working offline\"","6a66f7c36ca4d5c74a7044bfca7839e4":"When page is loading, there's no JS\nIf script breaks, if connection slow\nMobile connections break\nEverybody sees page without JS\nAnd no fonts!\nExcellent post on fixing these problems\nfont-display property coming!\nIn summary: make it read-only at least \nThis is just good UX\nSpeaking of which...","22db8c65392af9c75b6ded757e9aaaab":"Sometimes javascript never loads\n","73d5f6c6b2c500d4cc7cbc5ebbf5e8de":"Basic idea: make your site at least read-only without JS\nStuff like Fastboot in Ember can help\nGeneral principle: design for failure\nMore about that later\nSegues nicely to User Experience","c786fd1f0c008b70f00a78baa5cec025":"User Experience\nNot what it looks like\nWhat it works like\nHow it feels\nWay more important","1ba50dd80723086e38bc5a7e5a4a503b":"A Principle of UX\nSolve your users' problems, not yours\nAim for usability over impressiveness.\nResearch!\nNobody interacts with carousels.\nThey're there to resolve arguments in the marketing department.\n","4056b6f71e2ca95eb52aa80df18843a6":"Be predictable\nKey to UX\nLinks _go places_, buttons _do things_. Not interchangeable.\nNobody scrolls horizontally.\nThere's actual research!\nDon't fuck with scrolling.\nThere is a principle here!\nSpatial memory\nHumans are a species of ape.\nNone of our sense work online\nExcept: we remember where stuff is as it moves around\nDon't break our only sense!\nCSS parallax and wacky scrolling is gimmicky\nDon't do it","f43cddc069402ea7f85f2316771d61df":"But UX starts before you visit\nStarts at your URLs\nCame up a lot on Twitter\nHTTP is a stateless protocol\nIts greatest strength\nPass someone a URL, it's a promise\nThey will see what you see\nSimple but fundamental to web\nThis is why links work\nWhy social sharing on the web is so powerful\nSo DON'T BREAK URLS.\nMake sure your old site URLs redirect to ones on the new site\nGood for google juice, good for user\nIf you have a rich web app, use pushstate\nIt will help users navigate\nIt will help you debug\nIt will help you *scale*\nBecause one day you might want to render something server-side","5f41cfc66357e69aced0c820995564b9":"Since 2014 the majority of time spent accessing the web is from mobile\nThis won't be true for every site\nBut mobile growing twice as fast\nHave to consider mobile\nRWA are SLOW\nMore on that in the perf section","3daa4279ab900663ba7dc5d15f2ebf99":"Final UX principle:\nDon't reimplement browser UI\nBrowsers have UI elements\nButtons, drop-downs\nThey work fine\nThey don't always look great\nBut they have a huge advantage\nWhich is they work EVERYWHERE\nEven in radically different contexts\nWhich brings us to","be022a0582dc00bf6ff27830a593de59":"Accessibility\nAccessibility is NOT OPTIONAL.\nAn accessible website fails gracefully.\n3.4% of users have limited vision\nAnd there's lots of other situations\nColor blind\nMotor control\nScreen sizes and resolutions\nBrowser elements get this right\nYou will not.\nYou know how grow sales by 10%?\nMake your website NOT SUCK.","2b8a7c86a75432b46afb3a04210a648f":"Now let's go deeper down the stack\nTo databases\nI love databases\nIn particular I love relational databases\nThis is another whole talk!\nRDBMS vs Object Store vs. K-V store vs. vs. vs.\nPick the right tool for the job\nAll databases have tradeoffs\n","02678004d1a8b59b81a615af9a39f6fa":"CAP theorem\nConsistency - everybody sees the same data\nAvailability - every request gets a response\nPartition tolerance - the system works even if communication is imperfect\nPick two!\n","7cb8a3637ef5afc53e52334becfac8d2":"But there are lots of other sacrifices beyond CAP theorem\nIndexability - can I lookup on other keys fast?\nDurability - how important is this data?\nScalability - will I need 1 box or 1000?\nPerformance - how fast does it need to be?\netc.","b111e7b898488813e599f54e6890cb93":"I could talk about all the databases that exist\nAnd the pros and cons\nAnd that's exactly what I'm going to do\nBecause you weren't tired yet, right?\nFeel free to bail","05ebc9da03268e28fc6b2dcbac4b8926":"Memory\nYou think it's not a database\nIt's an object store as close to your code as possible\nIncredibly efficient\nRestricted to one process\n","bfec9a288257b1a54de0c61882c8de9a":"Memcache\nSolves the problem of single process\nIt's memory but shared between multiple processes\nAcross multiple machines\nGoes away when you restart\nGreat for cache, or any emphemeral data\n","78a7b3afed19238451e7d9e003ec129c":"Redis\nLikes memcache, except it stores objects through restart\nIt also has neat atomic operations\nYou can also use it for queues\nReplication: experimental","fec51746cc232a5cf1d23daeac308207":"MongohnoDB\nGreat for prototypes\nSimple to use\nIt's not schemaless, the schema is in your code\nWhich leads to inconsistency!\nVery hard to operationalize at scale\nIt can't do transactions\nDoesn't guarantee availability\nGreat marketing department","00f02d9ba421469ac882468c28b09aff":"CouchDB\nA crazy document store\nA really great replication story\nA really terrible everything else\nQueries are map-reduce jobs in javascript\n*Single-threaded* map-reduce jobs\nUnderstand m-r?\nIt's basically not a database\nBut a really great message bus","04958fe88187fbce813ece631babbc9d":"LevelDB\nA key-value store that scales really well\nUse a variety of back-ends\nFrom google\nCan be installed via npm install\nSeems to be the killer feature!","ccdc4b1e07564fc07d86c2a985ad65c7":"MySQL\nThe de facto leader of RDBMS\nIt's old, has weird features\nBut it defines what people think of as databases\nMySQL got bought by Oracle\nAnd unsurprisingly has suffered\nThe inventor went on to create MariaDB\nWhich is the logical successor\nFun fact: the \"my\" in MySQL doesn't mean \"mine\".\n\"My\" is the name of the inventor's son\n\"Maria\" is the name of his daughter.","d01bd8374a00c3aaeaf42735cedd6ef8":"Postgres\nLike MySQL but better\nBut harder to administer\nWho knows why, after all this time? But it is.\n9.3 has JSON as a first class data type\nLets you do flexible schemae\nWithout Mongo","874ff00a1409aacda3a943abd19c61a5":"Oracle\nThe grand-daddy of databases\nIt does everything. It's amazing.\nIt's also very, very, very expensive.\nOracle is great because it comes with a person","73e1ac40a625d5010c6c8e2ca20b3cbe":"Cassandra\nA column store\nWhich means that it is hard to use\nOptimized for lots of similar data\nCassandra in particular:\nGood for high-write, slow read\nScales excellently, without downtime","a86646428ebcc3504252ea96c3d1b814":"Riak and its cousin cassandra\nAre high-scale databases\nScale up by adding boxes\nLose a box without losing data\nGreat uptime, some downsides\nComplicated queries - map reduce\nOperationally harder\nRiak has tunable C-A-P","529050f3e69fa7b409b70fa17130172f":"Neo4J\nA *graph* database\nFor storing relationships between nodes\nAnd answering questions like \"how many followers in my network\"\nGreat for that use case\n","373d1ee10884f5c28cb7c9fe9eb63a19":"ElasticSearch\nSpecialized DB for search\nIndex multiple fields\nGive them weights\nStopwords, case folding, plurals\nAll the bells and whistles\nOthers exist but it's great\nIt will forget everything once in a while\nSo use it as a cache, not a store","94c096ac9a1215aeb3d9084fa4b01420":"The File System\nAnother thing you don't think of as a database\nDurable, replicates well, atomic operations\nSlow -- but less so with SSDs\nKafka from LinkedIn is built on the file system!","2bfb57b3e88cd2d665cac5d1c9fd88e2":"HDFS/HBase\nHDFS is a distributed file system\nDesigned to work with hadoop\nHBase is a DB built on top of HDFS\nDistributed\nDurable\nWorks great with Hadoop\nKnow what hadoop does?\n","f2557607cb9a1922ca12ba6d9cc0d87c":"S3\nLike an even slower version of the file system\nBut scales forever and is infinitely durable\nIf you trust amazon\n","6742f5d94281f1960048f2729e2d9441":"Replication\nMove your data lots of places\nSplit reads and writes\nDuplicate reads to increase throughput\nEssential to npm's scaling\nIs not a backup strategy\nMagnolia","04de0d811433400b450b7e8b5ccd6e57":"Backups\nReplication is not a backup strategy\nBackups without restores are not backups\nOffsite has to be off-site and off-system\nCodeSpaces.com died because somebody broke in and killed instance\nAfter demanding ransom","1f21b3c241c1189883ad7b706cb44430":"The next big thing in security it Auth.\nAuth is 3 things:\nIdentification vs. Authentication vs. Authorization\nMain problem is that people get them confused\nIdentification says: \"I am bob\". It helps humans remember who you are","fa92670d6b938b1b2e6b8df3a3cc5f4a":"Authentication says: \"I am bob\" too but it *proves* it.\nAuthentication is for computers; identification is for people.\nIt is hard to be a human-readable ID and computer-verifable authentication\nAuthorization is different, it assumes authentication has already happened\nAnd it says what that person is *allowed* to do\nFor instance, a user called \"admin\" is allowed to delete users\n","8ca7c6173e7ee43260e2a8adac927fe6":"A common security flaw is to assume that somebody holding an identifier is authenticated\ne.g. a cookie called \"username\" with the value \"admin\"\nThat identifies and authorizes but *doesn't* authenticate\nWhy not?\nBecause users can edit cookies\nLet's talk about cookies","05447c9b964d6c66fb1118294f42eeaa":"Why do they get stolen?\nFirst: javascript can access cookies\nUse HttpOnly to prevent script access to cookies\nYou almost never want to do that anyway\nHttpOnly as in \"set by HTTP, not JS\"\nSecond: sent in plaintext\nThey're in every header\nAlways set cookies to Secure so they don't go over HTTP","cc6cd1820d8cf4c754a47626b5c0bb5d":"One huge source of security issues is auth\nMostly because it relies on cookies\nCookies are an old tech\nBuilt them before we knew what we needed\nOld, dumb features\nThey are headers\nSent with every request and in every response\nDon't use cookies for storage\nBig cookies add latency\nCookies should be a pointer to your storage\nThis is more efficient, and more secure\nBecause cookies often get stolen","1fbbba077a29ed9a8a955fdcdcd531a0":"Why is plaintext so dangerous?\nBecause of the way networking works\nThat few people appreciate\nIf we're all in this room\nConnected to the same network\nIf I make a request to the server\nThe response comes back\nAnd the router sends it to EVERYBODY\nAnd everybody else politely says \"no\"\nBut that's optional!\nYou can say \"yes\" and sniff every packet\nAnything in plaintext you own\nHappened to Facebook and Yahoo\nPeople in Internet cafes\nSo as soon as you use cookies\nYou HAVE to use HTTPS\nLuckily, certs are free!\nletsencrypt.org","120089bde92e16cb82891b9cdc2acc05":"Security was mentioned on twitter a lot\nAs something junior people suck at\nA few big principles:\n1. You can't add it later\n2. Never, ever trust the user.\nThey are frequently evil\nand are ALWAYS dumb.\nIt might be them\nOr it might be a botnet that hijacked them\n3. Defense in depth\nHave safety wrapped in safety\nProtect your network\nProtect your database\nHash your passwords\nSalt the hashes","6199b294f8cf6c3b5b9e479b05e46797":"Open Web Application Security Project\nReally know their shit about web security\nThey have a top 10 of web security problems\nWhich we are going to go through\nOne at a time\nYou've got time, right?","4d3a264a17474760f0024e5f80274cce":"Next up in security is XSS\nCross Site Scripting is a form of injection attack\nYou execute external JS\nTerrible if you forgot to make your cookies HttpOnly\nStill terrible. Redirect user, steal data\nThe WhoIs incident\nCSP can save you\nBut CSP is tricky","1ef38ab37e727fed2e9c8b48d142e42d":"CSRF: Cross Site Request Forgery\nForms can submit anywhere\nAttacker can assume you're logged in, and send you to a URL (stateless!)\nMake you send your money to China\nEnsure forms come from you\n","6db6ec337e0a0488548cdab71fed99ff":"And if there's only one thing I can say about security\nIt's about input validation\nInput validation is codifying your distrust of users\nDefine what you are expecting\nReject anything that doesn't match\nReject it on the client\nAnd reject it AGAIN on the server\nBecause somebody WILL find your API\nAnd send bad things to it directly\nStuff your app would never send\nRegular expressions are your friend\n[Facebook gender field bee movie]\n","06439add9236a87b09be7372f6d01cff":"SQL/command injection\nI'm a big fan of SQL, more on that later\nBut one of the worst parts of it is the way we tend to create it\nBy gluing together strings in real time\nWhat does this do?\nIt creates the opportunity for unvalidated input to wreak havoc\nThe OR gets attached to the password.\nAnybody can login as anybody\nwith any password\n25+ years old, still out there","8ba7544ce845c01ef4a8d887f62731a3":"direct object references\nDo you need to list the contents of a directory?\nDo you check if it's *only* that directory?\nHow about if they add \"../../\" to the path?\nHappened to npm in January 2014!","b2ece82233935e0d272cd40853b2171d":"Finally: missing security updates\nThere are still machines not patched against Heartbleed!\nIf rebooting takes your site down\nThat's a bigger problem\nNeed redundancy\n\nThat's it for security\nLet's move on to performance","22cdc4c2deeb60c7fe491cd43fac6a85":"Now performance!","0b8c1da19d597028b3415b88be54fd97":"Moving on from security to performance\nPerformance is a big topic\nWorth spending time on\nAnd there's lots of ways to measure it\nThere's Speed vs. Efficiency\nvs. Throughput vs. Latency\nBut the good news for you\nis that you only really need to care about speed\nspeed is the only one \nusers really give a shit about","bbfd6dcd46ffeaf39684ba329acad984":"Speed = does it take 1 second or 5 seconds?\nSpeed is essential.\nAs I said in the UX section\nAll users care about (research!)\nLook at this graph\nDon't use a slow language\nBuy hardware\nAll else fails: do less stuff\nGoogle SERP are super simple\nCan't emphasize this enough\nSpeed is the. only. thing. to care about.\nAnd 50% of web access is mobile\nIs your site fast on a phone?\nIf not, then mobile users will bail.\n53% of mobile pages are abandoned after 3 seconds.\nJavaScript is really slow on mobile\nCheck that last link for some data\nFrameworks may not be worth it on mobile\nWhich means frameworks may not be worth it","9fd68e0eaf03173ca008386f9bf2553d":"Efficiency = does it use a lot of processor or memory to answer in 1 second?\nPeople often optimize for efficiency when what they want is speed.\nOptimize for efficiency at 100+ boxes\nUntil then just buy more hardware\nHardware seems expensive\nBut your time is way more valuable\nYou'll work at a startup\nThat has WAY more money than time\nAnd you can be the hero\nBy setting money on fire\n\"I doubled the speed of the app overnight!\"\nBuy hardware\nUntil it costs as much\nAs hiring a whole person\nWhose job is to figure out\nHow to use less hardware","7970bca6b18efea6ae7a62fdfdc19615":"Latency is \"how long between making my request and getting a response\"\nIf your server takes 0.1 seconds to respond\nBut your server is 500ms away from your user\nYour latency is 1.1 seconds\nThrough no fault of your own!\nRich apps seem to reduce latency\nStuff *happens* faster\nTwo actual ways to reduce latency:\n1. making things closer in space\n2. making things closer in time","cd4dce1b8e946c6b2bbfaf1123d6fde3":"One of the greatest ways to reduce latency is a CDN\nOr Content Delivery Network\nCDNs have thousand of servers\nAll around the world\ngive them all the same domain name\n*MAGIC*\nrequests to the nearest server\nlatency drops, and your users get better experience\nCDNs are magical\nDon't change your app\nHuge performance gains\nThe catch: can be expensive!\nVery hard to do yourself\nBut again: be the hero!\nSet money on fire!\nNetlify is CDN! But cheap!","82d2b9ef58c4b246fbcda8e22aae2ccd":"Aside: this section lacks jokes\nI had a lot of caching jokes, but they're stale\nFirst type of caching: client caching\nLocalstorage!\nwikipedia used this to great success\nalso cookies, but don't\nOther form of client caching: cache headers\nTell the user's browser to keep things\nTricky but very effective","b35fa3e129b450e4935586640e40e9a8":"Edge caching: CDNs\ntake a bunch of servers around the world\ngive them all the same domain name\n*MAGIC*\nrequests to the nearest server\nlatency drops, and your users get better experience\nCDNs are magical\nDon't change your app\nHuge performance gains\nThe catch: very expensive\nVery hard to do yourself","77dceb9d033ee4f488e84792fb0cb4c3":"Asset caching\nStuff that is the same for everyone\nYour external CSS + JS files\nAll your images\nEspecially good combined with CDNs\nBut just cram 'em in memory\nMemory is always fast","779702c9a7785f56bea707670cbc87c3":"Full page caching\nthink about a home page that pulls latest stories from a database\nyour home page changes all the time\nbut does it need to change *every* time?\nEven very short caching useful\nIf your site gets 100rps\nAnd you cache for 1s\nYou go from 100 slow responses to 99 fast\nand 1 slow\nIf \"slow\" is 500ms and \"fast\" is 50ms\nYou've sped up by 10x\nAn order of magnitude!\nBetter yet, you've gone from 100rps on your DB\nTo 1rps: 2 orders of magnitude less hardware!\n","5e0e011fa77356fc9786af76530c0f4a":"Fragment caching\nwhat if pages different for every user?\nstill some parts same for everybody\nyou can cache those\nand get your app to stitch them together\nOr query caching\nEven if you don't render the same HTML\nMight all use the same DB query\nCache that response\nDBs are slow and memory is fast\nEven an in-memory DB hits network","dcfea97017cb2638f1449add254df169":"Preprocessing\nif question is an aggregation\n\"How many visitors today?\"\nA graph of hourly clicks\nPast hours never change!\nCount them once, and store forever\nNow your query is a select, not count\n\nNow we're down at the bottom of the stack\nWe did UX, databases, security, perf\nOne thing left: code itself","ecf036b70253407640848c235e90671a":"Once you cache: you can run less hardware\nBut introduces danger: thundering herds\nSomething falls out of cache\nEverybody tries to read it at once\nSuddenly there's NO caching\nSolution: jitter\n\n","6748a2fb5ec4da72f4abcec3dae03f71":"I said at the beginning\nThere's no right way to code\nJust lots of wrong ways\nHere's the wrong ways\nFirst: Globals\nYour code should rely entirely on stuff that is passed to it\nThis makes it easier to understand\nEasier to isolate\nEasier to debug\nBUT\n","9be5ecb27f536dd2b0fb54cb6cd9f7ee":"God objects\nOnce you start passing things around\nThere's a tendency to create an object called \"the state\"\nAnd attach all sorts of stuff to it\nAnd pass this huge object around\nHence \"god object\"","5e3c57e767a5b56b5a5b433d953a921c":"BUT\nMillion-parameter functions\nOnce you pass only the things you need, what if it needs 10 things?\nThen consider using named variables\nOr just having sensible defaults for things\n","dd18696fe9d23c8c67c8007d2f4e80e4":"Tiny/generic variable names\nStop using them. Stop abbreviating random things.\nTmplt for \"Template\"? Are you really saving anything?\nSolving for the wrong problem -- learn to type faster!\n","b3a3b3be3006f42956a54a0be9c46738":"Excessively \"clever\" code\nGiven the choice between doing it in an amazing novel way\nOr doing it a way that everyone's seen before\nResist the temptation.\nUse reusable modules, even for small things\nDo it the boring way. People will understand.\nAnd you'll be less likely to create a novel bug.\nInnovate where it's necessary; that's not on for loops.\nIf only you understand it\nYou can't be fired\nBut you also can't be promoted","7be7e0c6ea3c5a2d3e3826f48d53ca62":"Closely related to boringness\nCode readability\nThe importance of this is radically underestimated\nBoring code is more readable\nMore familiar\nUse comments. Lots of comments.\nYour audience is not you\nit's somebody who's just been hired\nand has to figure out what you were trying to do.\nDon't say what it _does_, say _why it needs to do that_.\ne.g. \"change name to lowercase\" vs. \"names must be lowercase because otherwise the database catches fire\"","6456a5ae3d3dd3ad9982bef226063eff":"Okay, getting to the end\nGonna start climbing back up the stack\nTesting\nIncredibly frequently mentioned on twitter\nTests SAVE time\nBut they appear to take time\nUp-front investment.\nThe tests save you six months from now\nFrom trying to remember how it works\nOr even worse\nHaving to explain to someone ELSE how it works\ninstead of your new project.","91ae47f9cc2b74aee70da9f68ba781c1":"Remember saving time by automating?\nTesting is a perfect place for automation\nBecause they're always the same\nAutomated tests are best\nBoil down hours of clicking into 15s of testing\nBut written manual tests help too\nAutomate via the intern\nAny test \u003e none","5ea24c153995ced364e8861dfff392a9":"Write EVIL tests\nThe tests you don't want to know what happens\nWrite software that is testable\nDon't test against a giant database\nUse test data\nMaintain tests\nNever have \"known failures\"\nSo much subtlety in testing\nHow to do it for visual things\nWhat about monitoring?\nI only have so much time.","6352f137cf3dbaaaa6ac3ce4a4ebe199":"Debugging also big on twitter\nDon't be superstitious. \nDon't know what code does? Take it out.\nIf it breaks when you do that, find out why. \nDon't commit code if you don't know what it does.\nBe deliberate when debugging\nDon't change a bunch of stuff for no reason\nForm a theory of what's broken\nChange that thing\nTest\nFails? Revert first thing, change, repeat.\nAlways know *why*.","bdacf08b4367cce86ae84121124f5bce":"Do *write* code that you don't understand\nThat's how you learn an API\nUse the REPL\nRead Eval Print Loop: the console.\nThis is a repetitive task that you can speed up\nDon't build an app\nJust paste in a line of code\nA task you do all the time\nBut you can do it much faster","0194b36214840fbb3da2aa94dadd1e0c":"You want a secret weapon for debugging?\nIt's called binary search.\nYou got a file with a bug in it?\nDelete half the code in the file.\nBug still there?\nDelete half again.\nKeep doing it until you're down to 1 line of code.\nIt seems like you shouldn't be able\nto delete half the code and have it still work\nBut nearly always you can.","a70001547ef9f113a4bee0ce940a4b44":"Binary search is the most powerful debugging tool in the world\nBug in file?\nDelete half the code.\nBug still there?\nDelete code you think doesn't do anything.\nBug go away?","1afda988655422b853b4bcf8ce1ee6d5":"Read the error logs.\nNo, like, actually READ them.\nThe whole line.\nIt is amazing how many people don't\nThe logs are trying to help you\nThey say what went wrong\nAnd on that topic","0d25a55235ef0cce95bc6c74650b06a0":"Write helpful errors. \"Invalid input\" is not a useful error.\nDon't spew to the user\nSpew to the logs and \nProvide helpful fingerprints for error reporting\n","3f2f859145479b23ff3b069d86f4bd0d":"Famous example\nTwitter's hash-bang URLs were the WORST\nTwitter's homepage, always and forever, must load their entire UI\nBecause any URL could be about to hash-bang you over into a specific tweet\nThey regret this","39138cc986931467a74f76f224d5614c":"One too-frequently overlooked aspect of UX is performance\nI'm gonna talk more about this later\nBut be fast\nMore than anything else \ndetermines whether people like a site\ninvisible part of UX\ndoesn't show up in screenshots\nFast websites encourage exploration\nSlow websites encourage abandonment","adfec88421b592f14aef6bf0629c9082":"All of these people use technologies\nThat modify browser UI elements\nThey speak them\nOr make them enormous\nOr turn them into grids instead of lists\nThey experience a totally different web\nbut if you use browser UI\nThe browser will get it right\nIf you do it yourself\nIt will fail and they will leave\nCutting your sales by 10% for no reason","71ff3f70260c08dcfbbecd39734f4a7a":"A quick aside: last 3 are all relational\nI love SQL. It's expressive, concise, clear, flexible, comprehensive.\nIt solves the API problem.\nIt became unpopular\nBecause it was over-applied\nPeople switched to NoSQL to solve some problems\nBut over-applied that too\nTwo things I wrote about SQL\n1. Use SQL\n2. Don't use ORM","330fd44bd8b4f7696994d800dfc4d646":"Let's talk about security.\nBecause people will break in\nAnd steal all your shit\nAnd destroy your business\nFor KICKS\nBecause people are JERKS\nBut first: intermission?","2dd69da1b42702f48fd4bc12cd69b3cc":"But why should you bother?\nWhy do you care about the next person?\nI'll give you a nice, selfish reason\nBecause when the next person can't read your code\nThey will come and find you\nThey'll walk over and bug you\nAnd that will slow you down\nAnother one of those things you don't want to blow your time on?\nExplaining your old work to new people.\nSo write documentation once and have it explained forever.","6d19bd1b67ac88782f8dc54f562b4ca5":"Next are 3 little things that didn't fit anywhere else\nBut are so important I kept them in","b80c6a79ba289b61607623f3b0b5cc0e":"Timezones are a trap\nThere is one true time zone, and it is UTC\nCapture everything as UTC, store it as UTC, output it as UTC\nConvert to local time zone at the last possible stage or all hell will brea","aa763e0e9ea40f8141b55b5d6affd022":"Speaking of time: YYYY-MM-DDTHH:MM:SSZ is your time format\nYou can print fancy other ones but store THIS\nUnix timestamps also work but are much harder to read\nMake the computer do the work, not you\n","a8f3e7714020f8eb84bb7b7d73e44062":"character encoding\nThere is also only one true encoding\nand it's utf-8\nUTF-8 works great\nUnless you get into more obscure languages\nWhere you need to use double-byte encodings\nAnd then everything breaks\nAnd you have to replace your whole programming language to fix it\nBut use utf-8 anyway\nBecause nothing is better","3ef0a082f8a92853b66c75223ca84ee9":"Another level of abstraction up\nComes system architecture\nIncredibly hard to boil down\nBut there's a few things I've learned\nSimple enough to say\n1. Make the simplest possible thing\nIt will be way more complicated than you can imagine.\nIt will take you 3 times longer than you expect.\nThat's not okay at a startup.\n2. Don't build for scale\nThink you're gonna have 10M users?\nSolve that problem when you get there.\nBuild something that works for 1000 users.\nIf 1000 people like it you can scale it.","f484a34c0b5b74dbe9b8b5fd4a987ee9":"Deployment\nAutomate all the things\nRemember about saving time?\nDeployment is complicated\nSo get it right *once*\nAnd save yourself production outages\nDeployment is a whole talk\nSkipping it!","1fb6ad87a90d3c241310f2441c0b570c":"Intertwined with architecture is frameworks\nPeople are always arguing about frameworks\nBut the key thing to remember \nIs that the advantage of a framework isn't technical\nIt's human\nRails changed the industry\nBy reducing the learning curve to zero\nSo pick a framework that everybody knows\nDON'T WRITE YOUR OWN for the love of god\nA framework nobody else knows has no advantages\n","a7d9a225eda257295610e9517bcc8630":"Because what's a module today\nWill become an API tomorrow\nAll your code is an API\nThink about how somebody unfamiliar to your code would work\nObvious argument\nSensible defaults\nConsistent results\nBuild a tool, not a contraption","a73dfe7d260202196bcf5da7d6549aae":"The only other architectural principle\nI'm bothering to include is modularity\nnpm is the world's largest repository of software modules\nSo understandably I think modularity is good\nBut why?\nBecause it helps humans, again.\nIf you encapsulate logic into a module\nYou don't have to remember how the module works\nMerely that it does.\nIt means 10 people can work together\nEach one building a module 1000 lines long\nEasy to debug, easy to maintain, easy to test\nAnd one more person who knows how they fit together\nProducing an app with 10,000 lines of code\nEven though nobody can fit that much code in their head\nIt helps humans scale up to huge applications","6694824da9f973c4468d3f77ce193968":"Climbing back to the top of the stack\nWe come to what are called soft skills\nThis is bullshit\nThese are the hardest skills\nThey are impossible to master\nTake a lifetime to learn\nBut we devalue them\nIt's right there in the name \"soft\"\nWe think they're easy\nAnd we should stop doing that.","427696085cf16c6a83a1a24ba5fddb12":"Consider how your code will work\nIf it's running in two places at once\nAs systems scale they become distributed\nThis is the hallmark of experienced dev\nToo complex to cover here\n(I tried before)","b13d8eff1d2d1f9f881cc358895e102c":"First up is planning\nWhich is part of design\nDesign = the best thing in the available time\nHave to estimate\nBut it's awful!\nDid you add time for design?\nFor tests?\nFor meetings?\nNobody works 35 hours a week.","1a80bee510ba7696b658692283f123ba":"And the most important one\nHell, the only one\nIs don't be an asshole.\nDon't belittle people\nDon't undervalue the non-technical\nDon't let the power go to your head\nThis is a weird time in history\nBe nice. Be helpful. Be kind.\nDon't equate your salary with your worth.","9f5f057f55d4421951083c1618f71614":"Value yourself\nJob is not worth health.\nCan get other jobs.\nDon't work forever in crunch mode\nNot just because it's awful\nBut because it doesn't work\nThey discovered this in the 19th century\nWhen auto workers unionized\nWorking 40 hours is sustainable\nWorking 60 hours works for 4 weeks\nAfter that it is *worse* than 40\nAnd it takes more than 4 weeks to recover","d87361ea81155a0153b59aa59a9f024b":"Now some career advice\nNever work alone\nTwo ways I mean this\n1. In your office\nDon't struggle by yourself\nAsk for help. \nJust not without trying first.\nSave your company money.\n2. Don't be the only tech person at your company\nPeople who work alone learn less stuff\nThey develop weird habits\nThey become the galapagos tortoise of developers\nAble to eat only one type of berry\nAnd unable to leave their island","7078446a4e646c3cddbd3d938334e39d":"The value of having peers is enormous\nThey'll keep you focused\nTeach you new things\nThis is an argument against being a contractor\nBecause you'll generally work alone\nAnother argument against contracting:\nyour employer won't pay to train you\nThey want the skills you have now\nReal employers will train you\nBecause that saves them money\nThey have to give you raises anyway\nOf course the argument for contracting\nIs you'll make a shit-ton of money\nIt's a good short-term solution\nDon't make it your career.","993687d0778079691d2747ed7cf007da":"Keep learning\nYour skills have a shelf-life and it's really short\nThe framework you use now will be obsolete\nSix months from now\nOr changed beyond recognition\nSo read articles\n(not Hacker News)\nGo to meetups\nGo to conferences\nIf you have a full-time job\nGet them to pay for conferences\nand other kinds of training","3eb15cfb7eb0f0503ea4b3d33063608e":"Related to learning\nIs sharing what you already know\nBe generous with your knowledge\nAnd your time\nThe knowledge is useless after 6 months anyway\nShare it while it's fresh\nWrite and blog and talk\nShare open source code if you can\nThis industry goes faster when we help each other\nI have my job\nBecause people who had no payoff\nTold me how to do it\nAnd that's what I'm here for\nTo pay that gift forward","8d05f0e5895e0eec6ccb00c4b4154fcd":"Finally, you have to GET a job\nThat involves interviewing\nPeople are bad at interviewing\nI wrote a blog about why\nDon't give bad interviews\nBut you'll get them anyway\nJulia Grace wrote a great guide to getting them\nYou should read both!\nBig tip: be nervous\nIt's normal to be nervous\nJust admit you are\nThey already know\nBut if you acknowledge you can move past\nAlso: admit when you don't know\nIgnorance is way better than a bluff","f9bad9f3491cfa42bac88b58681bae3c":"While we're talking about career choices\nYou need to think about where you'll work\nStartup, or big co?\nSpend time at a big company!\nGet big, hard things done\nRequire tons of teamwork and communication\nProvide great training\nMake your life at a small company easier\nif you learn the right lessons","9913330f85ab24861b1b57f0d5d30ab5":"I talked about impostor syndrome\nA really great way to fight it is to find people like you\nWhite males -- everything is fine for you\nYou will be taken more seriously than you deserve\nYou will get jobs you're not qualified for\nI am speaking from experience.\nYour job is to help everybody else out\nSpeak up for those afraid to speak\nAnd avoid unconscious bias\nEverybody else: this slide is for you","f0b3493b84e0e27945ba5cd63a8cd5ca":"Here is all the stuff I said I skipped\nHoly cow\nThe 2 hour version of this talk\nFrom nearly a year ago\nIs on youtube\nThere's the link\nSome of the stuff I skipped is in there.\nThe web is AMAZING\nAfter 23 years it still fills me with joy and excitement\nI hope I've communicated some of that\nI hope you enjoy exploring it.","fe8cb39969ddef4373689a4b7c99d8ba":"And I am done.","f8a0d54854f20167c453cea9536da866":"But what is your job?\nWell, it's a bunch of coding\nBut that's at most half of your job\nThe other half is communication\nThat means listening to the problem\nUnderstanding the broader context\nAnd the constraints you've got\nRecognizing priorities\nIf you are bad at these you will write code\nIt will solve *a* problem\nBut not *the* problem\nOnce you're done\nYou must communicate the solution\nExplain how it works\nWhy you made your decisions\nDocument it\nNow onto the first piece of web dev","e9e0254a09eae32bfe73a3046d6aed1c":"You should sleep\nMost people require 8 hours of sleep\nSome only require 5 or 6\nBut in the same way that everybody thinks they're an above-average driver\nEverybody thinks 5 or 6 is fine for them\nHarvard Business Review did a study\nAnd 95% of those people are wrong\nSo sleep. Eat. Exercise.\nWill never get your youth back.\nBy YC's stats, \u003c 1% chance of unicorn\n100% chance of regretting wasted youth","4b96d0d3743de26e01b5a863242b5df4":"You don't always need an app\nPeople love building rich web apps\nThey're complicated and fun to write\nBut they have trade offs\nThey take more time to build\nThey take longer to load\nWhat is your site *for*?\nIs it to read news?\nThen you should be optimizing for simple pages\nThat take no time at all to load\nDo you have a lot of mobile users?\nMobile internet is slow and so are phones\nDon't make an app if you can get away with it\n","845aff9cf1a0a64486fa395a4cd91066":"Another way to pick a database is to decide\nWhether what you need is *structured* data\nOr *speed of access* to data.\nThis is another pair of sliders.\nRelational databases are highly structured\nA relational database can answer a question, like\n\"How many people in August paid us more than $10 but didn't use the product?\"\nYour database wasn't designed to answer that question\nBut SQL lets you structure that question and figure it out.\nBut the structures that allow that ability slow it down.\nNOT the SQL. Nothing slow about SQL.\nThe relational nature, the structure is the slow part.\nThe opposite is an object store.\nAn object store will answer 1 question only:\n\"what object did I store at ID X?\"\nIf you've got a user database\nAnd you always look up users by username\nThat's a useful question!\nAnd because it does nothing else\nIt's SUPER fast.\nBut if you ask a question like\n\"how many users joined this month?\"\nYou will have to look at every single user\nSo object stores are bad at that.\nOpt in: want some examples?","716d9941574cea40277f092b9e1fa656":"Speaking of backups\nWhatever database you use\nYou MUST have backups.\nYou must RESTORE your backups.\nHappened to npm - deleted all rows in a table\nConsider the security of your backups\n\u003cCodespaces\u003e\nAnd speaking of security...","2c567a22363a01989fda7c5cc7b4b9da":"The other way to reduce latency\nIs by taking the exact same data\nAnd putting it somewhere faster\nAnd by that I mean memory\nAre you reading a file off disk?\nDisks are thousands of times slower than memory\nAre you reading off S3?\nS3 is really fucking slow holy cow\nPut stuff into in-memory cache\nWhenever you possibly can","84997e9fd1404f414ca7cae1a0323c6e":"And that's HTML\nThis guy is Tim Berners-Lee\nHe invented the web.\nWasn't really planning to.\nSomething more like Wikipedia\n2-way, editable database.\nThe remnant is still there:\ntags have meanings.\nUse them.\nAnchor tags have meaning:\nThis text relates to this web page.\nAll search engines work this way.\nThe whole web is a web because of one tag.\nDon't just use a soup of divs.\nStructure information first, style it later.\nAlso helps with accessibility.","59fbda0a243a8a7528f1090c088a5ce3":"But UX starts before you visit\nStarts at your URLs\nHTTP is a stateless protocol\nIts greatest strength\nPass someone a URL, it's a promise\nThey will see what you see\nSimple but fundamental to web\nThis is why links work\nWhy social sharing on the web is so powerful\nSo DON'T BREAK URLS.\nMake sure your old site URLs redirect to ones on the new site\nGood for google juice, good for user\n","b3878d734bde0027bd5db1c3f88a4cbe":"You should also support deep links\nBecause the web is social\nPeople share pages\nIf your app doesn't update its URL\nPeople will attempt to share\nAnd get just the front page\nAnd the experience is lost.\nThis isn't just good UX\nIt will also help you scale!\nTwitter did this once back in 2010.\nIE6 compatibility\nCreated hashbang\nNow and forever\nTheir homepage has to be tweets","e29e90db0d5936d3c5ac693d73621aef":"Finally, you have to GET a job\nThat involves interviewing\nPeople are bad at interviewing\nI wrote a blog about why\nDon't give bad interviews\nBut you'll get them anyway\nJulia Grace wrote a great guide to getting them\nYou should read both!\nBig tip: be nervous\nIt's normal to be nervous\nJust admit you are\nThey already know\nBut if you acknowledge you can move past\nAlso: admit when you don't know\nIgnorance is way better than a bluff","b24741aa6b0739a4459fd850adefe3e2":"Memory\nYou think it's not a database\nIt's an object store as close to your code as possible\nLook up any variable by it's name.\nIncredibly fast.\nConsistency amazing, availability great.\nRestricted to one process - NO partition tolerance.\nAll databases are judged relative to memory.","c141e98fbe36a8555613ae18f788afca":"Memcache\nSolves the problem of single process\nIt's memory but shared between multiple processes\nAcross multiple machines\nGoes away when you restart\nGreat for cache, or any emphemeral data\n","dca614924d095f8c9de42d533aca1fb6":"Redis is the next-best thing to memory.\nIt's an object store again\nIt persists things every 200ms\nThis is fine for most applications\nBut could be terrible for others.\nIt also has neat atomic operations\nYou can also use it for queues.\nConsistency great, availability a little less good\nIt can get busy or fail\nPartition tolerance a little better\nYou can replicate redis to another machine\nAnd use that one if the first one fails\nbut that takes consistency down.","f1da4b6ca55ca2459b3d045b47059413":"MongohnoDB\nGreat for prototypes\nSimple to use\nIt's not schemaless, the schema is in your code\nWhich leads to inconsistency!\nIt's also a huge company\nSo clearly it's doing okay.\nIt's quite fast.\nConsistency is not... great.\nAvailability is... also not great.\nPartition tolerance is... also not great.\nIt's not for me.","c2205efceeecfe641f34b828322b5b85":"MySQL\nThe de facto leader of relational databases.\nIt's old, has weird features\nBut it defines what people think of as databases.\nIt can answer complicated questions!\nMySQL got bought by Oracle\nAnd unsurprisingly has suffered\nThe inventor went on to create MariaDB\nWhich is the logical successor\nFun fact: the \"my\" in MySQL doesn't mean \"mine\".\n\"My\" is the name of the inventor's son\n\"Maria\" is the name of his daughter.\nAnyway, relational databases are fun.\nConsistency is... flexible.\nIf it runs on one machine it's good\nIf you run it on several machines less good\nbut then it's more available.\nIts partition tolerance is famously bad.\nIf the machines lose sight of each other\nthey tend to freak out.","26de0cda7c05d23b55f4f86425914779":"Postgres\nLike MySQL but better\nBut harder to administer\nWho knows why, after all this time? But it is.\n9.3 has JSON as a first class data type\nLets you do flexible schemae\nWithout Mongo.\nLike mySQL: good consistency\nLets you replicate for availability\nMuch better at partition tolerance.","54466f421eb43ffa594d33bd0c6d9b32":"Oracle\nThe grand-daddy of databases\nIt does everything. It's amazing.\nIt's also very, very, very expensive.\nOracle is great because it comes with a person.\nConsistency amazing\nAvailability amazing\nPartition tolerance amazing\nPrice tag ASTOUNDING.","0dd704f2d4ac99b5e1f13424737fb822":"ElasticSearch\nSpecialized DB for search\nIndex multiple fields\nGive them weights\nStopwords, case folding, plurals\nAll the bells and whistles\nOthers exist but it's great\nIt will forget everything once in a while\nSo use it as a cache, not a store.\nSuper great features!\nConsistency TERRIBLE\nAvailability TERRIBLE\nPartition tolerance TERRIBLE.\nBut that's not what it's for.","9765e78b32d17109585e86eccf620093":"Replication\nThis is part of making availability happen.\nMove your data lots of places\nSplit reads and writes\nDuplicate reads to increase throughput\nScaling strategy\nIs not a backup strategy\nMagnolia","5b31a9cdd6e43f119539a21a38c6896c":"An alternative to just keeping stuff in memory\nIs IndexedDB\nIt's a database that lets you store objects\nIt's available in most modern browsers\nSo you can store a ton of data\nAnd query it from web workers and stuff which is cool\nPouchDB is a popular library to make it easier to use\nBut of course it's only in that browser\nAgain, consistency and availability great, no Partition tolerance.\nSo unless it's just a demo\nYou still probably need a real database","da3b86702ab3c2c48088a76630a498bd":"And the final stop on this tour is the file system\nNot really a database\nBut a GREAT place to store stuff\nFlexible, scalable, searchable, easy to replicate and back up.\nConsistency *perfect*.\nAvailability *perfect* until the machine fails.\nPartition tolerance not so much.\nLinkedIn needed a message bus\nInvented this system called Kafka\nCould have built anything\nStored it on the file system\nAmazon has S3\nWhich is like the file system but even slower\nScales infinitely - infinite A and P, very low consistency.\nS3 is just never down. Like once in a decade.","1306bfda9e2c884ee2e9c3320db6f188":"Moving down the stack to databases\nFirst off: there is no database that is always good\nThey all have different trade-offs\nThey will all suck under the wrong workload\nLearn about as many as you can\nDon't pick your favorite database for everything\nPick the best database *for this app*; remember constraints?\nBe prepared to use lots of them.\nBut how do you pick?","38dcdf2045d73f24ef5583dea74dbfc6":"There are lots of ways to decide what kind of database you want\nOne way is CAP theorem.\nThe C is consistency: \ndoes this database always give the same answer to different clients?\nThat's useful if you're like, a bank. \nYou don't want disagreement about how much money there is.\nThe A is availability:\nDoes it always give *an* answer?\nYou might be okay with stale data as long as you get *something*.\nP is partition tolerance:\nIf this database runs on multiple machines at the same time\nwhat happens if the network breaks and they can't talk?\nBasically, you can think of CAP as 3 sliders\nIf you want high consistency, always the right answer\nAvailability goes down, because you might not *know* the right answer\nSo you might need to say \"I don't know right now\".\nIf you slide partition tolerance up\nYour database will be able to scale really well\nBut it will definitely mean consistency goes down.\nAll databases pick some mix of these.","a6969b0ecce002bc1372922d96e7de95":"You may have heard of the Jamstack\nAlso sometimes called \"static sites\"\nThese are the thing my current employer is famous for.\nStatic sites are very popular these days\nAnd one of the reasons they're popular\nis because they're really fast\nAnd one of the reasons they're really fast\nIs that they being rich apps whenever possible.\nThey pre-render everything they can at build time.\nThe popularity of Jamstack is a great example\nof how something fast but simple\ncan win even at the macro scale of \"the whole web industry\"."}}};
+
+
+			// Use local fonts
+			SLConfig.fonts_url = 'lib/fonts/';
+		</script>
+
+		<script src="lib/reveal.js"></script>
+		<script src="lib/reveal-plugins.js"></script>
+		<script src="lib/offline.js"></script>
+
+		<!-- Initialize the presentation -->
+		<script>
+			Reveal.initialize({
+				width: 960,
+				height: 700,
+				margin: 0.05,
+				
+
+				hash: true,
+				controls: true,
+				progress: true,
+				mouseWheel: false,
+				showNotes: false,
+				slideNumber: false,
+				fragmentInURL: true,
+
+				autoSlide: 0,
+				autoSlideStoppable: true,
+
+				autoAnimateMatcher: SL.deck.AutoAnimate.matcher,
+
+				scrollActivationWidth: null,
+
+				center: false,
+				shuffle: false,
+				loop: false,
+				rtl: false,
+				navigationMode: "default",
+
+				transition: "slide",
+				backgroundTransition: "slide",
+
+				highlight: {
+					escapeHTML: false
+				},
+
+				plugins: [ RevealZoom, RevealNotes, RevealMarkdown, RevealHighlight ]
+			});
+		</script>
+
+		
+
+
+	</body>
+</html>

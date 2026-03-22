@@ -1,0 +1,1868 @@
+Introduction
+0:00
+the important part of any talk is to do
+0:06
+I can't
+0:14
+[Music]
+0:19
+[Music]
+0:32
+this is my second time talking at app Academy but the last time was three years ago so you were in a building that
+0:38
+was across town and of course none of you were born yet this is but this is
+0:43
+the 29th version of this talk this talk is being pretty popular perennially for
+0:49
+the last couple of years and so at this point it's well we're fine and I've been giving giving into lots and lots of
+0:55
+bootcamp audiences for five years now and you were the perfect audience for this talk that's why I keep giving it to
+1:01
+bootcamp audiences because it is all about the very next thing that you're about to do as soon as you are done
+1:07
+learning how to do a web app this is all of the other stuff that you're gonna have to learn how to do so like I said
+1:13
+I'm the CEO of NPM Inc SEO is a strange person to give a technical talk and that's because that's not really what I
+1:18
+am what I am is a web developer for 22 years I started doing web development
+1:25
+when I was 16 years old and then I took a break to go to college and then I was a front-end guy and it was a back-end guy and then I was a DBA for a while
+1:31
+then I was an ops guy and then I was the CTO at NPM and then [ __ ] happened that I
+1:37
+became the CEO of NPM but what I really AM is a web developer that's who identify as and that's what I really
+1:43
+care about that's what I'm passionate about and I making the bigger than I thinking them fast so what are we going to be talking
+1:50
+about today we're going to be talking about the stuff that everybody knows what I mean is there are lots of talks
+1:57
+about new stuff there are lots of talks that are trying to persuade you to adopt some one framework or something that
+2:02
+somebody just invented or to do something that nobody really does yet and there are not a lot of talks about
+2:09
+the stuff that everybody assumes you already know the stuff where when you get your first job and you arrive on day
+2:15
+one they ask you to do something in your leg I've never done that before I don't even know what that means
+2:21
+and that's because there's stuff that we agreed was true and good like 10 or 15
+2:26
+years ago and it's still good and it's still true but one thing is to talk about it that's not a particularly
+2:31
+exciting thing to give a talk about but the result is that people who come out of boot camps especially they arrive at
+2:37
+their first day and people get mad at them for not knowing stuff that everyone
+2:42
+assumes that they should know nobody told them and death well that's what this talk is trying to fix this talk is trying to give you a picture of the big
+2:49
+room that you're in see that you can find all the stuff that you should be exploring it's not a tutorial in two
+2:55
+hours it could not possibly give you all of the information about how to be the best web developer you can possibly be
+3:01
+so basically you're in a big dark room on shining a flashlight and going there's a sofa over there and that's the fridge and that's a big hole that you
+3:07
+can fall into and I'm turning off the flashlight and I'm going home and you have the rest of your life to sort of
+3:12
+explore the room and after a disclaimer
+Disclaimer
+3:21
+that's a ridiculously arrogant idea for a talk right it has walked into the rooms like and everything about that development
+3:27
+new people that know this is a ton of opinions glued together its opinions
+3:33
+from 22 years of being a web developer so they're not totally unfounded opinions but they are opinions and they're people who disagree with me
+3:38
+about lots of this stuff but I'm not gonna like preface every single thing I
+3:43
+say what I think or in my experience just assume that's in them I also asked
+3:49
+people on Twitter regularly to sort of give me feedback on this talk experienced web developers to tell me do you think this is important should I
+3:55
+change this sort of is this not popular anymore that kind of stuff so this is to some degree of crowd saw stuff as well
+4:01
+but that brings us to the very first thing which is that I could be wrong and
+4:08
+that you could be wrong in fact all of us are wrong nearly all of the time because knowing stuff is a thing that
+4:14
+humans are bad at this problem is summarizes a thing called the dunning-kruger event Dunning and Kruger
+4:23
+was psychologists who did a study in 2000 about how good people are at how
+4:32
+good people are things and how good people think they are things and how good people think their co-workers are
+4:38
+at things when measured objectively and how they did it was they gave people
+Dunning Kruger
+4:44
+some basic measurable tasks and stuff like math and logic and grammar things where you can have a right and a wrong
+4:50
+answer and they graded them on those things so they had a sort of objective measure of how good are you at these
+4:55
+things where we can actually actively say this thing and then they asked those
+5:00
+people who have done the test to grade themselves and to greet their co-workers at the sink tasks so the people who are
+5:07
+really really good at things they put them into the top quartile and people who are really really bad at things and put them into the bottom quartile and
+5:13
+they discovered some really interesting things about those people so the top quartile people the people who are
+5:19
+objectively really good at stuff think they're just about average they they undervalue themselves and the other
+5:27
+thing that they do is they overestimate how good everybody else is it's tough you've probably this is probably familiar to you as impostor syndrome and
+5:34
+posture syndrome is when you're so good at something that it feels easy and because it feels easy you think you
+5:40
+can't be trying very hard and therefore you think you're not as good at it as you really are and also because you
+5:45
+think it's easy you think that everybody else does be pretty good at it because it's easy right everybody wants mean okay less impostor syndrome is dangerous
+5:54
+because it makes you vulnerable to arrogant jerks who are predisposed to believe that you are less good at things because you are also predisposed to
+6:01
+think you're less good at things it makes you blank and reliable to believe the jerks which is a huge problem so
+6:08
+what I'm gonna talk more about this later but don't let jerks who think that you're less good than you are just
+6:14
+because they walks into through and thinking that convince you that you're not but the second court the model for
+The Second Court
+6:22
+tell people that is the real danger zone the people in the bottom quartile are absolutely [ __ ] of things and they don't
+6:27
+know and that's a real pro they also think
+6:33
+they're about average the people on the court tell people think they're about average but when they're what's really interesting is when you ask them to rate
+6:39
+how good everybody else is and they don't underestimate they don't overestimate they're just a random number generator they're just like all
+6:46
+over the [ __ ] map and that's because they don't know what good and bad look like they're so bad that they don't know
+6:53
+that they're doing it badly and they also don't know what that other people are doing it well and that the reason
+6:59
+that's a huge problem because it means they don't get better they have no feedback mechanism because if you're bad
+7:05
+at something and you recognize you're bad at something then when you do it better you can be like ah ok I'll just do it better but if you suck it it's so
+7:11
+hard that you can't even tell it you're doing badly you don't get better the way
+7:18
+to get out of the bottom quartile is focused mentoring from somebody experienced and that is a good thing for
+7:23
+boot camp boot camps our way to pull yourself out of dunning-kruger bottom quartile the way that you know you've
+7:29
+got exited the bottom quartile is one day you wake up and have realized I should do me like I know [ __ ] nothing
+7:35
+I'm just overwhelmed by my own ignorance of this topic and that is when you know that you've created the feedback
+7:41
+mechanism when suddenly you're overwhelmed by how dumb you are that means that you're fine
+7:50
+but the real danger here is that both groups feel the same right like I said they both feel that they're about
+7:57
+average so if you feel that you're there if you're at that line and you feel
+8:02
+pretty okay about yourself you're either absolutely excellent at this thing or really really terrible at this band
+8:09
+there's no way for you to know which one of those you're in so this creates this
+8:15
+delicate psychological balancing act where you can't let anybody give you [ __ ] but you have to stay humble just in
+8:20
+case it turns out that you're terrible so after dunning-kruger the next most
+8:27
+important thing to know about your job is to be to be good at it is to automate everything because tasks that take a
+8:33
+small amount of time but happen all the time use a surprisingly gigantic amount of
+8:39
+your life this first came to my attention by this thing which is an xkcd strip but randall munroe doesn't have a
+8:46
+job and doesn't really understand how jobs work so his math was a little weird
+8:52
+so I made my own it assumes that you've got an eight-hour working day and that
+8:58
+you've got about a year to do whatever this thing is can you think of a task
+9:03
+that you do every single day and it takes you about an hour every day
+9:09
+the answer is typing if you type at about 30 words per minute which is sort
+9:14
+of you know average beginner typing speed and you could speed up to 40 words
+9:20
+per minute which is still pretty accurate still pretty average of the typing speed you'd save an hour a day
+9:27
+assuming that you were spending eight hours a day typing and by the math of
+9:32
+this thing that means that over here you'll have saved yourself one and a half months of time by going from 30
+9:39
+words per minute to 40 words per minute which is really not very difficult to do so if you think about it just like if
+9:44
+you just entered a startup and your startup had 12 months of runway and you are like I'm gonna do nothing for the
+9:50
+first 4 weeks but learn how to type faster that would still be worth it you'd still be better than if you just
+9:55
+tried to run the whole year as a slow typist but this is just an example of
+10:02
+one of this category of extremely common tasks where getting very very good at it
+10:08
+pays off in the other another one is units for better or worse unix is where we deploy websites people use mac OS
+10:15
+they use windows but when you actually put the website others out into the world it's going to be on some flavor of
+10:21
+unix it's probably going to be linux and it's probably going to be a food too so you need to be good at the command line
+10:27
+you need to be comfortable on the command line it can't be this thing that you go to when you have to and you're kind of scared of it it has to be
+10:33
+effortless because if you have to spend five minutes thinking of commands and googling stuff every time you want to
+10:39
+type anything into the command line you have to do that [ __ ] all day it's your whole life so you need to take that five
+10:45
+minutes down to zero seconds of googling stuff before you can use stuff on the command line and suddenly you will be
+10:51
+much much faster there's this myth in the in the tech industry of the 10x programmer and the
+10:58
+10x programmer is it's stupid movie programs faster than other
+11:05
+everybody programs in the same speech some programmers are dramatically more productive than other programmers
+11:10
+because all they do is program they've got rid of all of the other stuff they got rid of all the endless googling of
+11:16
+stuff that they should know anything operative you know basic hygiene and less code
+11:22
+I'm not suggest getting rid of basic hygiene but I do suggest learning how to be really good at units and really good
+11:29
+at bash in particular and in particular bachelors every time you have a sequence of commands that you will all the time
+11:34
+like five or six lines of code turn that into a script turn it into one thing that you don't need to remember those
+11:41
+commands anymore you just need to go test enter or deploy enter or whatever the [ __ ] it is that you're doing turn it
+11:47
+into one thing get it right one time get perfect and then never think about it again because again you're taking five
+11:52
+minutes of ten minutes out of your life but you run fifty or sixty times a day and turning it into zero seconds another
+12:01
+thing to be really great that is your editor and don't care which editor you use you can use them where you can use Emacs or you can use some piece of
+12:07
+technology invented in this century that would be fine there's nothing wrong with IDE s there's nothing bad about them the
+12:14
+important thing about the editor that you pick is to pick it and stick with it forever there is this group of people
+12:21
+who are super good at them who will tell you then the real programmers use the reason they
+12:27
+think that is because they have been using them for 30 years of course they're good in Finland been using it
+12:33
+for 30 years and you use anything but 30 years you'd be like a [ __ ] wizard at it it doesn't matter BIM is the worst
+12:39
+piece of [ __ ] software have ever units you have the right to do anything now the only reason BIM is good is
+12:46
+because people are so very very good at them and they invest the time use any etiquette you like but don't switch all
+12:52
+the time don't change your keyboard layout - Dvorak don't be constantly trying on new fonts and colors because that's just gonna make you slower and
+12:58
+the thing that you want to do is forget your editors there just have it be an extension of your brain so all of this
+13:08
+seems kind of obvious and Keynes condescending and I've been looking to the Rumi you need to get faster and typing and learn your editor and yet
+13:14
+there are 20-year veterans of the tech industry who type with four fingers and are constantly switching their editor
+13:21
+every day and every time I meet them I'm like why why how much more valuable you've contributed to the world if you
+13:26
+haven't [ __ ] up your editor every three weeks trying to find something that is better in some way so the last
+13:33
+thing that you should get really great at is virtually controller by version control I mean get there are other ways to do version control but it is the only
+13:39
+one that matters get is how software is made it is essential to how teams work
+13:45
+in the software industry is essential to getting your job done it is essential to deploy and essential to editing it is
+13:51
+essential to every process you will spend all of your life working with git so if you are currently at the stage as
+13:56
+I sometimes still embarrassing you find myself where you do something wrong whole bunch of greater than and less
+14:02
+than show and you like I should have created the merge conflict again then you need to get into a place where that goes away
+14:08
+we need to be effortless it get merging at branching at doing that squashing stuff down and doing all of the weird
+14:15
+get [ __ ] that people do because again it's gonna be like breathing to you it has to be like breathing to you cuz
+14:20
+you're gonna spend all your time there so you've done all of that stuff and now you're ready for actual web novella but
+14:29
+what is that - a webinar it is not coding all the time it's about half coding all the time and that's kind of
+14:35
+generous the other half of your job is communication that job of every engineers about communication if you
+14:42
+just write the perfect algorithm that's great but how did you know the problem was you needed to understand what people
+14:49
+were telling you to do and the problems they were having and particularly the constraints that they weren't operating
+14:54
+under right if somebody tells you okay right starting over the very first
+15:00
+question that comes out of your mind should be how long do I have to write this thing because if you have six weeks
+15:05
+to write this then and you can read them amazingly perfect sorting algorithm is something hungry there's a bad example because everybody should just use
+15:11
+pre-written sorting algorithms but pretend I used a big better example if
+15:16
+you've got six weeks to do it then you can do a perfect version of that thing but often in a real world program in
+15:22
+situations in an actual industry that we like it needs to ship tomorrow and then you'll be like okay I will go and find a
+15:27
+library that does that thing right you fundamentally misunderstood the problem if you if you think that you have enough
+15:33
+time to program a new solution and you don't right you need to understand how much can it cost on how many boxes is it
+15:40
+supposed to run how many users isn't going to have does it need to be fast or does it need to be accurate
+15:46
+just and the constraints and then once you've written the thing you need to be able to communicate those constraints
+15:51
+back out to the world you need to be able to tell your co-workers well it's super fast but it breaks like one time
+15:56
+in fact and they'll be like oh that's what we wanted more no I can't use that under any circumstances right depending
+16:02
+on your application that's going to be true or not so talking about what you're doing finding out what other people need
+16:09
+you to do and then telling other people what you have done is absolutely essential to your job in a way that a
+16:14
+lot of developers don't understand so let's move on to the first actual piece
+HTML
+16:19
+of web development which is HTML this guy is Tim berners-lee my personal hero there's not a lot of technologies
+16:28
+in the world especially mono technologies you can point at one guy and say he invented it but this is actually true like everybody agrees Tim
+16:34
+yeah he did it he invented the web but he wasn't actually trying to invent the
+16:40
+web that we used to do what he was really trying to deal with something a lot more like Wikipedia what he had in mind was a database of knowledge that
+16:47
+was a way I think the research NGOs everybody the internment they Stan lies all of the anchor type obviously the
+16:54
+rest can do we could say which wasn't even exist where it was due to all of the other side whether it's the music
+17:01
+because of this incredibly simple evaluation trying to build a still there that thickness freedom and determine all
+17:08
+of these other times to mark some information you think about design out to be a way of dissipating in 3d at
+17:13
+least three meters so when you rang gauge to know if Rankin done is like written 5000 in a this is their screen
+17:21
+reader is just going to be something like well this is Susan here's another tech behind of the Technic is another
+17:27
+tag I don't know that job which means because I don't know what's that attacked marina there's tags if
+17:32
+volatility Southwest amendment is because you know synthetic everything's
+17:38
+in your for it because then there's an accurate airspeed you to know what it's in example said it's gonna read a text
+17:47
+aside constantly other changes right the
+17:54
+recent search engines know stuff is relevant or not relevant because they analyzed all of the anchor tags in the universe and decided which ones are
+18:01
+linking to where our words they were limited by the time that they did that it's extremely complicated algorithm but
+18:06
+it falls out of this incredibly simple basic relationship and that mechanism
+18:11
+created the entire web and all of the other tags to do similar things if you think about how somebody with who's
+18:19
+using a screen reader is going to be using your website if all you've done is like written 5000 divs and a couple of
+18:25
+spans their screen reader is just going to be broken their screen reader is going to be like well there's a tag and
+18:30
+here's another tagging is an another tag and I don't really know which thing is important that don't know what's the heading and I don't know
+18:36
+what's the nap arms gonna mean every single piece of text you on the screen and it sucks for them if you've used meaningful tags if you've
+18:42
+used semantic markup that's the buzzword for it then they're screen readers gonna know what you did they're going to be
+18:48
+like I'm on a webpage and it has a header and that thing oh there's the nav bar so I'm not going to read it and this is the body and this is an article and
+18:54
+this is a pull quote so I'll read that in a different voice this thing is both so I'll make it bolder all that stuff is
+19:00
+absolutely key to putting information into your website and putting and putting meaning into your markup will
+19:07
+have unexpectedly useful effects for you later on in life so and I'll talk more
+19:13
+about accessibility later now let's talk about job sites where I should have a ton of opinions cuz there were four NPM and we are the JavaScript company but
+19:21
+now it turns out that javascript is not a thing that everybody knows or at least it's not a thing that everybody agrees about there's no right there's no right
+19:29
+way to write JavaScript there are lots of wrong ways to write JavaScript but
+19:35
+the two things that are worth talking about in the in the realm of JavaScript are that one if you don't always need a
+19:41
+rich web app and two you should consider progressive enhancement so the first one
+19:46
+is about rich web apps everybody wants to write a rich rich web app because rich web apps are more fun to write
+19:53
+they're complicated you get to use react to get some you complicated stuff for transitions and things you get to build a beautiful you know flux workflow to
+20:00
+put everything back stuff you know put all of your events through your web whether it's fun but it's not always
+20:06
+necessary in some fact in some cases in fact often it's not a good idea a rich
+20:13
+web app has trade-offs it takes longer to load it's more complicated if you haven't put in some effort it will
+20:19
+probably not render until it hits like which is a huge problem for search engines what is your site for it's your
+What is your site
+20:27
+site and applications it's like a photo editor or is it an email client is it something where people land and they
+20:33
+take a long time to mess around itself or is it something where displaying the information as fast as possible is it
+20:40
+like a new site the New York Times is not a rich web app in the New York Times is never gonna be a rich web app because
+20:46
+the only thing that you do on the New York Times is you smack onto it and you read the page and then it made you
+20:52
+scroll a little bit in anyway there's no functionality in the New York Times and it will never be worthwhile to
+20:57
+add any so the New York Times is always going to be a flat website the other
+21:04
+consideration is that more than 50% of the web more than 50% of the time that
+21:10
+people spend on the web these days you spent on phones that's a reality that web development hasn't really caught up
+21:16
+to and the thing about phones is that they're super convenient but they're kind of shitty is it as web browsers right there have really slow and
+21:22
+unreliable internet connections they don't execute JavaScript as fast and it's 80 percent of it for like a mobile
+21:28
+web site and KB or 90% of your users are coming in on a phone that making a rich
+21:33
+web app is a terrible idea because you've ended like five or ten seconds to their load time and people our phones do
+21:39
+not have a 5 or 10 seconds to spend on you they will get bored after second three and [ __ ] off so you have to
+21:47
+consider again this is about considering the constraints that you're operating under the second thing is using
+21:54
+javascript optionally which is a concept called progressive enhancement it was an old idea that gained popularity again
+22:00
+progressive enhancement is easily expressed as the idea what happens to your website if javascript is turned off
+22:06
+and that seems like a stupid question because with in obscure - everybody runs a JavaScript
+22:12
+enabled but 100% of people run with JavaScript disabled until all of the JavaScript is loaded it's the last thing
+22:18
+to happen so if ever your page is loading especially on a phone and connection gets interrupted halfway
+22:24
+through because they're on a train and they went around a corner in San Francisco suddenly no JavaScript doesn't load and
+22:29
+now none of your website works because it's a rich web app and it doesn't work until everything is loaded and that
+22:34
+could be a huge problem for you if what you're trying to do is sell something or inform somebody and the your website
+22:40
+doesn't work unless every single last bit of code loads and executes perfectly then you're probably not doing a great
+22:46
+job as a web developer what you want is to just slam that information onto the screen as fast as you possibly can and
+22:53
+then add all of the pretty stuff later because your users are going to be impatient and they're going to have
+22:58
+broken and terrible web browsers one of
+23:04
+the ways that you can have the best of both worlds if you have a risk if you really really aren't tied to rich web
+23:10
+app is to have server-side rendering of your rich web app so you deliver some HTML immediately it works and then you
+23:15
+hydrate it later so that turns into a rich web app my favorite example this is Google sheets Google sheets is a
+23:22
+tremendously complicated weather it's a wonderful piece of software and if you've ever loaded a Google web Google
+23:28
+spreadsheet you might have noticed something really interesting which is that the thing that it sends you and the thing that you use are totally different
+23:35
+things what it does is it sends you a table that is the very first version of the very first square that you can see
+23:41
+that contains all the information on the first sheet of the spreadsheet and then while you're slow monkey brain is like
+23:48
+looking around for the first button to click and deciding what to do it is frantically in the background loading an entirely separate complex web app and
+23:55
+then swapping it in and seamlessly without you noticing it's doing both of those because it was absolutely worth it for
+24:01
+them to be able to show the spreadsheet as fast as possible and give your monkey brain something to do while he was doing
+24:06
+all the other stuff I frequently were to refer to people in new accidents after
+24:11
+conversations as monkeys because monkeys are a really great analogy for how people behave when they're using
+24:17
+software we're super impatient were noisy and we throw feces at the wall
+24:23
+when we are pissed the next thing to talk about is user
+User experience
+24:28
+experience user experience is not what it looks like and that's UI user experiences what it feels like what if
+24:34
+it works like and it is far more important if you ever have a situation where you were trading off between what
+24:40
+it looks like and what it feels like always go for what it feels like because that is the thing that people remember
+HTTP
+24:46
+UX starts before you even visit the webpage you have starts at what your URL looks like HTTP the thing that underlies
+24:54
+the web is a stateless protocol and that's a very important feature that
+24:59
+people forget is important its greatest strength is if you pass someone a URL it
+25:05
+is a promise that the thing that you're looking at at that URL is going to be the same thing that they see that seems
+25:12
+really obvious right and cut and paste a URL and I send it to you and you see the same thing that I see but nothing else works like that you can't do that with a
+25:18
+desktop application you can't do that with an app on iOS you can't do that with other form of software but web software
+25:26
+can teleport from one user to another the reason all social mechanisms are
+25:31
+built upon the web the reason the web is this tremendous social platform is because of the stateless nature of HTTP
+25:37
+and the fact that we can send each other around within applications which is a mind-blowing concept that we've all just
+25:43
+got completely blase about so the important thing about that is to not
+25:49
+break your urls because as soon as you've created a URL the monkeys will have started sharing your URL amongst
+25:54
+themselves and they will put it on Billboard's and they will put it on the books and they will put it on stickers and it's important that your URLs work
+26:01
+forever because you can't change the URLs that come to your web page and people will use them forever
+Deep links
+26:07
+you should also support deep links this is especially important if you're using a rich web app or rich where that has
+26:13
+state right it starts the home page and it loads the initial interface and then you go deep down into the web app and
+26:18
+you're like you know get three clicks in and you've slid this thing down and you know if you've opened up a box and you've hit a button your URL should
+26:25
+reflect all of that stuff because people are going to try and share the current thing they're looking at they're going
+26:30
+to try and use that promise they're going to copy and paste the photo in their album that they've reached send it
+26:35
+to Grandma grandma's gonna load your page and if you've done your job grandma will see exactly the same photo
+26:40
+and if you've not done it you grandma will see the front page of your web app which sucks grandma will be pissed the
+26:47
+person who sent the photo everybody will be pissed at you and it's because you broke the promise of the web
+26:52
+my favorite example of this is this Twitter did this in like 2010 they were
+26:59
+turned twitter twitter into a rich web app and for ie6 compatibility reasons which is a dumb reason to do anything
+27:05
+they decided that they couldn't use push state they had to use these things hashbang urls that hash in the back in
+27:11
+the middle that's what that's why they're called that a hash is a URL fragment and what that means is that the
+27:18
+browser doesn't care about it the browser just assumes that the JavaScript will take care of it in some way and what it sends to the server is
+27:26
+everything until the hash so if you baked this into an article or something
+27:31
+anybody anybody loading that thing is actually just loading twitter.com and then twitter.com is frantically deciding
+27:39
+every single time you load the homepage are you trying to see Twitter's homepage are you trying to see one any one of
+27:45
+about 1.8 billion possible tweets this is this ridiculous task that Twitter
+27:50
+foisted upon itself forever Twitter's homepage if you love it you'll see even today just go to the front page
+27:56
+of twitter.com you're not logged in it'll blink because it was trying to decide whether or not they were looking
+28:01
+at a tweet or whether you were looking at the homepage and that blink is baked in forever forever made their homepage
+28:07
+slower because of this one decision that they made eight years ago so half the
+UX research
+28:16
+next principle of UX is that you should be solving the users problems and not your problems you should be aiming for
+28:23
+usability over impressiveness one of the fun things about UX research is that
+28:30
+there's tons and tons of UX research people are poor to researching how UX works and what we
+28:35
+should do and one of the sad tragedies of the web is that we consistently ignore it and ignoring it for 20 years
+28:42
+we're doing exactly the same stupid [ __ ] that we were doing 20 years ago despite the fact that we have all of this
+28:47
+research telling us that it's wrong my favorite example is carousels by a carousel I mean you know like an image
+28:53
+that you can you know a whole bunch of images that you can scroll through with you know these little arrows and these little dots at the bottom to tell you where you are
+Carousels
+29:00
+the thing about carousels is that users do not know what the [ __ ] they are and they don't know how to use them and they
+29:06
+hate that and that is what 20 years of research into carousels has proven over and over no it's not that they don't
+29:14
+like using them it's that they don't even know that they're there they don't spot the arrows they do not know what
+29:20
+the little dots mean if you give somebody a carousel you have given them the first thing in the carousel and only
+29:26
+that thing they will never click through your carousel and if you try to solve that problem by adding autorotation to
+29:32
+your carousel so that the images slide by all you do is enrage the monkey because they were reading the first
+29:37
+thing and it slid off to the side and it's gone and they can't get it back
+29:43
+because they don't know what the opera's are for and they don't know what the it could never get it back it's just gone and this is what all the research
+29:50
+has been telling us for like 15 years now yet nevertheless we keep putting carousels on them I blame Apple because Apple keeps
+29:57
+putting carousels on its website so everybody assumes that that Apple knows what it's doing it does not Apple is not
+30:02
+good at what they do
+30:08
+the thing that carousels do do is that they resolve arguments in the marketing department right the marketing
+30:14
+department is like we should have this image on the homepage and somebody else is like no we should have this soft image on the homepage a number and a
+30:19
+carousel that you see we put both on the homepage it's fine that's solving your problem not the users problem the user
+30:25
+did not care you have to pick one because you only get to show what the
+Be predictable
+30:32
+next big principle of us is to be predictable and by predictable I mean
+30:37
+you should not break implicit promises that have been made to be used with the most obvious one of those I mentioned
+30:44
+already which is the URL another big one is how the links work and how the buttons work again the seem super
+30:49
+obvious when we break it all the time a link is a thing that you click and it takes you somewhere else and if you go backwards nothing has
+30:57
+changed it is a way of exploring a space and it's completely reversible a button is a
+31:04
+thing that does something you click it if something has changed you've created something you're added something you've deleted something you've sent a message
+31:10
+something like that if you create a link that does something irreversible your user will be
+31:16
+pissed off if you create a button that does something reversible if your user will be merely confused but think about
+31:21
+us is that people don't usually sit like they'll know that you're getting it wrong they don't send you angry emails
+31:27
+like my user expectations were violated and I felt slightly uncomfortable it's never an email that you're going to get you're just gonna get a bunch of users
+31:34
+who are slightly uncomfortable using your website and will be prefer to use some other website that doesn't break
+31:40
+their expectations you bad UX is this sort of creeping accumulation of bad feelings until people decide to go
+31:47
+elsewhere because you made them you've made them feel kind of icky using your website another one that you shouldn't
+Fuck with scrolling
+31:55
+do is you should not [ __ ] with scrolling under any circumstances it is fun to
+32:01
+like add parallax effects and like CSS transitions that mean as they scroll stuff comes in from the side art fades
+32:06
+or flips or swirls around again Apple does this all the time people hate that it turns out because we are monkeys and
+32:14
+monkeys only have a certain number of senses and they were all inherited from when we lived on the Savannah and almost none of those senses work online
+32:21
+we can't lick things or eat them or trying to have sex with that but the one thing that we were able to do that still
+32:27
+works online is we can remember where things are when we're not looking at them anymore I know that my code but I'm about to
+32:34
+knock over it's roughly here I knew that without looking at it because I have spatial awareness baked
+32:39
+into my monkey brain since billions of years ago that works on the weather if you're looking at a web page and you
+32:45
+scroll down the webpage you know that the logging bone is still up there even though you can't see it anymore it's this reassuring sense that you're
+32:51
+on a physical object that makes the web page work if you've added a whole bunch of weird funky CSS transitions suddenly
+32:57
+the monkey is confused and they don't know where and don't have to get back to it and it makes them uncomfortable and they go to
+33:03
+some of the website so don't drink our on the sense that works and one more far
+Performance
+33:13
+too frequently overlooked aspect of UX is performance in any situation where
+33:18
+you are trading a feature for speed you should always go for speed
+33:24
+people prefer speed to any other aspect of a webpage you can possibly invent
+33:30
+speed encourages exploration people will allow you to have a really shitty web interface if it's super fast because if
+33:38
+it's super fast they can click into it and discover that's not the thing that they wanted and they can go back if
+33:43
+every single click on their website on your website costs them a second or two they're soon gonna get really bored
+33:49
+they're not going to be they're not going to consider it worth exploring your user interface to find out how things work so in all situations trade
+33:56
+speed for whatever trade speed for trade in favor of speed over any other thing
+34:03
+that you could possibly get and like I said as of 2015 the majority of time
+Mobile
+34:10
+spent accessing the web is from mobile this is not gonna be true for any for every website NPM zone website is only
+34:16
+accessed by about 8% mobile users but that's really interesting right because anthias whoops that doesn't do anything
+34:23
+oh right you all you can do is like repackage readme and it turns out that
+34:28
+is what the 8% of people are doing what they're doing is they're coding on a laptop and they don't have enough screen real estate so they open the
+34:34
+documentation on their phone that is what I've researched soon apparently
+34:40
+this is how gen Z can programs but you have to consider the mobile case
+34:46
+and in fact you have to consider the mobile case first like I said it's where the majority of web access comes for the majority of websites so most of the time
+34:54
+what you were doing is your building and you're building a web app that is going to be used on a phone and occasionally
+34:59
+it is people really really like you they will do the horrible work of getting up and walking ten feet to a larger screen
+35:05
+and using it there but most of the time they're going to be on a phone and you have to consider the phone case first
+Accessibility
+35:12
+the last thing about us is accessibility accessibility is not optional I already talked about how adding
+35:18
+semantic information to your webpage is going to make your website more accessible the reason it's important is
+35:24
+because something like three point four percent of all users using the web have limited vision in some way they're not
+35:30
+all completely glad lots of people just need high contrast within a really big fonts or they need stuff you know moved
+35:36
+around so they can go they are changing fonts on you so that they can accommodate their dyslexia and then
+35:43
+there's a bunch of other people with others or other forms of accessibility needs there are people who are color blind
+35:48
+there are people with motor control difficulties if you make a really tiny fiddly button some people are just not
+35:54
+going to be able to navigate accurately to that button and click it and that is a really stupid reason to be losing a
+35:59
+customer they're like I wanted to buy your software but I couldn't click the [ __ ] button so I went to ebay instead
+36:06
+people will have strange screen sizes and resolutions and a bunch of people will have no screen at all a bunch of
+36:12
+we'll have things that are reading stuff to them or you know patterns of pins that are pointing into pointing up into
+36:18
+Braille for them things that you can't possibly imagine work that you can't possibly conceptualize work for them and
+36:27
+the way the best way to accommodate accessibility is to use browser-based
+36:32
+controls as often as you possibly can browsers have form controls they have buttons think of dropdowns
+36:37
+they have radio buttons all that kind of thing and you could do all of the work that they do using a massive dibs right
+36:43
+like it's often easier to style it gives a list of things but you should use real dropdowns and real selects because
+36:51
+things that are not visual web browsers know what those mean if you're trying to
+36:56
+select from multiple options on an auto on an audio browser it knows that there's eight options in this list and
+37:01
+will allow them to select between them if it's just a bunch of divs and JavaScript the audio browser is just like there's so much of just the
+37:07
+JavaScript on this period I don't really know what to do so this user can't buy your stuff something like 10 percent of
+37:13
+your audience is going to have some kind of accessibility need and throwing away 10% of your revenue because you were too
+37:19
+lazy to add accessibility to your website is a dumb reason to lose 10% of your revenue so cool we're moving down
+Stack
+37:31
+the stack is what we're doing this taco starts at front-end stuff it goes down all the way to databases and stuff then it comes back up and we're down at the
+37:37
+bottom here in databases I used to have a huge section on all of the databases
+Databases
+37:45
+but I tried to make this topic so instead I will say that there is no database than these always good they all
+37:53
+have different trade-offs they all suck under different conditions there is no database that you can pick and say that's my favorite database and I'm
+37:58
+going to build every application in that so learn about as many databases as you
+38:04
+can don't go searching for one true database and then never never
+38:10
+investigate the other options think about again the constraints that you're operating under when you're building an application before you pick the database
+38:16
+that you're going to build it into how are we doing so far
+Memory
+38:22
+I did actually cheat and throw in the section with all of the databases in it and we can go into it but only if you
+38:29
+all opt-in do we want do you want to hear about the databases okay so the
+38:39
+first database or rather not a database that you should consider is memory memory it's not a database it's just the
+38:44
+thing that you could use instead of databases you don't always need database sometimes you can just crash it into memory and leave it there and you're
+38:50
+never really going to need to write to disk you should consider everything in terms of what if I just didn't write it
+38:56
+down an alternative to keeping just
+Retz
+39:01
+everything in memory is retz rest is incredibly popular and flexible oh sorry whoops I had it this one at this slide
+39:09
+an hour ago forgot was there an alternative to all of this stuff is indexeddb if you're use cases I'm
+39:16
+writing a web app and my web app needs to store a bunch of data but I don't really need it persistent for any
+39:22
+sometime after that I just have a whole bunch of information that I need it used within this web app then indexdb is an
+39:28
+excellent way of doing that indexdb is built into every web app into every browser so it's available for you it's
+39:35
+like an object store you can put stuff into it and pull it back out really fast and you can do queries on it so you can find bunches of things at the same time
+39:42
+you can query it from web workers which is cool if your being a particularly complicated weather but of course it
+Redis
+39:50
+only works if you're in one browser so if you want somebody to be able to use it on their phone and then move to their laptop this isn't going to work because
+39:55
+the information is stuck on their phone so then you want a real database in the first of those is Redis Redis like
+40:03
+memory like indexed DB it stores anything you want it will store whole objects with all of their information
+40:08
+and all of their details and the store functions if you wanted to and it can be
+40:14
+accessed from many machines at once so you can have a whole fleet of front-end boxes that are all talking to this one central database which is a key feature
+40:20
+and it persists things to disk every 200 milliseconds and that is an important
+40:27
+constraint to understand about Redis if you are crowding a bunch of stuff into Redis and Redis loses power or the
+40:32
+Machine reboots or something anything that happened in the final 200 milliseconds is gone forever Redis will not know that it happened even if it
+40:38
+told you that it did if you are writing the majority of web apps that's not
+40:44
+going to be a problem probably it's not going to be important what happened in the last 200 milliseconds if you're running a financial application you do
+40:50
+not want to forget that somebody sent money somewhere you don't want that to be a possibility if you're writing a game the last 200 milliseconds is
+40:57
+probably when somebody like god lo headshot that won the game and they're gonna be pissed if you've forgotten that that happened so those are the
+41:04
+constraints again sometimes Redis is going to be fine in fact a lot of the time where this is going to be fine but sometimes you just can't deal with
+41:10
+that it also has a bunch of cool features like atomic operations so you can use it
+41:15
+for cues and you can use it for locks and stuff like that we use a lot of MPI the next thing the base is the one that
+41:21
+you've probably heard the most about which is MongoDB I'm not going to be
+41:29
+this biggest fan it is great for prototypes because it's really simple to use and really fast to get up and
+41:35
+running it claims to be a schema-less TV but is not a seamless TV as a schema just lives in your code so if you have
+41:41
+two versions of your code running at the same time and they disagree about what the schema is suddenly you have an
+41:46
+irreconcilable problem where all of your data will get corrupted and that's kind of a [ __ ] problem
+41:52
+mago the company went IPO very recency recently so obviously they're doing okay
+41:58
+they have found enough users to keep them sustainable or so it seems but pets.com an IPO so who does none of
+42:06
+you are old enough to remember past it went IPO in like 1994 and then it went bankrupt like a year later and the only
+42:12
+thing that they sold was a puppet that was their mascot didn't actually sell any pet supplies right and they make you
+42:20
+stupid olá so the next thing this is my sequel by which I mean marina Beebe my sequel
+42:27
+was what the database used to be called and then it got bought in by son and then son got bought by Oracle and Oracle
+42:32
+has its own database so it doesn't like my sequel very much and so my sequel is being sort of crushed under the boat horrible but the guy who invented my
+42:40
+sequel when who created his own new version of my sequel called Maria DB the fun fact about that is that the reason
+42:46
+it's called Maria DB is because it's named after his daughter and so is my single he has a son called Myles and
+42:52
+that is why my sequel was called my single it's not my as in mind it's miles and miles and he created a third
+42:58
+database called max Phoebe and you're like max Phoebe you like maximum no he has a son called max that's what Monty
+43:06
+does is he invents databases and names and after his children my sequel is the
+Postgres
+43:12
+de facto relational database is what everybody thinks about when they think about a relational database it's what
+43:18
+all other databases all other relational databases are viewed relative to it's extremely easy to install it's extremely
+43:25
+easy to use it has most of the features that you're going to require it is fine the next thing base is Postgres which is
+43:32
+better in every way except that it is much harder to install post chris has more features it is more scalable it
+43:38
+does a lot more stuff it has JSON is a first-class data type so if the thing that you like about MongoDB is that you
+43:44
+can store objects in it and pull them right back out Postgres can do that but better but with like indexes and
+43:50
+geospatial indexing and stuff they only from the Postgres like I said is that
+43:55
+it's really hard to install and for some reason the people who write post fast have been writing Postgres for like 25
+44:00
+years now and it's still not occurred to them that maybe we should make it a little bit easier to install and run for
+44:06
+some reason that's still not a priority the Postgres team so get somebody else to install Postgres for you and then use
+44:12
+that the next one up is oracle oracle is
+Oracle
+44:17
+the granddaddy of databases it does everything it is amazing and it is very very very expensive we're not going to
+44:24
+get oracle into the building for less than six hundred thousand dollars which is a lot of money but and this is a key
+44:30
+thing about working at about your first working experiences especially if you're working at a start-up you're often
+44:35
+working in startups that have a lot of funding and no time and if you do that sometimes you can be a hero by just
+44:43
+setting money on fire there like this we built this thing on Postgres and it's too slow we can't make it scale we don't
+44:48
+have to do it you're like I know let's set a million bucks on fire and by Oracle instead and suddenly your web app
+44:54
+will be five times faster and scale again and everyone be like Harry the hero who set the money on fire we
+45:00
+shipped on time like that's sometimes a real thing sometimes you want to do that and Oracle is great because it comes
+45:07
+with a person that's when you're six hundred thousand dollars buys you is somebody who shows up along with the database and is like I know how to make
+45:13
+this work which is a wonderful the next
+Elastic Search
+45:20
+thing this is elastic search elastic search is it's not a general-purpose database it's one of a category of
+45:26
+specialized databases or search it allows you to do things that are important if what you're trying to do is
+45:31
+search so if you're trying to index a bunch of different fields you know trying to say like red lines are more important than the body of text or stuff
+45:37
+in links is more important than the rest of that elastic search can do that it can also do stuff like stemming so if you search for that story you will also
+45:43
+find stuff like stories because pluralism all of that stuff is just automatic them for free and elastic
+45:49
+search and if you're doing any kind of search that's what you should use what you should not do with elastic search is
+45:54
+use it as a final source of truth because we're right there in the documentation elastic search tells you
+45:59
+the truth about elastic search which is occasionally it will freak out and drop everything on the floor forget
+46:05
+everything you will need to refill your elastic search if a bad feature as far
+46:11
+as I'm concerned but as long as you know about it you can work it out just put it and put the real information in the database and use elastic search as this
+46:18
+incredibly flexible cache so and the
+File System
+46:23
+final stop on this tour is the file system like memory the file system is not really a database but it isn't place to store information nearly all
+46:30
+the time it is flexible it is scalable it is searchable it is easy to replicate it's easy to back up a great example of
+46:38
+this is LinkedIn LinkedIn had you know billions of dollars and some of the best programs in the world and they needed to
+46:44
+build a message bus system to move the information around and so they thought the system called Kafka by locking a
+46:50
+bunch of geniuses in a room and telling us telling them build us the fastest message to us system you can possibly
+46:55
+build and they could have done anything right they could have invented their own database they could have built a new network alone they could have done
+47:01
+anything but what Kefka does is it just slams stuff onto the file system it leaves it there until you ask for it
+47:07
+again and then it pulls it back up off of the file system because file systems are correct it turns out they're absolutely great at caching and
+47:14
+remembering stuff and optimizing for frequent reads and all the kinds of things that a message bus needs to do an
+Amazon S3
+47:22
+alternative to cap to the file system if you know you're worried that you know your file system might explode or you
+47:27
+don't want only one of it is Amazon's s3 system and also the competitors from the other clouds if you're just like I have
+47:32
+a bunch of image files and I need to put them somewhere don't put them in a database for the love of God don't put
+47:38
+binary information in databases you can put them on the file system but if you really care about them put them on eyes 3s3 is really slow but it just scales
+47:45
+forever you can just throw any finit money at infinite numbers of objects and an estimate will store all of your stuff
+47:50
+forever and you can always get it back out because their uptime guarantees are
+47:55
+mystical like there's more chance of like the earth getting destroyed by a
+48:01
+comet impact than of s3 for getting your information according to Jeff Bezos so
+Replication
+48:08
+one of the features that all of these databases have in common its replication
+48:15
+they all have different strategies for doing this but replication is a way of an economy scale by making more copies
+48:22
+of your database imagine you have this one day listen
+48:28
+that's all you've got and it's doing 10,000 queries per second your database is on fire because that's a lot of
+48:33
+queries per second to do but you've looked at your database and you've discovered that there's only about 10
+48:38
+queries per second that are rights and the other 999 thousand are reads so what
+48:43
+you can do is you can set up a change of replication every time you get a right to this David correct these two databases and these two databases will
+48:49
+render those four databases and you point all of your reads of these things suddenly all of these four are doing
+48:55
+2500 requests per second which is fine and this one is doing the same 2 or 10 requests per second that it was doing
+49:00
+the whole time and suddenly your databases apparently much bigger you've not changed anything about your database
+49:06
+you've not changed anything about your application but your replication is suddenly made you allow your database to
+49:11
+scale lots of databases do replication some of them it's easier than others
+Backup strategy
+49:18
+this is how NPM escapes every time you publish a package a gigantic tree of replication happens and it is
+49:24
+replicated everywhere in the world so that every time you download a package it comes down at 50 milliseconds that is how that is the chain of replication at
+49:33
+NPM what it's not is a backup strategy if you have a big set of replicated
+49:39
+databases it's tempting to think okay when we have 18 copies of this information so it's never going to die
+49:45
+that's gonna be fine your cautionary tale here is a company called Magnolia you've never heard of Magnolia because
+49:50
+of business and the reason it went out of business is because it thought that replication was a backup strategy they
+49:55
+had a setup like this they had you know it scaled out this way and they were like you know if the first one fails
+50:01
+we'll just you know move all of our application to point to the second one and that would be fine but what they
+50:06
+didn't think is what if we running back man what if somebody accidentally runs dropped a below the top database and
+50:12
+that is what happened the drop table will be replicated down to all of the other four databases and it drops all of
+50:18
+the tables and suddenly all of the data was gone and there were no backups and Magno there just went oh we're out of
+50:24
+business because our business was storing your data that we deleted it all
+50:29
+and we're pretty sure you're never gonna trust us again so we're done so speaking
+Backups
+50:37
+of backups whatever database you need whatever database you choose you've got to have backups and you must restore
+50:44
+your backups every day this is a problem that mites really really big companies get lab ran into this the other day get
+50:51
+that I've had like eight hours of downtime or something because they've done all of these backups but none of
+50:56
+them worked they had my four forms of backup and then something went wrong with their primary database and they went to the
+51:02
+first backup and they discovered it wasn't actually backing up and they went to the second one I discovered the disk it filled and they went to the third one
+51:07
+and discovered that it was actually on Mars like it all four were wrong because they've never done a restore from any of
+51:13
+their backups and so they didn't know that they worked and that the you have
+51:20
+to consider it not just that your backups are in the newer stores are working but also you need to consider the security of
+51:25
+your backups your backups should be in some way spatially and permissions wise
+51:31
+separated from your main database and your cautionary tale here is a company called code spaces code spaces again
+51:38
+you've now heard that they were sort of github competitive and they're sort of a
+51:43
+unique selling point versus github was that they had [ __ ] tons of backups they backed up everything there were a billion copies of your data you would
+51:49
+never lose any version in ever and they had it all on a big carousel in their front page but what they didn't consider
+Security
+51:58
+the pH case that didn't occur to them was what happens if somebody gets our Amazon password and doesn't like us and
+52:04
+that's what happened somebody broke into code spaces and overnight deleted every single instance deleted every single
+52:11
+volume detached everything from everything else and destroyed their whole company over night and they woke up the next morning and the company was
+52:16
+gone all of the data had evaporated back into the cloud and there was no way to get it back because that is how clouds
+52:22
+work so your backups need to be somewhere where not even you can delete them if you were in a fit of anger
+52:28
+security because people are jerks people will try and steal their stuff but even
+52:33
+if people don't try to steal their stuff sometimes people will just break in because they're curious and then once they're broken and they will just trash
+52:38
+the place because why the hell not or terrible monkeys and we throw [ __ ] around security is one of the things
+Security is a process
+52:47
+that people mentioned most often as a thing that junior developers don't know anything about people walk in the door
+52:52
+and they're like don't do that for the love of God we've worked out 20 years ago that that's dangerous and people
+52:57
+like what you tell me there was no course on this the two big principles of
+53:03
+security that I want to talk about sorry three big principles the first is that you can't add it the later security is
+53:10
+not a phase in your development the security is not like we spent six weeks building the product and then we spent a week having secured into it security is a
+53:17
+process where every time you make a decision you consider how that decision could go wrong you imagine what could
+53:24
+happen if somebody decided to abuse that thing that you've just created and there's no possible way to do it later
+53:29
+because after six weeks of writing software you've made a thousand decisions if you had to go back and try
+53:35
+to remember all thousand decisions a you wouldn't remember them and be what if the very first decision you made was
+53:41
+insecure probably the other 999 are not broken so security is a thing that you
+53:46
+have to build into your life as a thing that will slow you down but it's absolutely necessary
+Never trust the user
+53:52
+the second principle security you should never ever trust the user the user is
+53:58
+frequently evil and they are always dumb so even if they're not trying to break
+54:03
+stuff they will sometimes accidentally bring stuff and it won't be their fault it will be your fault because I told you
+54:09
+that that would happen one of the most common ways that people decide this is
+54:14
+that security is not necessary is like oh this is just an internal application nobody will ever use it there are many
+54:20
+many ways for somebody who is not inside your web inside of your network to hijack the web browser of somebody who
+54:26
+is and as soon as they have access to that person's web browser they have access to all of the web applications
+54:32
+inside of your network and again they can start a technique there's no such thing as a web app that has only
+54:38
+friendly users even if you're positive that the user is the user who they say
+54:44
+they are they might still not be that user they might be a botnet that is stolen that users credentials
+54:49
+is trying to have your server or steal all of their information so even if you've authenticated the user you still
+54:54
+can't trust them to do something that isn't harmful to you or harmful to them right like if you're writing a financial
+55:00
+application if you're a financial application doesn't consider what happens if the user tries to send all of
+55:06
+their money unexpectedly to China with no warning that's bad it's probably not a normal thing for them to do unless
+55:12
+your application is literally you know the Bank of China and sending your money to China is a regular thing that you would expect it to do a lot of the time
+55:18
+you're going to have to build in safeguards that you would explore your users doing things that are strange or
+55:25
+unexpected because your users not always the person that you think that they are and the third one is defense in depth
+Defense in depth
+55:31
+there is no such thing as perfect security there's no such thing as a mechanism that will protect you from
+55:37
+everything so the only thing that you can do with security is add layers and layers and layers and
+55:43
+layers of security such that it takes so long to get through those layers that the attacker either gets bored and
+55:49
+decided as it decides it isn't worth it or you notice that it's happening right there through eight levels of security
+55:55
+they've got through your firewall they've hijacked somebody's browser browser now they're decrypting your database and that's when you notice
+56:01
+right if you have multiple layers that's happened but if you had only one layer if you had only one form of security
+56:06
+then your database was probably already stolen by the time you noticed it was happening so protect your network
+56:13
+protect your database hash your passwords solve the hashes good didn't used to be in boot camp
+56:20
+curricula I used to try to be crazy and the
+Input validation
+56:27
+Security section is another one of those ones that used to be a lot longer and I'm impressed down low if there's one thing they can say about security is
+56:33
+that it is about input validation input a valid validation is about codifying
+56:38
+this distrust of your users that I just said that you should have it's about saying that you should define what you
+56:45
+are expecting and reject anything that is not what they're expecting if what you've got is a username field then you
+56:50
+should check that the thing is put into your username field look like a username and not like saying a credit card this
+56:56
+is not a hypothetical example it is a regular problem with foreign websites that require payment that somebody types
+57:03
+their credit card into the username field and then sends an emergency bug ticket going like everyone can see my
+57:09
+credit card number why is your site so insecure that is your fault not their fault because you should have checked
+57:15
+that they were typing in something that looked like a username and not a 16 digit number that looks obviously like a
+57:20
+credit card so you should reject
+Reject unsafe input
+57:25
+anything that doesn't match what garrix is what you're expecting to look like and you should reject it on the client in JavaScript before they send it to you
+57:31
+and also again on the server because again you can't trust the user you can't trust the thing that is contacting your
+57:37
+API to be the same web app that you're expecting it there's going to sniff through your packets and they're going
+57:43
+to find where that goes and if your API accepts unsafe input but your web app doesn't then your API is
+57:48
+unsafe so moving from security to
+Speed
+57:53
+performance performance is another huge topic that is worth spending a little bit more time on there's lots of ways of
+58:00
+measuring performance there's speed and there's efficiency and there's throughput and there's latency but the
+58:06
+good news for you is that really the only one that you should spend any time caring about is speed it's the only one
+58:12
+that users really give a [ __ ] about and therefore the only one that you should give a [ __ ] about because why you solving things other than your users
+58:18
+problems this terrifying graph is how
+The terrifying graph
+58:25
+many people have banded your webpage after how many seconds of waiting for it to load this information is a couple of
+58:32
+years old and it's also about desktop applications so after two seconds 12
+58:40
+percent of your users have already [ __ ] off and got bored and after four seconds a quarter of them are gone they
+58:46
+could not wait for you so if you with your webpage is taking 5 seconds to load you've thrown away 25 percent more than
+58:52
+25 percent of your revenue just by being too slow because you were like I must have this JavaScript widget and it must
+58:58
+load before I let anybody do anything as I said in the UX section the overriding
+59:04
+thing that people care about when you're putting a web app together is how fast it is or how fast it feels at least
+Do less stuff
+59:12
+if you can make your web app faster by buying more hardware buy more harder if you can make your web app faster by
+59:17
+doing less unnecessary stuff do less stuff the best example of this principle
+59:22
+in action is the Google search result pages Google search result pages are 10 bluemix and a little bit of text and
+59:29
+they've been 10 rulings in a little bit of texas the beginning of time and that is not because Google doesn't have enough engineers to make their search
+59:35
+engine more complicated it's because anytime they make that page even slightly more complicated anytime they
+59:40
+add any more functionality at all to that web page it makes it slower and when it makes it slower people do fewer
+59:46
+searches right even if it's 0.1 percent fewer searches 0.1 percent fewer searches at Google scale is millions and
+59:52
+millions and millions of dollars so they don't do it they don't do anything to make searches fast slower and in fact
+59:58
+they do absurd things to make searches faster like they reinvented HTTP called
+1:00:03
+it HTTP 2 they built their own browser whose only purpose is so that you can load Google search results a little bit
+1:00:10
+faster because they mean the browser fast and then everybody copied their technology Google understands that
+1:00:16
+getting stuff fast is the most important thing on a mobile website like I said
+1:00:23
+more than 50% of the web's mobile mobile web site about half of pages are abandoned in 3 seconds so if your mobile
+1:00:30
+website if you've done you know your cool rich web app and it takes 4 seconds to load on the phone you've thrown away half of your users so if all you can do
+1:00:38
+on a mobile web app to get your information loaded is just give them a flat file and it loads in two seconds and it's better and any possible other
+1:00:44
+thing that you could do that takes more time so this changes a lot about what we
+1:00:51
+do right like it if you're like oh I've got to build this react app does react apps are and you're like but it takes four seconds to load on a mobile phone now
+1:00:57
+you're doomed we need to send them flat HTML rethink your solution because it's
+1:01:02
+not going to work you're throwing away half of your audience so the next aspect
+1:01:09
+of performance is efficiency a lot of
+1:01:14
+people confuse efficiency in speed because they think of hardware as being a fixed asset we've got one computer and
+1:01:19
+you make your application twice as efficient then it's going to go twice as fast and you know you've got some speed
+1:01:26
+that's great but the other way that you could have made everything go twice as fast is just by two boxes and put stuff
+1:01:31
+on that and hardware is much much cheaper than your time which is the thing that it's hard to remember when
+1:01:36
+you have no money at all but when you're working in the startup you're gonna have to remember me and have millions and millions of dollars and like for
+1:01:42
+developers and you need to spend as much money as possible to make sure that the developers do as little work as possible
+1:01:48
+so put it on as many boxes as it will fit on because that's always going to be
+1:01:53
+cheaper if you want to optimize for efficiency you should optimize for
+1:01:59
+efficiency when you've got like a hundred boxes right when you've got a hundred boxes your bill is approaching like ten thousand bucks a month at that
+1:02:04
+point if you could make your app twice as fast you might save enough money that you could hire an extra person as soon
+1:02:10
+as you hit that threshold then you're like yes we do need more people more than we need these extra 50 boxes so that's a good idea
+1:02:15
+but only then the next app aspects of
+1:02:22
+performance is latency the latency feels like speed but is not quite the same thing speed is how long does it take my
+1:02:29
+web application to do something after I ask them to do something latency is how long after my user requests something do
+1:02:36
+they get a response if your computer is if your user is sitting right next to your computer then there meaning their latency of the same thing
+1:02:43
+it takes a point 1 seconds of your app to decide what to do the response will come back in point one seconds you're
+1:02:48
+done if the user is in Australia then it's going to take like 500 milliseconds to get to Australia then it's going to
+1:02:55
+take an answer to arrive from Australia to you then it's going to take point 1 seconds then it's gonna take 500 milliseconds to get back and exactly the
+1:03:02
+same web app is gonna take 1.1 seconds it's going to be 10 times slower in Australia and it's not your fault
+1:03:09
+there's nothing you can do people even live in Australia even though we tell them not to so you have to come up with
+1:03:16
+some way of dealing with latency the two ways to view would ladies here to make things closer in space and to make
+1:03:22
+things closer in time one of the greatest ways to reduce the latency is a
+1:03:27
+CDN or a content delivery network what a CDN does is it puts thousands of servers
+1:03:33
+around the world and then it uses the magic of multicast DNS so that when somebody requests your domain instead of
+1:03:38
+going to one computer in Amazon [Music] datacenter somewhere it goes to the
+1:03:43
+physically closest computer so suddenly your response the response that they've asked for instead of coming from your
+1:03:49
+computer is coming from one of your CDN computers in Australia and they're back down to a point 10.1 seconds of latency
+1:03:56
+which you wanted CBN's are magical like that you can just do stuff and you suddenly your
+1:04:02
+applications latency has dropped for everyone in the world and you didn't have to take anything about your application or become any smarter as a
+1:04:07
+developer don't build your own CDN and they're very expensive so again this is
+1:04:12
+one of those situations where you want to be a staff that has funding so that you can throw money of the problem the other way to reduce
+1:04:20
+latency is taking the exact same data data and put it somewhere faster so if you followed my advice from earlier and
+1:04:26
+you put all of your images in s3 the thing about s3 is that it's infinitely scalable but it's also kind of slow so
+1:04:31
+it's gonna take half a second to retrieve anything out of there so you don't want to put really really important metadata in there you don't
+1:04:38
+want to put the text of your HTML in there because 0.5 seconds is an eternity for a user to wait for your HTML to come
+1:04:43
+back you should be putting your HTML in memory the very fastest thing that you can think of so I have to put it
+1:04:49
+actually in memory or put into the cache that holds it in memory or put it in Redis which is pretty like memory but
+1:04:56
+absolutely anything that you can reasonably put into memory faster because getting stuff off of a hard disk
+1:05:01
+but getting stuff off of s3 is exactly as slow as putting your computer in Australia that's how slow it is so we
+1:05:10
+are beginning to approach the end and we're going to start climbing back up the staff like I said and the next thing
+1:05:16
+that the stack is testing testing was extremely frequently mentioned again as
+1:05:23
+a thing that junior developers arrive on the first day knowing nothing about because in the bootcamp environment
+1:05:29
+testing it's not really very important mostly what you're doing is you're writing prototypes and you're gonna throw them away you're not gonna have
+1:05:35
+the kind of long-term problems that testing is designed to solve so it's fine in a bootcamp situation to write
+1:05:40
+stuff without writing tests I don't blame you for it however as soon as you get into it we were working environment
+1:05:45
+you're going to be really need to be really really good at tests because everything you do is going to hang around forever and the person who's
+1:05:53
+going to is you six months from now you're gonna write something today and six months from now someone's gonna
+1:05:59
+ask you to make a change to that thing and you are not going to remember a [ __ ] thing about how that worked because you were a different person in
+1:06:04
+six months ago and your entire personality has changed and you've moved house and you're broken up with somebody and you can't remember anything about
+1:06:11
+that code you wrote if you wrote good tests then the tests will tell you
+1:06:16
+everything you need to know the tests will tell you that everything is working as expected and if you change something it will tell you that everything is
+1:06:22
+still working as expected but you added the feature that you were trying to add if you don't have tests then you're just
+1:06:28
+rolling the dice you're like well I think this changed things but I can't remember how Anthony did any of this [ __ ] so it's yeah six to five and we
+1:06:36
+have no idea if it's going to work tests like security are one of those things that take time up front you're
+1:06:42
+going to have to add you can't write your tests all at the end you have to write your tests as you're doing stuff
+1:06:48
+and it's gonna slow you down so you have to build it into the time that you're expecting to spend building this web app
+1:06:54
+because you're going to need the tests later and it's going to be really painful to slow yourself down on purpose
+1:06:59
+to reggae's test when you're trying to ship something by Tuesday the other
+1:07:06
+thing that tests do is that they make you a lot faster eventually so I talked about how automating things makes things
+1:07:14
+faster testing is one of those places where you really really want to automate because testing is a gigantic pain in
+1:07:20
+the ass right you have to step through every screen of your by process to make sure all of the buttons work and then
+1:07:25
+you can select that from the drop-down and you can delete things about your shopping cart and all of that stuff it would take forever to do all that stuff
+1:07:31
+manually every time you change any one thing so just turn it into tests have a command called
+1:07:36
+that you hit and it runs and everything is green and you know that you're good to go boil down hours of clicking into
+1:07:42
+15 seconds of running your tests if you can't figure out how to automate your
+1:07:47
+tests then the next best thing is to just write down the steps for testing something just right manual tests
+1:07:53
+because again you're not going to remember six months from now what it was that you used to do to make sure that this thing is working and if you've got
+1:07:59
+manually written down test steps you can use this amazing thing called internals where you give the intern the thing the
+1:08:06
+tests to run and you get them to click through the stupid by process every time you need to test it and the most amazing
+1:08:12
+thing about automating my intern is that it magically turns into full automation because the intern gets bored and
+1:08:17
+figures out how to automate it for you but any test is better than no test the
+1:08:25
+other thing about testing is right evil tests a very a very common pitfall of
+1:08:31
+junior developers doing testing is that they will test the happy path they'll say right I have a function called add
+1:08:38
+and they put two into it and I put two into it in the answer is four everything is cool what if the first number is two
+1:08:44
+and the second number is the text of Moby Dick what happens in that situation because somebody misread the
+1:08:49
+instructions on the website and instead of putting the number two into the second box they accidentally pasted this copy of Moby Dick that they had lying
+1:08:55
+around does my web server explode does it send an error does everything go according to plan or does it just print
+1:09:01
+2 because 2 plus moby-dick equals 2 according to JavaScript any one of those might be fine but you need to know which
+1:09:07
+one it is so you need to write tests that test the evil case you need to write tests where you are afraid to know
+1:09:14
+what the answer is when the test is run and the final thing is you should use test data
+1:09:21
+that is constrained and modular one of the another common pitfall is to have a
+1:09:26
+thing called a test database where you've just crammed in all the data you need for all of your tests and the thing
+1:09:32
+about test databases is they get weird after a while because some of your code is broken and sometimes the data accumulates and eventually you have
+1:09:38
+tests that only work against the test database or tests that fail against the test database but work in production and
+1:09:44
+then you're getting into like Wild West territory where you have known failures that are going to be find in production
+1:09:50
+except they're not and suddenly stuff is breaking in production even though you thought your tests were fine it's a nightmare have very small chunks
+1:09:57
+of test data that work only with the thing that you're testing oh and never
+1:10:03
+have known the failures the only son the only suitable situation for your test suite is to have 100% green all the time
+1:10:10
+if you have 9999 successes in one failure then you don't know why it's
+1:10:15
+been it might be failing because it the reason that you know about or the intern might have me to change that morning that's making it fail for some different
+1:10:22
+and significantly more dangerous reason and suddenly everything looks the same as it did before but instead of accidentally you know instead of adding
+1:10:29
+two two two two and two together incorrectly sometimes it deletes the database and every time it runs because the intern is stupid and that's a
+1:10:36
+problem because you built into your built into your testing suite this expectation sometimes things were bad so closely related to
+1:10:45
+testing is debugging again often mentioned as by senior developers it's a thing that that new developers are
+1:10:51
+really bad at the number one way to be bad at debugging is being superstitious
+1:10:56
+so you found a bug and you're like well something's going wrong so I'm going to
+1:11:02
+change this thing maybe it's that thing things that think too that looks a little bit wrong it'll replace this bit of code in something else you make five
+1:11:08
+teams all once and you run it you don't know what fix the problem and you don't
+1:11:14
+know why it makes the problem you just changed a bunch of stuff so now either
+1:11:19
+it works or it doesn't work but either way you're screwed because you don't know what other stuff you've broken and
+1:11:25
+you don't know why it was broken in the first place the way to debug is methodically form a theory in your head
+1:11:30
+what it is that you're getting wrong and then test that they're even changing one thing if you change that one thing and
+1:11:35
+it fixes the problem cool if you change that one thing and it doesn't change it back and then try the next thing because if you test change one thing after
+1:11:42
+another after another you still don't know which of the three things you changed was important if you find code
+1:11:51
+in an application and this is going to happen to you a lot in a legacy application that you've come into a company that existed before you did and
+1:11:58
+you don't know what that code does immediately delete that code you're either going to find out that that code
+1:12:03
+wasn't necessary which is great you make your application more efficient or you're going to find out what it was that that code was doing either way you
+1:12:10
+win don't commit code if you don't know
+1:12:15
+what it does don't superstitiously copy patterns from other chunks of the codebase because it looks like that's important but do write code that you
+1:12:22
+don't know what it does because a lot of the time you're going to be exploring
+1:12:28
+api's to find out what they do the documentation will only tell you so much the way that you
+1:12:33
+di works is you start running stuff against that API a really common and easy way to test something against an
+1:12:39
+API is to write a very short program that uses only that API and it works it'll take you about three minutes to do
+1:12:44
+it it's fine but again it's one of those things are going to be doing constantly so take your three minutes down to 30
+1:12:49
+seconds by using the Revel that's the read eval print loop in JavaScript land that's the console in the console you
+1:12:57
+can just paste in a line of code and hit enter and it works the three minutes I knew you were using to write to test
+1:13:03
+this app I've gone down to five or ten seconds and suddenly you're a 10x programmer because you're doing less of the stuff that you didn't need to do
+1:13:12
+hoops already did that so the next level of abstraction up comes is system
+1:13:18
+architecture system architecture is ridiculously difficult to boil down into
+1:13:25
+anything that I could describe to talk but there's a few things that have learned that are simple enough to say
+1:13:31
+the first is that you should always be making the simplest possible thing that you can think of firstly because it's
+1:13:38
+going to be way more complicated than you possibly can imagine and second because you have to think about
+1:13:44
+constraints so imagine you are a start-up and you've got you know seed
+1:13:49
+funding that gives you six months of runway they're like cool with design this beautiful application we've you
+1:13:54
+know tasked out everything hired enough people it's gonna take us six months to build you've already failed because the
+1:13:59
+thing is going to take three times along with the thought it was going to fit that it was than you thought it was going to take to
+1:14:05
+build so you're going to hit the six-month mark the application will be barely started and you'll run out of
+1:14:10
+money if you've got six months to build something the first thing that you should try to build is something that
+1:14:15
+you think is going to take about a week because it's gonna take about three weeks and at the end of the three weeks you'll have something that you can test
+1:14:21
+you can ship it to users and look oh this is horrible and broken but it does something slightly useful and I like it
+1:14:27
+that's where you want to be right you need to be shipping stuff as fast as possible because the constraints in your
+1:14:35
+head versus the constraints in the real world are very seldom going to match up
+1:14:40
+the second thing and this is closely related don't build force escape it's it's very tempting when you're thinking
+1:14:47
+about building something for the first time you're designing something and it's all on paper on the whiteboard to go
+1:14:53
+okay so this is going to need to have a hundred thousand users so we need to build something that's gonna scale to a
+1:14:59
+hundred thousand users or a million users are ten million users or whatever and again you don't know that you don't
+1:15:06
+know how many users it's gonna have and if you spend six months building something complicated enough to be able to withstand ten million users again
+1:15:13
+you're probably gonna run out of money and also that probably won't be the thing that doesn't scale right like it
+1:15:19
+let you post text images and you've discovered that you made it possible to post ten thousand pieces of text per
+1:15:24
+second but only one image per second if you didn't realize that this thing was going to become a [ __ ] meme factory
+1:15:29
+and everybody might be running images through it all the time you have no idea what your application is going to really
+1:15:35
+turn into once it hits the user so don't try to scale it get you know if you are
+1:15:40
+expecting 10,000 users start with something that works for 100 users and give it to other introduces and see what
+1:15:45
+happens and then if it works and everybody loves it that's a great that have higher some more people throw
+1:15:51
+the first one away and build it again
+1:15:57
+intertwined with market texture is the idea of frameworks people are always arguing about frameworks especially in
+1:16:02
+the world of JavaScript the key thing to remember about frameworks is that the
+1:16:08
+advantage of a framework is not a technical advantage but it's a human one
+1:16:13
+the granddaddy of frameworks is Ruby on Rails Ruby on Rails is an excellent
+1:16:19
+framework that runs on an absolute dog of a language it's a terrible language I
+1:16:24
+hate it against and the things that it does but Ruby on Rails Ruby on Rails
+1:16:33
+completely changed web development before Ruby on Rails exists in the process of hiring a new web developer
+1:16:40
+was a three-month process you brought somebody in and you were like here is where the database queries go here's how
+1:16:46
+the HTML works this is the random place that we decided to keep our CSS except some of it is over here and also some of
+1:16:52
+that's also a database query and it would take them three months to figure out where everything was and it took forever Ruby on Rails changed that time
+1:16:59
+through one second you walked in the door and you're like is it a rails app cool I know how to get started that
+1:17:05
+massively revolutionized how much it cost to build a web app because think about like startups they have like six
+1:17:11
+months of runway you've gone from like the first three months getting somebody on board into zero seconds that sort of
+1:17:16
+has twice as much run like a huge explosion of innovation in web application development was the
+1:17:22
+result of Ruby on Rails so I give it absolute credit for that but the
+1:17:27
+advantage wasn't technical the advantage was that a human could walk into your office and get started on the first day
+1:17:34
+and that's true of all frameworks like the advantage of a framework is that everybody knows the framework is there
+1:17:41
+so it doesn't matter what framework you use as long as you don't invent your own frame
+1:17:47
+if you've invented your own framework you've thrown the advantage of a framework out of the window because the
+1:17:52
+whole the only thing that that framework gets you is that you don't have to tell other people how it works if you made your own then you have to explain to
+1:17:58
+them how it works it's enhancing so pick a framework and go with it if you want
+1:18:04
+to write stuff in Ruby on Rails that's cool I don't have to work on it but there's lots of others
+1:18:10
+the only other architectural principle I bother to include to the principle of modularity it's kind of obvious because
+1:18:18
+they were good at Vienna at the M&M became is the world's largest store of modules mean that anyone has ever
+1:18:24
+thought of so understandably I kind of think modularity is good but why do I think modularity is good and again it's
+1:18:30
+because it helps humans work modularity is a mechanism that allows teams to
+1:18:37
+scale up if you think about a good complex web application it's gonna have
+1:18:42
+maybe a hundred thousand lines of code like a really good one that's doing a bunch of useful [ __ ] favor there is no
+1:18:48
+possible way that a single human can hold in their head want 100 thousand lines of code there is no possible way
+1:18:54
+our brains aren't that big we're monkeys and we're very good at it a human can maybe spit a
+1:19:01
+thousand lines of code into their head one time like have a perfect knowledge of that to be able to change it without
+1:19:06
+needing to think about what's going to break so if you can break your code into a thousand in your hundred thousand
+1:19:13
+lines of code into a thousand modules and one human understands each of those modules then suddenly this impossible
+1:19:19
+task of being able to build a hundred thousand line application that still works has become the job of a thousand
+1:19:26
+people lower sorry a hundred people doing something that's completely approachable
+1:19:31
+each of these hundred people can understand one thing all they need to understand is the contract between the modules instead of
+1:19:37
+me needing to understand what my thousand lines of code does and all of the possible other things that it could
+1:19:42
+interact with all I need to know is that my tests still pass when my contract is
+1:19:47
+still fulfilled so that everybody else can continue to use my module I can continue to upgrade I can add new
+1:19:53
+features I can do a whole bunch of stuff and I know it's not going to break anybody because I have tests and I have
+1:19:58
+an API service this is how companies get big if you aren't splitting your code
+1:20:03
+into modules in some way then your code is going to hit some kind of scaling barrier beyond which your team is no
+1:20:09
+longer able to change anything without breaking everything so climbing back up
+1:20:17
+to the top of the stack we come to what are called soft skills which is a completely [ __ ] term because they are the hardest skills in the industry
+1:20:24
+they are impossible to master they take a lifetime to learn and we undervalue them in the way that you can tell that
+1:20:30
+we undervalue them as we refer to that as soft skills we think they're easy and
+1:20:35
+we should stop doing that the most important the most important part in soft skills in fact really the only one
+1:20:43
+is don't be an [ __ ] don't belittle people don't undervalue the non-technical people in your
+1:20:50
+organization you know coders have this idea there has the without the coders the company doesn't
+1:20:56
+have anything to sell so the sales department our heart you know they're our slaves and you know the marketing
+1:21:02
+department doesn't matter and like without the sales department nobody would buy all of that code you wrote without the marketing department nobody
+1:21:08
+would have heard of you without the managers nobody would know what the [ __ ] is going on most of the time without HR everybody would be sexually harassing
+1:21:14
+each other and doing that everybody is equally important to the edifice not
+1:21:20
+going off the rails and you can think and you do not have to think very hard at all to think of a company that
+1:21:26
+violated one of those principles or multiple of those principles in the case of uber like thinking that coding is
+1:21:34
+paramount and that all of the other stuff is just some accidental side effect of how a start-up should run is
+1:21:40
+how things go horribly horribly wrong and you should also not that the power
+1:21:47
+goes here ahead this is a strange time in the world when coders are ridiculously paid you're gonna walk out
+1:21:53
+of here and people are gonna offer you a quarter million dollars to a half a million dollars to do your job which is an absurd amount of money and it's very
+1:22:02
+easy when you've suddenly gone from I'm a broke person at boot camp to I'm learning a quarter million dollars for
+1:22:07
+basically hitting little bits of plastic with my fingers to think I am a better person than I used to be it's very easy
+1:22:13
+to think that your salary is part of your worth as a human being and one of the reasons that there's a huge problem
+1:22:20
+there are huge social problems in San Francisco is that the city is full of people who think that they're very high
+1:22:25
+salaries also make them very good people and that is not true and it's something you need to erase from your brain so be
+1:22:32
+nice and be helpful and be kind and that maybe when the pitchforks come out we will not be the first against the wall
+1:22:42
+the next thing is to value yourself this is one of those places where your
+1:22:49
+interests and your employer's interests are not going to be aligned because your employer is going to be interested in
+1:22:54
+you running as much code as possible as fast as possible and if the strain of doing that breaks you of a year later
+1:23:01
+and you burn out you're the one who's burned out and the employer will just hire somebody else for your safety for
+1:23:08
+your career you need to make sure that everything you do is sustainable and one of the things that's not sustainable is
+1:23:14
+working more than 40 hours a week this is not some arbitrary number that we picked out of them picked out of the air
+1:23:21
+this is a number that has more than a hundred and twenty years of research behind it they first discovered it when
+1:23:27
+mass production was invented and they were putting cars together for the first time and they try to get people to work
+1:23:33
+you know 70 80 hours a week a week putting cars together and they discover that they can make almost no cars
+1:23:38
+because everybody was exhausted too they kept dropping huge chunks of Steel on each other and injuring themselves which
+1:23:45
+stopped production they discovered that it was unsafe to work people more than about 40 hours a week past 40 hours a
+1:23:51
+week a long stretch of work would completely destroy everyone's productivity and they wouldn't make any
+1:23:56
+cars this is a graph of how your productivity works crunch mode is a thing that can work and it feels like it
+1:24:04
+works and you're not wrong that it works but it only works for a short time and then you have to pay it back you are
+1:24:10
+borrowing when you use crunch mode this is your productivity the first four weeks of crunch mode you are doing okay
+1:24:16
+you're doing better than this person who's working 40 hours a week at the four week mark you are less good than
+1:24:22
+you used to be and by eight weeks you're exactly as good as the person doing forty hours a week the entire time
+1:24:28
+except you are now down here and they are there they can continue for the next month and be fine
+1:24:33
+what if you are going to spend another month climbing back out of the hole so six weeks in some pretty permanent
+1:24:39
+crunch mode is significantly worse off sorry three months and three months in
+1:24:45
+somebody who is trying to do crunch mode all the time is significantly worse off than somebody we just worked 40 hours
+1:24:51
+per week the whole time and this is something that startups don't understand and refuse to understand and continue to
+1:24:57
+try to pretend isn't true despite literally a hundred years of history search telling them that it's true
+1:25:06
+so and also build work in French word crunch word because it's just awful it
+1:25:11
+sucks not being having weekends and it sucks not being able to sleep and even go to the gym occasionally like it's not
+1:25:17
+worth your health I just finished telling you that people are gonna offer you these absurd sums of money to do the
+1:25:23
+kind of work that you like doing anyway why on earth would you work for somebody who makes you work have a miserable
+1:25:29
+lifestyle when you could go to any other company and do exactly the same thing but go home at the end of the day
+1:25:35
+without somebody scowling at you why do these web developers use this enormous economic leverage that we have to be
+1:25:41
+like give us free snacks and tinkle massages rather than weekends and longer vacations like we could ask for anything
+1:25:48
+we should ask for a better lifestyle and not just more money so now a little bit more
+1:25:55
+career advice never work alone there's two ways that I mean this the first is
+1:26:02
+as a new developer again the money comes into this as a new developer you've just
+1:26:07
+started of a new job they're gonna pay you this absurd amount of money and you're like [ __ ] I must be really good at this and you're gonna
+1:26:14
+walk in the first day and tell me something you don't know and because you're like you you've spent the entire
+1:26:20
+interview convincing them that you are a super genius and they paid you all this video like I need to figure this out of
+1:26:25
+my own otherwise everyone's gonna pick on under the posture no if it takes you an hour to figure it out by yourself and
+1:26:32
+it would have taken ten minutes for you to lean over to the person next to you and ask them how to do it then you have cost the company an hour
+1:26:40
+for no reason right the whole company is going to go better if after the first five minutes of struggling by yourself
+1:26:46
+you lean over and say how do you do this again and they're like oh just run the test suite you're doing that wrong right they're gonna know and it's gonna be
+1:26:52
+better for you it's gonna be better for them to ask for help occasionally and
+1:26:58
+the second way that I mean don't work alone is I mean don't be the only tech person at your company if somebody is
+1:27:04
+like we've only got a team of three developers and a thousand other people do not work there I don't care
+1:27:10
+they do because if you work with too few other people you develop this sort of
+1:27:15
+Galapagos tortoise it to syndrome where you get weird habits and strange and adaptations and funny idioms that only
+1:27:22
+work in the little island that you're on if you try to go any other Island you can't eat the berries and you die you
+1:27:29
+become a developer who can only do the kind of development that you already know how to do can I save your cousin to
+1:27:37
+the enemy so the last bit of career
+1:27:42
+advice is keep learning your skills have a shelf life and its really short the stuff that you learn now is going to be
+1:27:49
+obviously six months from now not totally obsolete some of these skills will last forever that's the kind of
+1:27:54
+stuff that I've tried to put into this talk but a lot of you're on the ground this is how this API works this is how these things fit together that stuff
+1:28:00
+will have changed beyond recognition in six months from now that means that you need to do two things it means you need
+1:28:06
+to be constantly learning the new stuff and it also means that you should be sharing the stuff you already know as
+1:28:12
+fast as possible because it only works if you share it as fast as possible you have to give it to people before it
+1:28:17
+expires so read articles preferably not on Hacker News go to meetups go to
+1:28:24
+conferences if you have a full-time job you can get them to pay you to go to conferences and you get into thinking
+1:28:30
+you can get them to pay you to do training and it's fantastic and like I
+1:28:37
+said you should share what you already know you should share it while it's fresh you should write you should blog you can talk and if you can turn the
+1:28:44
+stuff that you know into open source software and throw it over the wall to the world that you should absolutely do
+1:28:49
+so because that's a fantastic way to take this bit of knowledge that you right now and turn it into this self-sustaining beast that runs forever
+1:28:55
+because new people show up and they modify it to deal with the changing conditions and this this point that you
+1:29:01
+saw the once becomes a problem that solves itself forever that's the promise of open source and the other reason that
+1:29:10
+you should do this is because it's just how we do things the tech industry goes faster and develops faster and has taken
+1:29:16
+over more in the economy of the world than any other industry in the history of anything one of the reasons it does
+1:29:21
+that is because deep into the DNA of tech is that we share what we know when
+1:29:26
+a car manufacturer discovers a new way to build a car they don't immediately go and do a conference talk about this is a great way to build cars no they keep it
+1:29:34
+secret when they patented and they have make it a trade secret but that's not how we work the thing that we do is if we discover a really great way of doing
+1:29:39
+something we immediately tell everybody about it and everybody goes faster that is the culture of tech built into the
+1:29:45
+DNA and that is why I'm here because I've been in this industry for 22 years
+1:29:51
+and for the last 22 years people have had no vested interest in me doing well stop me down and said this is how you do
+1:29:57
+this you should do that you're doing that wrong here's a talk here's an interview here's a coffee there's
+1:30:03
+confidence off whatever a bunch of people who had who got nothing out of it
+1:30:08
+sat me down and taught me how to be the person I am today and the only thing I can do is pay that forward I can't pay it back so that's
+1:30:15
+why I'm here finally you have to get a job which is probably foremost on your
+1:30:22
+minds if you're abouts graduating I have
+1:30:28
+some bad news for you about interviewing which is that people are really bad at it's not going to be you it's gonna be them they're going to give you stupid
+1:30:34
+interview questions that you never have to master Julia wrote a wonderful
+1:30:39
+post about how to get through the modern technical interview and the kinds of things that you're going to need to do
+1:30:45
+you can get these links at the end so you don't need to write them down and she's great at it but what I'd like you
+1:30:51
+to read is also this second one which is a blog post I wrote about how to give a good interview because once you're in the door you're gonna start giving the
+1:30:58
+interviews and the reason everybody's technical interviews are bad is because everybody interviews the way that they
+1:31:04
+were interviewed and somebody in like the 60s was really bad at giving interviews and everybody has been
+1:31:11
+copying it since then they give interviews where they're like you know solve this algorithm on a whiteboard is
+1:31:16
+if anybody has ever written any code that they actually intended to use on a whiteboard what on earth did we decide that as a
+1:31:21
+thing you know and do it under time pressure while I'm watching and judging you every time you put a semicolon in
+1:31:27
+the wrong place right like that's not how coding works and yet that is how we
+1:31:33
+give interviews my big tip for interviews is be nervous it is normal to
+1:31:38
+be nervous so just own the nervousness say that I am nervous say I don't know
+1:31:44
+if you don't know don't under any circumstances try to bluff because the person who is asked you the question knows the answer to the question that's
+1:31:51
+why they asked you so if you try to bluff not only will they know you didn't know the answer that question they'll
+1:31:56
+also think that you think they're an idiot and that they wouldn't know that they wouldn't notice that you didn't know the answer so be honest and
+1:32:03
+interviews I don't know and move on to the thing that you do know pivot ask guess just
+1:32:10
+say that you're guessing on the nervousness and bowing the stuff that you built down right at the beginning it
+1:32:17
+talked about imposter syndrome one of the problems with imposter syndrome is that the only way to find it is to get
+1:32:25
+objective opinions about how good you are it's very hard to find objective opinions because people are monkeys with all sorts of weird biases about who is
+1:32:31
+good and who is bad at stuff and one of the ways to find impostor syndrome is to gang up with people who look like you or
+1:32:37
+act like you or are like you in some way and this is a long list of people who have groups like that
+1:32:43
+I run the one at the top and the other ones are all run by a bunch of friends of mine people who are in your crowd
+1:32:50
+will give you more objective opinions than people who are not in your crowd
+1:32:56
+another way to fight imposter syndrome or to fight bias in the tech industry
+1:33:05
+white guys in the audience this industry is set up for you this industry is all about you this industry loves you and
+1:33:11
+wants you to be successful you will get jobs that you don't deserve you will get listened to when you don't deserve to be
+1:33:17
+listened to and you will get money that you didn't earn the thing that you have to do is to turn around and put down
+1:33:24
+ladders behind you and make sure that the people who are being ignored or not being ignored and you have to speak up
+1:33:30
+when other people are being run over and everybody else's lives for
+1:33:36
+you here's all the stuff that I totally
+1:33:43
+skipped even after two hours there's a long list of stuff that I didn't talk about and this is it there's a two-hour
+1:33:50
+version of this talk that has a little bit more of this stuff in it on YouTube
+1:33:56
+the web is amazing after 22 years of working on the web every time I talk about it to people I still get filled
+1:34:02
+with excitement about all the stuff that I can do and all the stuff that it's about to be able to do tomorrow and I
+1:34:07
+hope that I've communicated to you some of that enthusiasm and I hope that you enjoy spending the next 22 years
+1:34:13
+exploring it because I'm done [Music]
+1:34:24
+you [Applause] [Music]

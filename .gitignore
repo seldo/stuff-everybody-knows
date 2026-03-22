@@ -1,0 +1,15 @@
+# Astro
+site/node_modules/
+site/dist/
+site/.astro/
+
+# Earlier attempts
+attempt_1/
+attempt_2/
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*.swo

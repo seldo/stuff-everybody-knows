@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const allChapters = await getCollection('chapters');
+const sorted = allChapters.sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout title="How to be a web developer: Stuff Everybody Knows" isHome>
+  <section class="landing-hero" aria-label="Introduction">
+    <h1>Stuff Everybody Knows</h1>
+    <p class="lead">A guide to the rest of your web development career, by <a href="https://seldo.com">Laurie Voss</a>.</p>
+  </section>
+  <div class="content-wrapper">
+    <nav class="sidebar" aria-label="Chapters">
+      <ul class="sidebar-nav">
+        {sorted.map((chapter) => (
+          <li>
+            <a href={`/chapters/${chapter.id}`}>
+              {chapter.data.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <article class="chapter-content">
+      <h2 style="margin-top: 0;">What is this?</h2>
+
+    <p>This is a guide to how to be a web developer.</p>
+
+    <p>This website started as a conversation at JSConf US in 2014. Because JSConfs are more fun than other conferences, the conversation was in a swimming pool. I was complaining about hiring junior people out of bootcamps. They knew JavaScript and a bunch of web frameworks, but there was this whole body of unspoken knowledge that they didn't have that they needed to pick up before they could really be productive as web developers.</p>
+
+    <p>My friend <a href="https://bsky.app/profile/kwyn.io">Kwyn</a> was an instructor at <a href="https://www.hackreactor.com/">Hack Reactor</a> at that time, and she suggested I come to Hack Reactor and give a talk about all of that stuff. So I agreed, and crammed everything I wished junior devs knew into one big slide deck. Then, worried that it wasn't enough material, I asked people on Twitter for stuff <b>they</b> thought junior devs should know, and got another big bucket of stuff. I delivered it without practicing first, and to my surprise it turned out to be over 2 hours long.</p>
+
+    <p>Despite being epically over-long, it was a big success. So much so that Hack Reactor invited me back to give it again, and then other bootcamps did, again and again, until I had given the same talk over 30 times. I kept polishing and refining it, so by iteration 30 it was pretty good (but no shorter). </p>
+
+    <p>I long intended to turn the talk into a website so more people could read it (and I could cram in even more material), and this is that website. If you prefer video, <a href="https://www.youtube.com/watch?v=E6k_lfg7aUE">a recording of a version from 2018</a> is still available; all the earlier and later copies have vanished.</p>
+
+    <h2>This is not a tutorial</h2>
+
+    <p>What this site is not is a tutorial. Tutorials are very specific to a time and a technology. This is intended to be a guide to tell you all the things you can learn, so you can then go off and learn them. It's like you're in a big dark room, and this is a flashlight that swings around showing you everything in the room. You won't remember everything you see, but hopefully it'll keep you from tripping over the big stuff.</p>
+
+    <h2>But what about coding agents?</h2>
+    <p>The bulk of this guide was written in 2014, long before anybody imagined LLM-powered coding agents. But it was intended to be <strong>timeless</strong> advice: I deliberately left out things like syntax and frameworks and short-term trends, and the result is that nearly all of it stayed relevant (I have trimmed a few bits now that nobody writes code directly any more). This is stuff a web developer needs to know no matter what year it is or what stack you're working in.</p>
+
+    <h2>But what about frameworks?</h2>
+    <p>If there's anything you take away from this guide, it should be that frameworks are transient. Pick them up as they become useful, drop them when they get stale and bloated. The same applies to platforms, programming languages, infrastructure trends and development tools. Never tie your career to any single technical choice; don't let them become your identity. Your identity is <strong>web developer</strong>. Your job is to develop the web, both in the sense of building websites, and in the sense of advancing the web as a platform.</p>
+
+    <h2>Bookmark this site</h2>
+    <p>There is a ton of advice in here and not all of it will make sense to you right now, depending where you are in your career. So remember this site is here and come back and read it later, and different parts of it will stick with you at different times.</p>
+
+    <h2>Finally: a disclaimer</h2>
+    <p>This is a ton of opinions glued together. They're opinions drawn from my 30 years of being a web developer, so they're not totally unfounded, but they are opinions. Smart, well-meaning people disagree with me about lots of this stuff. So every sentence isn't going to be prefaced with "in my experience" or "I believe", but you should assume that it's there. But that means you should remember:</p>
+    <p><strong>I could be wrong. And so could you.</strong></p>
+    <p>In fact, all of us are wrong, nearly all of the time, because knowing stuff is something humans are bad at. Which brings us to our first chapter: <a href="/chapters/dunning-kruger">humans are bad at knowing stuff</a>.</p>
+
+    <hr />
+
+    <section aria-label="Table of contents">
+      <h2>Chapters</h2>
+      <ol class="toc">
+        {sorted.map((chapter) => (
+          <li>
+            <a href={`/chapters/${chapter.id}`}>
+              <span>{chapter.data.title}</span>
+              <span class="chapter-desc">{chapter.data.description}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+    </article>
+  </div>
+</BaseLayout>

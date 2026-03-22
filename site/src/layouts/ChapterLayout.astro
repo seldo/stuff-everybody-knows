@@ -1,0 +1,57 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+interface Props {
+  title: string;
+  order: number;
+  subtitle?: string;
+}
+
+const { title, order, subtitle } = Astro.props;
+
+const allChapters = await getCollection('chapters');
+const sorted = allChapters.sort((a, b) => a.data.order - b.data.order);
+
+const currentIndex = sorted.findIndex((c) => c.data.order === order);
+const prev = currentIndex > 0 ? sorted[currentIndex - 1] : null;
+const next = currentIndex < sorted.length - 1 ? sorted[currentIndex + 1] : null;
+---
+
+<BaseLayout title={title}>
+  <div class="content-wrapper">
+    <nav class="sidebar" aria-label="Chapters">
+      <ul class="sidebar-nav">
+        {sorted.map((chapter) => (
+          <li>
+            <a
+              href={`/chapters/${chapter.id}`}
+              class={chapter.data.order === order ? 'active' : ''}
+              aria-current={chapter.data.order === order ? 'page' : undefined}
+            >
+              {chapter.data.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <article class="chapter-content">
+      <p class="chapter-meta">Chapter {order} of {sorted.length}</p>
+      <h1>{title}</h1>
+      {subtitle && <p class="chapter-subtitle">{subtitle}</p>}
+      <slot />
+      <nav class="chapter-nav" aria-label="Previous and next chapters">
+        <div>
+          {prev && (
+            <a href={`/chapters/${prev.id}`} class="prev">{prev.data.title}</a>
+          )}
+        </div>
+        <div class="chapter-nav-next">
+          {next && (
+            <a href={`/chapters/${next.id}`} class="next">{next.data.title}</a>
+          )}
+        </div>
+      </nav>
+    </article>
+  </div>
+</BaseLayout>
