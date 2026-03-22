@@ -1,11 +1,11 @@
 ---
 title: Accessibility
-subtitle: Not optional, not charity — just good engineering
+subtitle: "Not optional, not charity: mandatory"
 order: 9
 description: Why accessibility matters and how to build for it
 ---
 
-Accessibility is not optional. It's not a nice-to-have. It's an engineering requirement.
+Accessibility is not optional. It's not a nice-to-have. It's an engineering requirement. It's generally understood as making your website accessible to people with recognized disabilities: vision, hearing, motor or cognitive. But in reality accessibility is something everybody needs, at least some of the time.
 
 ## The numbers
 
@@ -26,3 +26,7 @@ Use `<button>` for buttons. Use `<select>` for dropdowns. Use `<input>` for inpu
 ## Accessibility is baked in, not bolted on
 
 Like security, accessibility is something you build in from the beginning. If you write semantic HTML, use native controls, provide alt text for images, ensure sufficient color contrast, and make sure everything is keyboard-navigable, you've already done most of the work. Accessibility isn't a separate project — it's the natural result of building things properly.
+
+The good news here, once again, is that agents know all the rules about accessibility. All you have to do is tell them you value it, and they'll build it right in! A 10% audience gain for doing nothing more than giving a shit.
+
+We've now covered most of the front-end, so let's move down the stack to [databases](databases).

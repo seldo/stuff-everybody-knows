@@ -5,7 +5,11 @@ order: 10
 description: A tour of databases and the trade-offs that define them
 ---
 
-We're now moving down the stack, from front-end stuff all the way to databases. The most important thing to understand about databases is this: **there is no database that is always good.** They all have different trade-offs. They all suck under different conditions. There is no database you can pick, declare it your favorite, and use for every application. Learn about as many databases as you can, and think about the constraints you're operating under before you pick one.
+I used to be a DBA in a past career, so I really care about databases. But you are going to eventually need a database whether you care about them or not, so it's a good idea to know what you're talking about.
+
+If you want to get *really* in depth I once wrote [a primer about what databases are and how they work](https://seldo.com/posts/databases_how_they_work_and_a_brief_history/). But you don't need to.
+
+The important thing to understand about databases is this: **there is no database that is always good.** They all have different trade-offs. They all suck under different conditions. There is no database you can pick, declare it your favorite, and use for every application. Learn about as many databases as you can, and think about the constraints you're operating under before you pick one.
 
 ## Memory
 
@@ -27,25 +31,27 @@ Redis also has useful features like atomic operations, which make it great for q
 
 MongoDB is great for prototypes because it's really simple to use and fast to get up and running. It claims to be a "schemaless" database, but it's not really schemaless — the schema just lives in your code instead of the database. If you have two versions of your code running at the same time and they disagree about the schema, you suddenly have an irreconcilable data corruption problem.
 
+I have never understood what people like about MongoDB, but it is undeniably popular, so I include it here.
+
 ## MySQL / MariaDB
 
 MySQL is what everybody thinks of when they think "relational database." It's what all other relational databases are measured against. It's extremely easy to install and use, and it has most of the features you'll need.
 
-Fun fact about the name: MySQL is named after the creator's son, My (a Swedish name, not the English possessive). He also has a daughter named Maria — hence MariaDB, the community fork created after Oracle acquired MySQL. And a son named Max — hence MaxDB. The guy just names databases after his children.
+Fun fact about the name: MySQL is named after the creator's son, My (a Swedish name, not the English possessive). He also has a daughter named Maria — hence MariaDB, the community fork created after Oracle acquired MySQL. He also has a son named Max - and created a database called MaxDB. The guy just names databases after his children.
 
 ## Postgres
 
-Postgres is better than MySQL in every way except that it's harder to install. It has more features, it's more scalable, and it has JSON as a first-class data type — so if the thing you liked about MongoDB was storing objects and pulling them back out, Postgres can do that too, but with proper indexes and geospatial queries on top.
+Postgres is better than MySQL in every way except that it's harder to install. It has more features, it's more scalable, and it has JSON as a first-class data type (so if the thing you liked about MongoDB was storing objects and pulling them back out, Postgres can do that too, but with proper indexes and geospatial queries on top).
 
-For some reason, the Postgres team has been writing Postgres for 25+ years and it still hasn't occurred to them to make installation easy. So: get somebody else to install Postgres for you, and then use it.
+For some reason, the Postgres team has been writing Postgres for 25+ years and it still hasn't occurred to them to make installation easy and administration is still cryptic. So: get somebody else to install and administer Postgres for you, and then use it.
 
 ## Oracle
 
-Oracle is the granddaddy of databases. It does everything. It's amazing. And it costs a minimum of about $600,000.
+Oracle is the granddaddy of databases. It does everything. It's amazing. And it costs a minimum of six figures to get in the door.
 
 But here's the thing about working at a well-funded startup: sometimes you can be a hero by setting money on fire. Your team built this thing on Postgres and it's too slow and you can't make it scale? Spend a million bucks on Oracle and suddenly your web app is five times faster. Everyone calls you a hero. Sometimes that's a real option.
 
-Oracle also comes with a person — that's part of what your $600,000 buys. Someone shows up who knows how to make it work. That's valuable.
+Oracle also comes with a person — that's part of what your six-figure investment buys. Someone shows up who knows how to make it work. That's awesome. Expensive, but awesome.
 
 ## Elasticsearch
 
@@ -69,10 +75,10 @@ All of these databases support some form of replication. If your one database is
 
 Replication is **not** a backup strategy. If somebody accidentally runs `DROP TABLE` on your primary, that drop gets replicated to every replica. Suddenly all the data is gone from all the copies.
 
-A company called Magnolia went out of business because they thought replication was a backup strategy. It was not.
-
 You must:
 
 1. **Have backups** — whatever database you use.
 2. **Restore your backups regularly** — not just make them, but actually test that they work. GitLab had eight hours of downtime once because they had four forms of backup and none of them worked when they needed them.
 3. **Secure your backups** — they should be somewhere that even you can't easily delete in a fit of anger. A company called Code Spaces went out of business overnight because someone got their AWS credentials and deleted every instance, every volume, every backup. The company woke up the next morning and it was gone. Your backups need to be somewhere that an attacker — or an accident — can't reach.
+
+And speaking of security, lets [speak about security](security).

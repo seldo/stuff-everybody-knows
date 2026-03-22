@@ -17,7 +17,7 @@ Everyone is equally important. You don't have to look very hard to think of comp
 
 ## Don't let the money go to your head
 
-This is a strange time in the world. Developers are ridiculously well-paid. You're going to walk out of a bootcamp and people will offer you $150,000 to $250,000 or more. That's an absurd amount of money, and it's very easy — when you've gone from broke bootcamp student to earning a quarter million dollars for hitting little bits of plastic with your fingers — to think that you're a better *person* than you used to be.
+This is a strange time in the world. Developers are ridiculously well-paid. You're going to walk out of a bootcamp and people will offer you six-figure salaries, approaching seven if you know anything about AI. That's an absurd amount of money, and it's very easy — when you've gone from broke bootcamp student to earning a quarter million dollars for hitting little bits of plastic with your fingers — to think that you're a better *person* than you used to be.
 
 Your salary is not part of your worth as a human being. Be nice. Be helpful. Be kind.
 
@@ -57,4 +57,4 @@ Read articles. Go to meetups. Go to conferences — if you have a full-time job,
 
 The tech industry moves faster and has taken over more of the world economy than any other industry in history. One of the reasons is that deep in the DNA of tech is a culture of sharing. When a car manufacturer discovers a new way to build cars, they patent it and keep it secret. When a tech company discovers a great new way to do something, they give a conference talk about it, and everybody goes faster.
 
-That's the culture. That's why this guide exists. For decades, people with no vested interest in my success sat me down and taught me how to be the person I am today. The only thing I can do is pay that forward.
+That's the culture. That's why this guide exists. For decades, people with no vested interest in my success sat me down and taught me how to be the person I am today. The only thing I can do is pay that forward. That's what this guide was, and I hope it was useful.
