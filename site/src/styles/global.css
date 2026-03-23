@@ -181,6 +181,14 @@ hr {
   font-size: 1.1rem;
   color: var(--color-text);
   text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.site-logo {
+  border-radius: 4px;
+  flex-shrink: 0;
 }
 
 .site-title:hover {
@@ -226,6 +234,13 @@ hr {
 .landing-hero h1 {
   font-size: 2.8rem;
   margin-bottom: var(--space-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.landing-logo {
+  border-radius: 10px;
 }
 
 .landing-hero .lead {
