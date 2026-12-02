@@ -22,7 +22,7 @@ A rich web app has trade-offs. It takes longer to load. It's more complex. If yo
 
 My favorite canonical example of a site that isn't a rich web app and should never be is The New York Times. The purpose of every page on the New York Times is to display an article of news. The only thing you do on the New York Times is land on a page, read it, maybe scroll a bit, and leave. There's almost no interactive functionality (and when there is, it's often painfully annoying). It will always be a flat website because that's what serves its users best.
 
-My favorite example of a rich web app that **should** be a rich web app is Gmail. You load Gmail maybe once per day, if that, and then you keep it open in a tab forever. Gmail has a *loading screen*. Almost no popular web apps can get away with loading screens, but Gmail can because it adds a ton of functionality that you load once and then runs in the background, loading and saving and sending your emails. If you had to load a whole new web page every time you took an action on GMail, it would be excruciating.
+My favorite example of a rich web app that **should** be a rich web app is Gmail. You load Gmail maybe once per day, if that, and then you keep it open in a tab forever. Gmail has a *loading screen*. Almost no popular web apps can get away with loading screens, but Gmail can because it adds a ton of functionality that you load once and then runs in the background, loading and saving and sending your emails. If you had to load a whole new web page every time you took an action on Gmail, it would be excruciating.
 
 <aside>Another reason to avoid rich web apps is that users are impatient. Will talk about that more in the [performance](performance) section.</aside>
 

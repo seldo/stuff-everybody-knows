@@ -25,4 +25,4 @@ Most of the time, what you're building is a web app that's going to be used on a
 
 This means: design for the smallest screen first. Make sure it works, makes sense, and loads fast on a phone. Then add enhancements for larger screens. Not the other way around.
 
-Designing the for device people are actually using is the tip of a larger iceberg that is [accessibility](accessibility).
+Designing for the device people are actually using is the tip of a larger iceberg that is [accessibility](accessibility).
