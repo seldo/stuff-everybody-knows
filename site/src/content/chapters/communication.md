@@ -47,7 +47,7 @@ Sometimes, despite your best efforts, you're going to find yourself in a meeting
 The best meetings are:
 * **Short**. Humans lose focus after 20 minutes and start repeating themselves. Try to keep everything under half an hour.
 * **Focused**. A meeting should really only be about one thing. At most, a handful of things. A meeting with a 10-point agenda is a meeting where you will talk about the first 3 things and then everyone will be too tired to substantively discuss everything else.
-* **Decision-oriented**. A meeting should be the place where a bunch of people **who have already done the reading** come to make a decision, and maybe clarify a few points beforehand. If you have spend the meeting reading through a presentation, you should have sent them the presentation in advance. You're just wasting everyone's time, especially your own.
+* **Decision-oriented**. A meeting should be the place where a bunch of people **who have already done the reading** come to make a decision, and maybe clarify a few points beforehand. If you have to spend the meeting reading through a presentation, you should have sent them the presentation in advance. You're just wasting everyone's time, especially your own.
 
 ### Talks
 
@@ -55,11 +55,11 @@ A talk is like a meeting where nobody gets to talk except you. Talks are tricky,
 
 But sometimes a talk is useful. Talks are people giving you **20 focused minutes** of their time in which you can teach them something by guiding them through a **narrative**. That's different from documentation, which tends to be comprehensive and multi-branched. A talk takes a point of view, a single thread, and runs them through it.
 
-The 20 minutes part is unfortunately non-negotiable. Even if you've got an hour of their time, you're only have their **attention** for the first 20 minutes. So cram the good stuff in there.
+The 20 minutes part is unfortunately non-negotiable. Even if you've got an hour of their time, you'll only have their **attention** for the first 20 minutes. So cram the good stuff in there.
 
 ### Code itself
 
-This one is here as a trick. There are some people who believe code should be self-documenting, that the code is the one thing that teaches how they system really works. Those people are wrong. Nobody but nobody is ever going to read your code and understand the constraints you were under when you wrote it, because that information is not captured in the code, and the constraints are the important part. Do not expect people to read your code, and don't read other people's code. Go find them and force them to write some fucking documentation, that's a much better use of your time.
+This one is here as a trick. There are some people who believe code should be self-documenting, that the code is the one thing that teaches how the system really works. Those people are wrong. Nobody but nobody is ever going to read your code and understand the constraints you were under when you wrote it, because that information is not captured in the code, and the constraints are the important part. Do not expect people to read your code, and don't read other people's code. Go find them and force them to write some fucking documentation, that's a much better use of your time.
 
 Now you're ready to get to the [actual coding part of your job](html). You thought it would never happen, right?
 

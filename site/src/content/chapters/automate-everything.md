@@ -27,7 +27,7 @@ Think about that: if you joined a startup with 12 months of runway and spent the
 
 There's this myth in the tech industry of the "10x programmer" — somebody who codes ten times faster than everyone else. Nobody programs ten times faster. Some programmers are dramatically more *productive* than others because they've eliminated all the friction in the work day. They've automated away everything they can possibly get rid of. All they do is novel tasks.
 
-So think to yourself: what else I can I get faster at? What else can I automate entirely? What can I shave down from 20 minutes to five? LLMs are especially good at this kind of stuff. So get creatively lazy.
+So think to yourself: what else can I get faster at? What else can I automate entirely? What can I shave down from 20 minutes to five? LLMs are especially good at this kind of stuff. So get creatively lazy.
 
 ## Some candidates for getting faster at stuff
 

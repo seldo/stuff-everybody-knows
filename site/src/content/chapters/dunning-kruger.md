@@ -13,7 +13,7 @@ In 2000, two psychologists named [Dunning and Kruger](https://en.wikipedia.org/w
 
 The results were fascinating.
 
-![The Duning Kruger effect](/images/dunning-kruger.png)
+![The Dunning-Kruger effect](/images/dunning-kruger.png)
 
 **The top quartile** — the people who were objectively really good — thought they were just about average. They undervalued themselves. They also *overestimated* how good everyone else was. You probably recognize this as **impostor syndrome**: when you're so good at something that it feels easy, and because it feels easy, you assume you're not trying very hard, and therefore you must not be that good at it. And because it feels easy to *you*, you assume it must be easy for everyone else too.
 

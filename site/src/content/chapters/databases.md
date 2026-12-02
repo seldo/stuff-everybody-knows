@@ -81,4 +81,4 @@ You must:
 2. **Restore your backups regularly** — not just make them, but actually test that they work. GitLab had eight hours of downtime once because they had four forms of backup and none of them worked when they needed them.
 3. **Secure your backups** — they should be somewhere that even you can't easily delete in a fit of anger. A company called Code Spaces went out of business overnight because someone got their AWS credentials and deleted every instance, every volume, every backup. The company woke up the next morning and it was gone. Your backups need to be somewhere that an attacker — or an accident — can't reach.
 
-And speaking of security, lets [speak about security](security).
+And speaking of security, let's [speak about security](security).
